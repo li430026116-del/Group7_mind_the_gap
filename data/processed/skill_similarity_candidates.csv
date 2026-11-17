@@ -1,0 +1,1078 @@
+skill_a,skill_b,a_distinct_jobs,b_distinct_jobs,character_similarity,trigram_jaccard,review_status,mapping_applied,reason
+air flow,airflow,1,413,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+angular js,angularjs,51,15,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+azure data bricks,azure databricks,20,95,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+azure data factory,azure datafactory,200,1,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+azure data lake,azure datalake,72,2,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+azure dev ops,azure devops,6,126,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+azure devops,azuredevops,126,1,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+big data,bigdata,627,9,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+big data technologies,bigdata technologies,207,1,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+big query,bigquery,38,107,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+bit bucket,bitbucket,2,51,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+ci / cd,ci/cd,1,283,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+conflict resolution,conflictresolution,78,1,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+critical thinking,criticalthinking,512,5,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+cross functional collaboration,crossfunctional collaboration,1,176,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+cross functional teams,crossfunctional teams,6,81,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+cyber security,cybersecurity,72,175,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+data base,database,2,61,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+data base design,database design,2,278,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+data base management,database management,1,236,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+data bricks,databricks,39,497,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+data center,datacenter,60,3,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+data center construction,datacenter construction,53,1,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+data driven decision making,datadriven decision making,10,158,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+data driven decision making,datadriven decisionmaking,10,59,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+data driven insights,datadriven insights,2,64,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+data extraction,dataextraction,343,1,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+data flows,dataflows,52,2,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+data lake,datalake,178,5,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+data lakes,datalakes,198,1,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+data mining,datamining,987,1,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+data ops,dataops,13,51,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+data story telling,data storytelling,1,66,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+data warehouse,datawarehouse,256,11,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+data warehousing,datawarehousing,1377,1,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+datadriven decision making,datadriven decisionmaking,158,59,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+decision making,decisionmaking,226,100,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+deep learning,deeplearning,604,3,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+delta lake,deltalake,53,3,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+detail oriented,detailoriented,25,87,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+dev ops,devops,5,478,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+distributed data/ computing tools,distributed data/computing tools,1,70,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+dynamo db,dynamodb,11,78,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+elastic search,elasticsearch,16,91,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+equal opportunity employer,equalopportunity employer,158,1,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+etl / elt,etl/elt,2,71,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+fast paced environment,fastpaced environment,4,114,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+full stack systems,fullstack systems,76,7,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+git hub,github,3,165,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+health care,healthcare,18,119,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+health care data,healthcare data,4,79,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+healthcare data,healthcaredata,79,1,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+high availability,highavailability,60,2,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+infrastructure as code,infrastructureascode,55,11,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+java script,javascript,4,211,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+machine learning,machinelearning,2632,1,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+map reduce,mapreduce,3,288,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+meta data,metadata,2,99,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+meta data management,metadata management,8,127,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+micro services,microservices,7,194,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+micro strategy,microstrategy,2,56,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+microsoft power bi,microsoft powerbi,89,15,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+ml flow,mlflow,5,108,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+ml ops,mlops,92,168,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+mongo db,mongodb,8,293,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+ms office,msoffice,103,2,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+ms sql server,mssql server,54,4,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+multi tasking,multitasking,2,356,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+my sql,mysql,4,523,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+no sql databases,nosql databases,1,162,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+object oriented programming,objectoriented programming,8,61,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+paid time off,paid timeoff,114,5,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+performance tuning,performancetuning,217,1,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+pivot tables,pivottables,70,4,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+power point,powerpoint,10,206,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+power shell,powershell,2,131,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+problem solving,problemsolving,1395,989,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+problem solving skills,problemsolving skills,60,456,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+py spark,pyspark,1,345,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+py torch,pytorch,1,599,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+qlik view,qlikview,3,56,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+real time data,realtime data,1,133,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+record keeping,recordkeeping,58,7,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+red shift,redshift,1,520,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+relationship building,relationshipbuilding,91,10,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+root cause analysis,rootcause analysis,135,15,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+scikit learn,scikitlearn,16,272,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+security +,security+,2,98,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+self motivation,selfmotivation,1,117,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+self starter,selfstarter,1,74,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+service now,servicenow,30,62,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+share point,sharepoint,1,136,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+snow flake,snowflake,2,1041,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+software development life cycle,software development lifecycle,51,23,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+spark streaming,sparkstreaming,23,51,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+sql server,sqlserver,411,10,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+story telling,storytelling,4,55,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+team building,teambuilding,60,7,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+team player,teamplayer,120,4,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+team work,teamwork,86,1223,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+team work skills,teamwork skills,1,81,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+tensor flow,tensorflow,3,673,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+time management,timemanagement,647,1,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+time management skills,timemanagement skills,59,3,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+trouble shooting,troubleshooting,1,715,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+unix / linux,unix/linux,1,305,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+unix/ linux,unix/linux,1,305,1.0,1.0,pending_manual_review,False,Character similarity only; equivalence not established
+bachelor's degree in computer science,bachelor's degree in computer sciences,67,1,0.985075,0.96875,pending_manual_review,False,Character similarity only; equivalence not established
+distributed data computing tools,distributed data/computing tools,1,70,0.983051,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+medical laboratory technician,medical laboratory technician 1,104,1,0.981818,0.961538,pending_manual_review,False,Character similarity only; equivalence not established
+medical laboratory technician,medical laboratory technician 2,104,1,0.981818,0.961538,pending_manual_review,False,Character similarity only; equivalence not established
+medical laboratory technician,medical laboratory technicians,104,1,0.981818,0.961538,pending_manual_review,False,Character similarity only; equivalence not established
+ability to work independently,ability to work independently.,76,1,0.981132,0.958333,pending_manual_review,False,Character similarity only; equivalence not established
+* natural language processing,natural language processing,1,335,0.980392,0.958333,pending_manual_review,False,Character similarity only; equivalence not established
+clinical laboratory science,clinical laboratory sciences,78,1,0.980392,0.958333,pending_manual_review,False,Character similarity only; equivalence not established
+machine learning algorithm,machine learning algorithms,1,57,0.979592,0.956522,pending_manual_review,False,Character similarity only; equivalence not established
+dimensional data modeling,dimensional data modelling,56,3,0.978723,0.869565,pending_manual_review,False,Character similarity only; equivalence not established
+* artificial intelligence,artificial intelligence,1,657,0.977778,0.952381,pending_manual_review,False,Character similarity only; equivalence not established
+* construction management,construction management,1,97,0.977778,0.952381,pending_manual_review,False,Character similarity only; equivalence not established
+ability to meet deadlines,ability to meet deadlines.,59,1,0.977778,0.952381,pending_manual_review,False,Character similarity only; equivalence not established
+application development,applications development,99,5,0.977778,0.782609,pending_manual_review,False,Character similarity only; equivalence not established
+* continuous integration,continuous integration,1,171,0.976744,0.95,pending_manual_review,False,Character similarity only; equivalence not established
+* electrical engineering,electrical engineering,1,144,0.976744,0.95,pending_manual_review,False,Character similarity only; equivalence not established
+* mechanical engineering,mechanical engineering,1,95,0.976744,0.95,pending_manual_review,False,Character similarity only; equivalence not established
+stakeholder management,stakeholders management,271,2,0.976744,0.772727,pending_manual_review,False,Character similarity only; equivalence not established
+* business intelligence,business intelligence,1,1004,0.97561,0.944444,pending_manual_review,False,Character similarity only; equivalence not established
+* microsoft office suite,microsoft office suite,2,412,0.97561,0.947368,pending_manual_review,False,Character similarity only; equivalence not established
+* organizational skills,organizational skills,1,486,0.97561,0.947368,pending_manual_review,False,Character similarity only; equivalence not established
+database architecture,database architectures,81,6,0.97561,0.947368,pending_manual_review,False,Character similarity only; equivalence not established
+fastpaced environment,fastpaced environments,114,1,0.97561,0.947368,pending_manual_review,False,Character similarity only; equivalence not established
+infrastructure as a code,infrastructure as code,3,55,0.97561,0.761905,pending_manual_review,False,Character similarity only; equivalence not established
+microsoft office suite,microsoft office suites,412,3,0.97561,0.947368,pending_manual_review,False,Character similarity only; equivalence not established
+organizational skills,organizational skills.,486,1,0.97561,0.947368,pending_manual_review,False,Character similarity only; equivalence not established
+regulatory & compliance,regulatory compliance,1,167,0.97561,0.761905,pending_manual_review,False,Character similarity only; equivalence not established
+requirement gathering,requirements gathering,19,139,0.97561,0.761905,pending_manual_review,False,Character similarity only; equivalence not established
+software architecture,software architectures,94,2,0.97561,0.947368,pending_manual_review,False,Character similarity only; equivalence not established
+system administration,systems administration,67,49,0.97561,0.761905,pending_manual_review,False,Character similarity only; equivalence not established
+time management skills,time management skills.,59,1,0.97561,0.947368,pending_manual_review,False,Character similarity only; equivalence not established
+written communication,written communications,401,5,0.97561,0.947368,pending_manual_review,False,Character similarity only; equivalence not established
+* communication skills,communication skills,2,1708,0.974359,0.944444,pending_manual_review,False,Character similarity only; equivalence not established
+* computer engineering,computer engineering,1,77,0.974359,0.944444,pending_manual_review,False,Character similarity only; equivalence not established
+* software engineering,software engineering,1,520,0.974359,0.944444,pending_manual_review,False,Character similarity only; equivalence not established
+* statistical modeling,statistical modeling,1,331,0.974359,0.944444,pending_manual_review,False,Character similarity only; equivalence not established
+cloud infrastructure,cloud infrastructures,72,5,0.974359,0.944444,pending_manual_review,False,Character similarity only; equivalence not established
+communication skills,communications skills,1708,9,0.974359,0.842105,pending_manual_review,False,Character similarity only; equivalence not established
+cross functional team,crossfunctional teams,1,81,0.974359,0.944444,pending_manual_review,False,Character similarity only; equivalence not established
+crossfunctional team,crossfunctional teams,4,81,0.974359,0.944444,pending_manual_review,False,Character similarity only; equivalence not established
+data center operation,data center operations,2,111,0.974359,0.944444,pending_manual_review,False,Character similarity only; equivalence not established
+fast pace environment,fastpaced environment,4,114,0.974359,0.75,pending_manual_review,False,Character similarity only; equivalence not established
+medical technologist,medical technologist i,129,14,0.974359,0.944444,pending_manual_review,False,Character similarity only; equivalence not established
+microsoft office suit,microsoft office suite,1,412,0.974359,0.944444,pending_manual_review,False,Character similarity only; equivalence not established
+programming language,programming languages,4,155,0.974359,0.944444,pending_manual_review,False,Character similarity only; equivalence not established
+software development,software developments,650,1,0.974359,0.944444,pending_manual_review,False,Character similarity only; equivalence not established
+statistical modeling,statistical modelling,331,38,0.974359,0.842105,pending_manual_review,False,Character similarity only; equivalence not established
+verbal communication,verbal communications,303,1,0.974359,0.944444,pending_manual_review,False,Character similarity only; equivalence not established
+* analytical thinking,analytical thinking,2,246,0.972973,0.941176,pending_manual_review,False,Character similarity only; equivalence not established
+* clinical experience,clinical experience,1,88,0.972973,0.941176,pending_manual_review,False,Character similarity only; equivalence not established
+* continuous delivery,continuous delivery,1,68,0.972973,0.941176,pending_manual_review,False,Character similarity only; equivalence not established
+* data interpretation,data interpretation,1,354,0.972973,0.941176,pending_manual_review,False,Character similarity only; equivalence not established
+* distributed systems,distributed systems,1,255,0.972973,0.941176,pending_manual_review,False,Character similarity only; equivalence not established
+* feature engineering,feature engineering,1,113,0.972973,0.941176,pending_manual_review,False,Character similarity only; equivalence not established
+* medical terminology,medical terminology,1,80,0.972973,0.941176,pending_manual_review,False,Character similarity only; equivalence not established
+* microsoft sql server,microsoft sql server,1,147,0.972973,0.941176,pending_manual_review,False,Character similarity only; equivalence not established
+communication skill,communication skills,1,1708,0.972973,0.941176,pending_manual_review,False,Character similarity only; equivalence not established
+data classification,data classifications,88,1,0.972973,0.941176,pending_manual_review,False,Character similarity only; equivalence not established
+data quality control,data quality controls,55,6,0.972973,0.941176,pending_manual_review,False,Character similarity only; equivalence not established
+data transformation,data transformations,414,14,0.972973,0.941176,pending_manual_review,False,Character similarity only; equivalence not established
+large language model,large language models,5,68,0.972973,0.941176,pending_manual_review,False,Character similarity only; equivalence not established
+predictive modeling,predictive modelling,198,14,0.972973,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+presentation skills,presentations skills,442,2,0.972973,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+probabilistic graph,probabilistic graphs,1,133,0.972973,0.941176,pending_manual_review,False,Character similarity only; equivalence not established
+process improvement,process improvements,194,11,0.972973,0.9375,pending_manual_review,False,Character similarity only; equivalence not established
+relational database,relational databases,40,309,0.972973,0.941176,pending_manual_review,False,Character similarity only; equivalence not established
+* attention to detail,attention to detail,1,1076,0.971429,0.9375,pending_manual_review,False,Character similarity only; equivalence not established
+* backup and recovery,backup and recovery,1,57,0.971429,0.9375,pending_manual_review,False,Character similarity only; equivalence not established
+* data visualization,data visualization,1,2267,0.971429,0.9375,pending_manual_review,False,Character similarity only; equivalence not established
+* project management,project management,1,1715,0.971429,0.9375,pending_manual_review,False,Character similarity only; equivalence not established
+ascp certification,ascp certifications,106,1,0.971429,0.9375,pending_manual_review,False,Character similarity only; equivalence not established
+attention to detail,attention to detail.,1076,1,0.971429,0.9375,pending_manual_review,False,Character similarity only; equivalence not established
+attention to detail,attention to details,1076,2,0.971429,0.9375,pending_manual_review,False,Character similarity only; equivalence not established
+business analytics,business/analytics,143,1,0.971429,0.722222,pending_manual_review,False,Character similarity only; equivalence not established
+cloud architecture,cloud architectures,54,10,0.971429,0.9375,pending_manual_review,False,Character similarity only; equivalence not established
+data visualization,data visualizations,2267,43,0.971429,0.9375,pending_manual_review,False,Character similarity only; equivalence not established
+datadriven insight,datadriven insights,3,64,0.971429,0.9375,pending_manual_review,False,Character similarity only; equivalence not established
+distributed system,distributed systems,1,255,0.971429,0.9375,pending_manual_review,False,Character similarity only; equivalence not established
+financial workflow,financial workflows,1,64,0.971429,0.9375,pending_manual_review,False,Character similarity only; equivalence not established
+operation research,operations research,2,84,0.971429,0.722222,pending_manual_review,False,Character similarity only; equivalence not established
+oral communication,oral communications,106,3,0.971429,0.9375,pending_manual_review,False,Character similarity only; equivalence not established
+system engineering,systems engineering,20,93,0.971429,0.722222,pending_manual_review,False,Character similarity only; equivalence not established
+* high availability,high availability,1,60,0.969697,0.933333,pending_manual_review,False,Character similarity only; equivalence not established
+* quality assurance,quality assurance,1,254,0.969697,0.933333,pending_manual_review,False,Character similarity only; equivalence not established
+* report generation,report generation,1,62,0.969697,0.933333,pending_manual_review,False,Character similarity only; equivalence not established
+* technical writing,technical writing,1,232,0.969697,0.933333,pending_manual_review,False,Character similarity only; equivalence not established
+* vendor management,vendor management,1,132,0.969697,0.933333,pending_manual_review,False,Character similarity only; equivalence not established
+advance analytics,advanced analytics,2,113,0.969697,0.705882,pending_manual_review,False,Character similarity only; equivalence not established
+amazon web service,amazon web services,1,104,0.969697,0.933333,pending_manual_review,False,Character similarity only; equivalence not established
+bachelor's degree in computer science,bachelor’s degree in computer science,67,2,0.969697,0.823529,pending_manual_review,False,Character similarity only; equivalence not established
+data architecture,data architectures,728,35,0.969697,0.933333,pending_manual_review,False,Character similarity only; equivalence not established
+data presentation,data presentations,117,1,0.969697,0.933333,pending_manual_review,False,Character similarity only; equivalence not established
+* active directory,active directory,1,82,0.967742,0.928571,pending_manual_review,False,Character similarity only; equivalence not established
+* computer science,computer science,1,1070,0.967742,0.928571,pending_manual_review,False,Character similarity only; equivalence not established
+* data engineering,data engineering,1,1698,0.967742,0.928571,pending_manual_review,False,Character similarity only; equivalence not established
+* data preparation,data preparation,1,197,0.967742,0.928571,pending_manual_review,False,Character similarity only; equivalence not established
+* machine learning,machine learning,4,2632,0.967742,0.928571,pending_manual_review,False,Character similarity only; equivalence not established
+* model deployment,model deployment,1,135,0.967742,0.928571,pending_manual_review,False,Character similarity only; equivalence not established
+* model evaluation,model evaluation,1,98,0.967742,0.928571,pending_manual_review,False,Character similarity only; equivalence not established
+bachelor's degree,bachelors degree,923,42,0.967742,0.6875,pending_manual_review,False,Character similarity only; equivalence not established
+causal inference,causal inferences,59,1,0.967742,0.928571,pending_manual_review,False,Character similarity only; equivalence not established
+causal inference,causual inference,59,1,0.967742,0.6875,pending_manual_review,False,Character similarity only; equivalence not established
+computer science,computer sciences,1070,7,0.967742,0.928571,pending_manual_review,False,Character similarity only; equivalence not established
+data integration,data integrations,861,7,0.967742,0.928571,pending_manual_review,False,Character similarity only; equivalence not established
+data requirement,data requirements,1,72,0.967742,0.928571,pending_manual_review,False,Character similarity only; equivalence not established
+google analytics,google analytics 4,85,2,0.967742,0.928571,pending_manual_review,False,Character similarity only; equivalence not established
+operating system,operating systems,2,126,0.967742,0.928571,pending_manual_review,False,Character similarity only; equivalence not established
+store procedures,stored procedures,1,141,0.967742,0.6875,pending_manual_review,False,Character similarity only; equivalence not established
+stored procedure,stored procedures,3,141,0.967742,0.928571,pending_manual_review,False,Character similarity only; equivalence not established
+strong work ethic,strong work ethic.,58,1,0.967742,0.928571,pending_manual_review,False,Character similarity only; equivalence not established
+strong work ethic,strong work ethics,58,1,0.967742,0.928571,pending_manual_review,False,Character similarity only; equivalence not established
+technical skills,technical skills:,106,3,0.967742,0.928571,pending_manual_review,False,Character similarity only; equivalence not established
+* cloud computing,cloud computing,1,1111,0.965517,0.923077,pending_manual_review,False,Character similarity only; equivalence not established
+* data governance,data governance,1,1163,0.965517,0.923077,pending_manual_review,False,Character similarity only; equivalence not established
+* data management,data management,1,1457,0.965517,0.923077,pending_manual_review,False,Character similarity only; equivalence not established
+* prioritization,prioritization,1,278,0.965517,0.923077,pending_manual_review,False,Character similarity only; equivalence not established
+* problem solving,problem solving,1,1395,0.965517,0.923077,pending_manual_review,False,Character similarity only; equivalence not established
+* problem solving,problemsolving,1,989,0.965517,0.923077,pending_manual_review,False,Character similarity only; equivalence not established
+* risk management,risk management,1,372,0.965517,0.923077,pending_manual_review,False,Character similarity only; equivalence not established
+* team management,team management,1,150,0.965517,0.923077,pending_manual_review,False,Character similarity only; equivalence not established
+* time management,time management,1,647,0.965517,0.923077,pending_manual_review,False,Character similarity only; equivalence not established
+classification,classifications,73,1,0.965517,0.923077,pending_manual_review,False,Character similarity only; equivalence not established
+data collection,data collections,408,1,0.965517,0.923077,pending_manual_review,False,Character similarity only; equivalence not established
+data extraction,data extractions,343,1,0.965517,0.923077,pending_manual_review,False,Character similarity only; equivalence not established
+data management,data management.,1457,1,0.965517,0.923077,pending_manual_review,False,Character similarity only; equivalence not established
+data protection,data protections,200,1,0.965517,0.923077,pending_manual_review,False,Character similarity only; equivalence not established
+data validation,data validations,287,1,0.965517,0.916667,pending_manual_review,False,Character similarity only; equivalence not established
+implementation,implementations,87,2,0.965517,0.923077,pending_manual_review,False,Character similarity only; equivalence not established
+infrastructure,infrastructures,64,1,0.965517,0.923077,pending_manual_review,False,Character similarity only; equivalence not established
+nonsql databases,nosql databases,2,162,0.965517,0.666667,pending_manual_review,False,Character similarity only; equivalence not established
+quality control,quality controls,337,2,0.965517,0.923077,pending_manual_review,False,Character similarity only; equivalence not established
+risk assessment,risk assessments,107,20,0.965517,0.923077,pending_manual_review,False,Character similarity only; equivalence not established
+technical skill,technical skills,1,106,0.965517,0.923077,pending_manual_review,False,Character similarity only; equivalence not established
+u.s citizenship,u.s. citizenship,1,51,0.965517,0.666667,pending_manual_review,False,Character similarity only; equivalence not established
+version control,version controls,86,1,0.965517,0.923077,pending_manual_review,False,Character similarity only; equivalence not established
+* collaboration,collaboration,1,1072,0.962963,0.916667,pending_manual_review,False,Character similarity only; equivalence not established
+* communication,communication,1,2489,0.962963,0.916667,pending_manual_review,False,Character similarity only; equivalence not established
+* data integrity,data integrity,1,425,0.962963,0.916667,pending_manual_review,False,Character similarity only; equivalence not established
+* data warehouse,data warehouse,1,256,0.962963,0.916667,pending_manual_review,False,Character similarity only; equivalence not established
+* data wrangling,data wrangling,1,90,0.962963,0.916667,pending_manual_review,False,Character similarity only; equivalence not established
+* elasticsearch,elasticsearch,1,91,0.962963,0.916667,pending_manual_review,False,Character similarity only; equivalence not established
+* record keeping,record keeping,1,58,0.962963,0.916667,pending_manual_review,False,Character similarity only; equivalence not established
+* us citizenship,us citizenship,1,72,0.962963,0.916667,pending_manual_review,False,Character similarity only; equivalence not established
+* visualization,visualization,1,115,0.962963,0.916667,pending_manual_review,False,Character similarity only; equivalence not established
+azure data lake,azure data lakes,72,1,0.962963,0.916667,pending_manual_review,False,Character similarity only; equivalence not established
+bioinformatic,bioinformatics,1,68,0.962963,0.916667,pending_manual_review,False,Character similarity only; equivalence not established
+ci / cd pipeline,ci/cd pipelines,1,71,0.962963,0.916667,pending_manual_review,False,Character similarity only; equivalence not established
+ci/cd pipeline,ci/cd pipelines,14,71,0.962963,0.916667,pending_manual_review,False,Character similarity only; equivalence not established
+ci/cd pipelines,cicd pipelines,71,2,0.962963,0.642857,pending_manual_review,False,Character similarity only; equivalence not established
+cloud platform,cloud platforms,17,112,0.962963,0.916667,pending_manual_review,False,Character similarity only; equivalence not established
+collaboration,collaboration.,1072,1,0.962963,0.916667,pending_manual_review,False,Character similarity only; equivalence not established
+collaboration,collaborations,1072,1,0.962963,0.916667,pending_manual_review,False,Character similarity only; equivalence not established
+communication,communications,2489,37,0.962963,0.916667,pending_manual_review,False,Character similarity only; equivalence not established
+configuration,configurations,54,5,0.962963,0.916667,pending_manual_review,False,Character similarity only; equivalence not established
+data & analytics,data analytics,8,1381,0.962963,0.642857,pending_manual_review,False,Character similarity only; equivalence not established
+data analytics,data/analytics,1381,1,0.962963,0.642857,pending_manual_review,False,Character similarity only; equivalence not established
+data architect,data architects,108,3,0.962963,0.916667,pending_manual_review,False,Character similarity only; equivalence not established
+data migration,data migrations,282,13,0.962963,0.916667,pending_manual_review,False,Character similarity only; equivalence not established
+data retrieval,data retrieval.,73,1,0.962963,0.916667,pending_manual_review,False,Character similarity only; equivalence not established
+data structure,data structures,20,264,0.962963,0.916667,pending_manual_review,False,Character similarity only; equivalence not established
+data warehouse,data warehouses,256,144,0.962963,0.916667,pending_manual_review,False,Character similarity only; equivalence not established
+data warehouses,datawarehouse,144,11,0.962963,0.916667,pending_manual_review,False,Character similarity only; equivalence not established
+graph database,graph databases,2,85,0.962963,0.916667,pending_manual_review,False,Character similarity only; equivalence not established
+master's degree,masters degree,292,30,0.962963,0.642857,pending_manual_review,False,Character similarity only; equivalence not established
+microsft excel,microsoft excel,1,316,0.962963,0.642857,pending_manual_review,False,Character similarity only; equivalence not established
+microsstrategy,microstrategy,1,56,0.962963,0.769231,pending_manual_review,False,Character similarity only; equivalence not established
+neural network,neural networks,4,92,0.962963,0.916667,pending_manual_review,False,Character similarity only; equivalence not established
+nosql database,nosql databases,8,162,0.962963,0.916667,pending_manual_review,False,Character similarity only; equivalence not established
+record keeping,records keeping,58,1,0.962963,0.642857,pending_manual_review,False,Character similarity only; equivalence not established
+standard operating procedures,standard operation procedures,56,1,0.962963,0.724138,pending_manual_review,False,Character similarity only; equivalence not established
+trend analysis,trends analysis,71,1,0.962963,0.642857,pending_manual_review,False,Character similarity only; equivalence not established
+u.s citizenship,us citizenship,1,72,0.962963,0.769231,pending_manual_review,False,Character similarity only; equivalence not established
+visualization,visualizations,115,23,0.962963,0.916667,pending_manual_review,False,Character similarity only; equivalence not established
+* data analysis,data analysis,2,3227,0.96,0.909091,pending_manual_review,False,Character similarity only; equivalence not established
+* data cleaning,data cleaning,1,206,0.96,0.909091,pending_manual_review,False,Character similarity only; equivalence not established
+* data pipeline,data pipeline,1,65,0.96,0.909091,pending_manual_review,False,Character similarity only; equivalence not established
+* data security,data security,1,669,0.96,0.909091,pending_manual_review,False,Character similarity only; equivalence not established
+* deep learning,deep learning,3,604,0.96,0.909091,pending_manual_review,False,Character similarity only; equivalence not established
+architecture,architectures,103,6,0.96,0.909091,pending_manual_review,False,Character similarity only; equivalence not established
+best practice,best practices,1,83,0.96,0.909091,pending_manual_review,False,Character similarity only; equivalence not established
+cloud service,cloud services,3,125,0.96,0.909091,pending_manual_review,False,Character similarity only; equivalence not established
+data analysis,data analysis.,3227,1,0.96,0.909091,pending_manual_review,False,Character similarity only; equivalence not established
+data analytic,data analytics,1,1381,0.96,0.909091,pending_manual_review,False,Character similarity only; equivalence not established
+data cleaning,data cleansing,206,307,0.96,0.615385,pending_manual_review,False,Character similarity only; equivalence not established
+data engineer,data engineers,59,12,0.96,0.909091,pending_manual_review,False,Character similarity only; equivalence not established
+data modeling,data modelling,1498,175,0.96,0.75,pending_manual_review,False,Character similarity only; equivalence not established
+data pipeline,data pipelines,65,760,0.96,0.909091,pending_manual_review,False,Character similarity only; equivalence not established
+data platform,data platforms,45,80,0.96,0.909091,pending_manual_review,False,Character similarity only; equivalence not established
+installation,installations,58,4,0.96,0.909091,pending_manual_review,False,Character similarity only; equivalence not established
+microservice,microservices,1,194,0.96,0.909091,pending_manual_review,False,Character similarity only; equivalence not established
+natural langauge processing,natural language processing,1,335,0.96,0.703704,pending_manual_review,False,Character similarity only; equivalence not established
+optimization,optimizations,191,2,0.96,0.909091,pending_manual_review,False,Character similarity only; equivalence not established
+organization,organizations,194,1,0.96,0.909091,pending_manual_review,False,Character similarity only; equivalence not established
+presentation,presentations,160,67,0.96,0.909091,pending_manual_review,False,Character similarity only; equivalence not established
+system design,system designs,87,1,0.96,0.909091,pending_manual_review,False,Character similarity only; equivalence not established
+system design,systems design,87,18,0.96,0.615385,pending_manual_review,False,Character similarity only; equivalence not established
+configuration management,it configuration management,80,3,0.958333,0.913043,pending_manual_review,False,Character similarity only; equivalence not established
+* azure dev ops,azure devops,1,126,0.956522,0.9,pending_manual_review,False,Character similarity only; equivalence not established
+* data quality,data quality,2,915,0.956522,0.9,pending_manual_review,False,Character similarity only; equivalence not established
+* data science,data science,3,1656,0.956522,0.9,pending_manual_review,False,Character similarity only; equivalence not established
+* scalability,scalability,1,182,0.956522,0.9,pending_manual_review,False,Character similarity only; equivalence not established
+apache spark,apache spark™,306,1,0.956522,0.9,pending_manual_review,False,Character similarity only; equivalence not established
+application development,it application development,99,4,0.956522,0.909091,pending_manual_review,False,Character similarity only; equivalence not established
+azure dev/ops,azure devops,2,126,0.956522,0.583333,pending_manual_review,False,Character similarity only; equivalence not established
+c programming,programming,1,265,0.956522,0.9,pending_manual_review,False,Character similarity only; equivalence not established
+data analyst,data analysts,80,8,0.956522,0.9,pending_manual_review,False,Character similarity only; equivalence not established
+data catalog,data catalogs,57,5,0.956522,0.888889,pending_manual_review,False,Character similarity only; equivalence not established
+data lineage,data lineages,141,1,0.956522,0.9,pending_manual_review,False,Character similarity only; equivalence not established
+data mapping,data mappings,160,5,0.956522,0.9,pending_manual_review,False,Character similarity only; equivalence not established
+data product,data products,3,70,0.956522,0.9,pending_manual_review,False,Character similarity only; equivalence not established
+data science,data sciences,1656,13,0.956522,0.9,pending_manual_review,False,Character similarity only; equivalence not established
+data storage,data storages,235,1,0.956522,0.9,pending_manual_review,False,Character similarity only; equivalence not established
+el pipelines,etl pipelines,1,126,0.956522,0.727273,pending_manual_review,False,Character similarity only; equivalence not established
+eprocurement,procurement,1,55,0.956522,0.9,pending_manual_review,False,Character similarity only; equivalence not established
+etl pipeline,etl pipelines,47,126,0.956522,0.9,pending_manual_review,False,Character similarity only; equivalence not established
+fda approval,fda approvals,3,64,0.956522,0.9,pending_manual_review,False,Character similarity only; equivalence not established
+integration,integrations,64,7,0.956522,0.9,pending_manual_review,False,Character similarity only; equivalence not established
+m programming,programming,1,265,0.956522,0.9,pending_manual_review,False,Character similarity only; equivalence not established
+negotiation,negotiations,118,10,0.956522,0.9,pending_manual_review,False,Character similarity only; equivalence not established
+paid holiday,paid holidays,1,63,0.956522,0.9,pending_manual_review,False,Character similarity only; equivalence not established
+performance,performances,78,1,0.956522,0.9,pending_manual_review,False,Character similarity only; equivalence not established
+performance optimisation,performance optimization,2,116,0.956522,0.75,pending_manual_review,False,Character similarity only; equivalence not established
+programming,r programming,265,40,0.956522,0.9,pending_manual_review,False,Character similarity only; equivalence not established
+spreadsheet,spreadsheets,17,53,0.956522,0.9,pending_manual_review,False,Character similarity only; equivalence not established
+transformer,transformers,4,55,0.956522,0.9,pending_manual_review,False,Character similarity only; equivalence not established
+unit testing,unit testings,222,1,0.956522,0.9,pending_manual_review,False,Character similarity only; equivalence not established
+data center construction,data centre construction,53,1,0.954545,0.666667,pending_manual_review,False,Character similarity only; equivalence not established
+data visualisation tools,data visualization tools,2,92,0.954545,0.73913,pending_manual_review,False,Character similarity only; equivalence not established
+ml workflow orchestration,workflow orchestration,3,126,0.954545,0.9,pending_manual_review,False,Character similarity only; equivalence not established
+streaming applications,streaming ml applications,122,1,0.954545,0.73913,pending_manual_review,False,Character similarity only; equivalence not established
+* automation,automation,1,378,0.952381,0.888889,pending_manual_review,False,Character similarity only; equivalence not established
+* data mining,data mining,1,987,0.952381,0.888889,pending_manual_review,False,Character similarity only; equivalence not established
+* databricks,databricks,1,497,0.952381,0.888889,pending_manual_review,False,Character similarity only; equivalence not established
+* deployment,deployment,1,168,0.952381,0.888889,pending_manual_review,False,Character similarity only; equivalence not established
+* kubernetes,kubernetes,2,562,0.952381,0.888889,pending_manual_review,False,Character similarity only; equivalence not established
+* scheduling,scheduling,1,147,0.952381,0.888889,pending_manual_review,False,Character similarity only; equivalence not established
+* statistics,statistics,3,985,0.952381,0.888889,pending_manual_review,False,Character similarity only; equivalence not established
+* tensorflow,tensorflow,1,673,0.952381,0.888889,pending_manual_review,False,Character similarity only; equivalence not established
+ai software architecture,software architecture,1,94,0.952381,0.9,pending_manual_review,False,Character similarity only; equivalence not established
+business intelligence,it business intelligence,1004,1,0.952381,0.894737,pending_manual_review,False,Character similarity only; equivalence not established
+code review,code reviews,82,89,0.952381,0.888889,pending_manual_review,False,Character similarity only; equivalence not established
+data center,data centers,60,39,0.952381,0.888889,pending_manual_review,False,Character similarity only; equivalence not established
+data center,datas center,60,1,0.952381,0.545455,pending_manual_review,False,Character similarity only; equivalence not established
+deployment,deployments,168,6,0.952381,0.888889,pending_manual_review,False,Character similarity only; equivalence not established
+evaluation,evaluations,53,4,0.952381,0.888889,pending_manual_review,False,Character similarity only; equivalence not established
+initiative,initiatives,135,2,0.952381,0.888889,pending_manual_review,False,Character similarity only; equivalence not established
+innovation,innovations,242,1,0.952381,0.888889,pending_manual_review,False,Character similarity only; equivalence not established
+it regulatory compliance,regulatory compliance,9,167,0.952381,0.9,pending_manual_review,False,Character similarity only; equivalence not established
+matpilotlib,matplotlib,1,67,0.952381,0.545455,pending_manual_review,False,Character similarity only; equivalence not established
+motivation,motivations,66,1,0.952381,0.888889,pending_manual_review,False,Character similarity only; equivalence not established
+negotiation,negotiaton,118,1,0.952381,0.545455,pending_manual_review,False,Character similarity only; equivalence not established
+pivot table,pivot tables,4,70,0.952381,0.888889,pending_manual_review,False,Character similarity only; equivalence not established
+pivot tables,pivottable,70,2,0.952381,0.888889,pending_manual_review,False,Character similarity only; equivalence not established
+postgres sql,postgresql,10,233,0.952381,0.7,pending_manual_review,False,Character similarity only; equivalence not established
+postgresql,postgressql,233,1,0.952381,0.7,pending_manual_review,False,Character similarity only; equivalence not established
+regression,regressions,97,8,0.952381,0.888889,pending_manual_review,False,Character similarity only; equivalence not established
+scikit lean,scikitlearn,1,272,0.952381,0.7,pending_manual_review,False,Character similarity only; equivalence not established
+scikitlean,scikitlearn,1,272,0.952381,0.7,pending_manual_review,False,Character similarity only; equivalence not established
+simulation,simulations,54,12,0.952381,0.888889,pending_manual_review,False,Character similarity only; equivalence not established
+validation,validations,63,1,0.952381,0.888889,pending_manual_review,False,Character similarity only; equivalence not established
+ai software development,software development,1,650,0.95,0.894737,pending_manual_review,False,Character similarity only; equivalence not established
+data center operations,data centre operations,111,3,0.95,0.636364,pending_manual_review,False,Character similarity only; equivalence not established
+it software development,software development,1,650,0.95,0.894737,pending_manual_review,False,Character similarity only; equivalence not established
+medical technologist,medical technologist ii,129,14,0.95,0.894737,pending_manual_review,False,Character similarity only; equivalence not established
+ml software development,software development,1,650,0.95,0.894737,pending_manual_review,False,Character similarity only; equivalence not established
+organisational skills,organizational skills,3,486,0.95,0.714286,pending_manual_review,False,Character similarity only; equivalence not established
+programming languages,r programming language,155,4,0.95,0.894737,pending_manual_review,False,Character similarity only; equivalence not established
+quantitative analyses,quantitative analysis,2,120,0.95,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+* bitbucket,bitbucket,1,51,0.947368,0.875,pending_manual_review,False,Character similarity only; equivalence not established
+* cassandra,cassandra,1,365,0.947368,0.875,pending_manual_review,False,Character similarity only; equivalence not established
+* data entry,data entry,1,326,0.947368,0.875,pending_manual_review,False,Character similarity only; equivalence not established
+* databases,databases,2,352,0.947368,0.875,pending_manual_review,False,Character similarity only; equivalence not established
+* mapreduce,mapreduce,1,288,0.947368,0.875,pending_manual_review,False,Character similarity only; equivalence not established
+* reporting,reporting,2,812,0.947368,0.875,pending_manual_review,False,Character similarity only; equivalence not established
+* snowflake,snowflake,1,1041,0.947368,0.875,pending_manual_review,False,Character similarity only; equivalence not established
+a/b testing,ab testing,328,9,0.947368,0.666667,pending_manual_review,False,Character similarity only; equivalence not established
+algorithm,algorithms,4,229,0.947368,0.875,pending_manual_review,False,Character similarity only; equivalence not established
+angular js,angular.js,51,1,0.947368,0.5,pending_manual_review,False,Character similarity only; equivalence not established
+crossfunction teams,crossfunctional teams,1,81,0.947368,0.7,pending_manual_review,False,Character similarity only; equivalence not established
+dashboard,dashboards,18,180,0.947368,0.875,pending_manual_review,False,Character similarity only; equivalence not established
+data entry,data entry.,326,1,0.947368,0.875,pending_manual_review,False,Character similarity only; equivalence not established
+data infrastructure,data infrastructure ai,118,1,0.947368,0.888889,pending_manual_review,False,Character similarity only; equivalence not established
+data model,data models,47,148,0.947368,0.875,pending_manual_review,False,Character similarity only; equivalence not established
+data standardisation,data standardization,2,95,0.947368,0.7,pending_manual_review,False,Character similarity only; equivalence not established
+database management,it database management,236,1,0.947368,0.888889,pending_manual_review,False,Character similarity only; equivalence not established
+databrick,databricks,1,497,0.947368,0.875,pending_manual_review,False,Character similarity only; equivalence not established
+delta lake,delta lakes,53,3,0.947368,0.875,pending_manual_review,False,Character similarity only; equivalence not established
+diversity,idiversity,156,1,0.947368,0.875,pending_manual_review,False,Character similarity only; equivalence not established
+evaluation,valuation,53,4,0.947368,0.875,pending_manual_review,False,Character similarity only; equivalence not established
+hr information systems,information systems,3,185,0.947368,0.888889,pending_manual_review,False,Character similarity only; equivalence not established
+infrastructure as code,infrastructure code,55,1,0.947368,0.7,pending_manual_review,False,Character similarity only; equivalence not established
+map/reduce,mapreduce,7,288,0.947368,0.5,pending_manual_review,False,Character similarity only; equivalence not established
+ml systems engineering,systems engineering,2,93,0.947368,0.888889,pending_manual_review,False,Character similarity only; equivalence not established
+operation,operations,4,90,0.947368,0.875,pending_manual_review,False,Character similarity only; equivalence not established
+organization skills,organizational skills,40,486,0.947368,0.7,pending_manual_review,False,Character similarity only; equivalence not established
+postgresql,postresql,233,1,0.947368,0.5,pending_manual_review,False,Character similarity only; equivalence not established
+postgresql,potgresql,233,1,0.947368,0.5,pending_manual_review,False,Character similarity only; equivalence not established
+procedure,procedures,1,57,0.947368,0.875,pending_manual_review,False,Character similarity only; equivalence not established
+snowflake,snowflakes,1041,3,0.947368,0.875,pending_manual_review,False,Character similarity only; equivalence not established
+sql server,sql servers,411,1,0.947368,0.875,pending_manual_review,False,Character similarity only; equivalence not established
+sql server,sql*server,411,1,0.947368,0.5,pending_manual_review,False,Character similarity only; equivalence not established
+sql server,sql/server,411,1,0.947368,0.5,pending_manual_review,False,Character similarity only; equivalence not established
+statistical analyses,statistical analysis,20,594,0.947368,0.789474,pending_manual_review,False,Character similarity only; equivalence not established
+supervised learning,unsupervised learning,66,54,0.947368,0.888889,pending_manual_review,False,Character similarity only; equivalence not established
+techincal leadership,technical leadership,1,80,0.947368,0.619048,pending_manual_review,False,Character similarity only; equivalence not established
+* system engineering,systems engineering,1,93,0.944444,0.684211,pending_manual_review,False,Character similarity only; equivalence not established
+bi project management,project management,2,1715,0.944444,0.882353,pending_manual_review,False,Character similarity only; equivalence not established
+db performance tuning,performance tuning,2,217,0.944444,0.882353,pending_manual_review,False,Character similarity only; equivalence not established
+it project management,project management,6,1715,0.944444,0.882353,pending_manual_review,False,Character similarity only; equivalence not established
+it team collaboration,team collaboration,1,137,0.944444,0.882353,pending_manual_review,False,Character similarity only; equivalence not established
+program management,programme management,114,3,0.944444,0.777778,pending_manual_review,False,Character similarity only; equivalence not established
+rational databases,relational databases,1,309,0.944444,0.777778,pending_manual_review,False,Character similarity only; equivalence not established
+sc security clearance,security clearance,3,59,0.944444,0.882353,pending_manual_review,False,Character similarity only; equivalence not established
+security clearance,uk security clearance,59,2,0.944444,0.882353,pending_manual_review,False,Character similarity only; equivalence not established
+statistic analysis,statistical analysis,1,594,0.944444,0.777778,pending_manual_review,False,Character similarity only; equivalence not established
+bachelor's degree in computer science,bachelor's degree in it or computer science,67,1,0.942857,0.783784,pending_manual_review,False,Character similarity only; equivalence not established
+* data lake,data lake,1,178,0.941176,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+* dynamodb,dynamodb,1,78,0.941176,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+* redshift,redshift,1,520,0.941176,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+ai model development,model development,1,74,0.941176,0.875,pending_manual_review,False,Character similarity only; equivalence not established
+analytic,analytics,3,427,0.941176,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+autonnomy,autonomy,1,141,0.941176,0.625,pending_manual_review,False,Character similarity only; equivalence not established
+casandra,cassandra,2,365,0.941176,0.625,pending_manual_review,False,Character similarity only; equivalence not established
+change management,it change management,267,2,0.941176,0.866667,pending_manual_review,False,Character similarity only; equivalence not established
+data base,databases,2,352,0.941176,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+data flow,data flows,43,52,0.941176,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+data flows,dataflow,52,30,0.941176,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+data lake,data lakes,178,198,0.941176,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+data lake,datalakes,178,1,0.941176,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+data lakes,datalake,198,5,0.941176,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+data presentation,data representation,117,60,0.941176,0.666667,pending_manual_review,False,Character similarity only; equivalence not established
+data visualisation,data visualization,20,2267,0.941176,0.666667,pending_manual_review,False,Character similarity only; equivalence not established
+database,databases,61,352,0.941176,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+economic,economics,1,207,0.941176,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+experiment design,experimental design,26,62,0.941176,0.666667,pending_manual_review,False,Character similarity only; equivalence not established
+financial analysis,financial analysts,106,3,0.941176,0.764706,pending_manual_review,False,Character similarity only; equivalence not established
+high availability,highly availability,60,1,0.941176,0.666667,pending_manual_review,False,Character similarity only; equivalence not established
+ml model development,model development,2,74,0.941176,0.875,pending_manual_review,False,Character similarity only; equivalence not established
+modeling,modelling,128,12,0.941176,0.625,pending_manual_review,False,Character similarity only; equivalence not established
+network os,networks,1,65,0.941176,0.625,pending_manual_review,False,Character similarity only; equivalence not established
+postgres,postgress,177,1,0.941176,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+postgres,prostgres,177,1,0.941176,0.625,pending_manual_review,False,Character similarity only; equivalence not established
+qlickview,qlikview,1,56,0.941176,0.444444,pending_manual_review,False,Character similarity only; equivalence not established
+security,security +,238,2,0.941176,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+security,security+,238,98,0.941176,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+software,software:,59,8,0.941176,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+software,softwares,59,2,0.941176,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+teradata,terradata,80,3,0.941176,0.625,pending_manual_review,False,Character similarity only; equivalence not established
+teraform,terraform,2,205,0.941176,0.625,pending_manual_review,False,Character similarity only; equivalence not established
+training,trainings,247,2,0.941176,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+aid performance optimization,performance optimization,1,116,0.938776,0.875,pending_manual_review,False,Character similarity only; equivalence not established
+dimensional and data modeling,dimensional data modeling,1,56,0.938776,0.730769,pending_manual_review,False,Character similarity only; equivalence not established
+gpu performance optimization,performance optimization,1,116,0.938776,0.875,pending_manual_review,False,Character similarity only; equivalence not established
+performance optimization,sql performance optimization,116,1,0.938776,0.875,pending_manual_review,False,Character similarity only; equivalence not established
+ab experimentation,experimentation,1,199,0.9375,0.866667,pending_manual_review,False,Character similarity only; equivalence not established
+ai machine learning,machine learning,1,2632,0.9375,0.866667,pending_manual_review,False,Character similarity only; equivalence not established
+bachelor's degree,bachelor’s degree,923,28,0.9375,0.647059,pending_manual_review,False,Character similarity only; equivalence not established
+bachelor's degree,bachleor's degree,923,1,0.9375,0.555556,pending_manual_review,False,Character similarity only; equivalence not established
+business analysis,business analysts,321,6,0.9375,0.75,pending_manual_review,False,Character similarity only; equivalence not established
+containerisation,containerization,2,84,0.9375,0.647059,pending_manual_review,False,Character similarity only; equivalence not established
+customer service,it customer service,410,1,0.9375,0.866667,pending_manual_review,False,Character similarity only; equivalence not established
+experimentation,ml experimentation,199,4,0.9375,0.866667,pending_manual_review,False,Character similarity only; equivalence not established
+independent work,independent worker,127,1,0.9375,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+it troubleshooting,troubleshooting,2,715,0.9375,0.866667,pending_manual_review,False,Character similarity only; equivalence not established
+ml model evaluation,model evaluation,1,98,0.9375,0.866667,pending_manual_review,False,Character similarity only; equivalence not established
+application api development,application development,1,99,0.93617,0.72,pending_manual_review,False,Character similarity only; equivalence not established
+application development,ivr application development,99,1,0.93617,0.869565,pending_manual_review,False,Character similarity only; equivalence not established
+application development,web application development,99,2,0.93617,0.869565,pending_manual_review,False,Character similarity only; equivalence not established
+database administration,db2 database administration,257,2,0.93617,0.869565,pending_manual_review,False,Character similarity only; equivalence not established
+database administration,geodatabase administration,257,1,0.93617,0.869565,pending_manual_review,False,Character similarity only; equivalence not established
+database administration,sql database administration,257,1,0.93617,0.869565,pending_manual_review,False,Character similarity only; equivalence not established
+distributed data and computing tools,distributed data/computing tools,6,70,0.935484,0.757576,pending_manual_review,False,Character similarity only; equivalence not established
+* airflow,airflow,1,413,0.933333,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+* big data,big data,1,627,0.933333,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+* biology,biology,1,62,0.933333,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+* english,english,1,97,0.933333,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+* jenkins,jenkins,1,206,0.933333,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+* kinesis,kinesis,1,62,0.933333,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+* mongodb,mongodb,1,293,0.933333,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+* pytorch,pytorch,1,599,0.933333,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+3d data structures,data structures,1,264,0.933333,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+ai implementation,implementation,1,87,0.933333,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+ai infrastructure,infrastructure,2,64,0.933333,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+analytic skills,analytical skills,18,1205,0.933333,0.625,pending_manual_review,False,Character similarity only; equivalence not established
+bachelor degree,bachelor's degree,5,923,0.933333,0.625,pending_manual_review,False,Character similarity only; equivalence not established
+caching,coaching,4,121,0.933333,0.571429,pending_manual_review,False,Character similarity only; equivalence not established
+casual inference,causal inference,1,59,0.933333,0.529412,pending_manual_review,False,Character similarity only; equivalence not established
+classification,declassification,73,1,0.933333,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+cloud db platforms,cloud platforms,1,112,0.933333,0.625,pending_manual_review,False,Character similarity only; equivalence not established
+computer vision,computer vision ai,206,1,0.933333,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+crossfunctional collaboration,crossfunctional data collaboration,176,1,0.933333,0.733333,pending_manual_review,False,Character similarity only; equivalence not established
+crossfunctional collaboration,crossfunctional team collaboration,176,11,0.933333,0.733333,pending_manual_review,False,Character similarity only; equivalence not established
+cs data structures,data structures,1,264,0.933333,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+data governance,hr data governance,1163,2,0.933333,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+data integration,data interaction,861,1,0.933333,0.444444,pending_manual_review,False,Character similarity only; equivalence not established
+data management,hr data management,1457,3,0.933333,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+data protection,eu data protection,200,1,0.933333,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+data protection,uk data protection,200,1,0.933333,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+data sops,dataops,1,51,0.933333,0.375,pending_manual_review,False,Character similarity only; equivalence not established
+detailed oriented,detailoriented,1,87,0.933333,0.625,pending_manual_review,False,Character similarity only; equivalence not established
+eprivacy,privacy,1,60,0.933333,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+etl tool,etl tools,2,95,0.933333,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+finance,finances,227,2,0.933333,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+healthcare data,us healthcare data,79,1,0.933333,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+information technology,information technology law,199,2,0.933333,0.863636,pending_manual_review,False,Character similarity only; equivalence not established
+infrastructure,it infrastructure,64,22,0.933333,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+infrastructure,ml infrastructure,64,4,0.933333,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+infrastructure,vm infrastructure,64,1,0.933333,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+it risk management,risk management,1,372,0.933333,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+it team leadership,team leadership,1,265,0.933333,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+management information system (mis),management information systems,2,51,0.933333,0.806452,pending_manual_review,False,Character similarity only; equivalence not established
+mechanical documentation,technical documentation,1,58,0.933333,0.708333,pending_manual_review,False,Character similarity only; equivalence not established
+network,networks,22,65,0.933333,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+power b&i,power bi,1,1031,0.933333,0.571429,pending_manual_review,False,Character similarity only; equivalence not established
+power b&i,powerbi,1,375,0.933333,0.571429,pending_manual_review,False,Character similarity only; equivalence not established
+statistical / ml techniques,statistical techniques,1,120,0.933333,0.782609,pending_manual_review,False,Character similarity only; equivalence not established
+statistical techniques,statistical/ml techniques,120,4,0.933333,0.782609,pending_manual_review,False,Character similarity only; equivalence not established
+structured data,unstructured data,57,66,0.933333,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+standard operating procedure (sop),standard operating procedures,1,56,0.931034,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+artificial intelligence,artificial intelligent,657,1,0.930233,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+data base administrator,database administration,1,257,0.930233,0.772727,pending_manual_review,False,Character similarity only; equivalence not established
+database administration,database administrator,257,12,0.930233,0.772727,pending_manual_review,False,Character similarity only; equivalence not established
+database administration,dataset administration,257,1,0.930233,0.625,pending_manual_review,False,Character similarity only; equivalence not established
+dax programming languages,programming languages,1,155,0.930233,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+dimensional data model,dimensional data modeling,3,56,0.930233,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+ehs master data management,master data management,3,152,0.930233,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+equipment maintenance,gym equipment maintenance,59,1,0.930233,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+hr systems administration,system administration,1,67,0.930233,0.695652,pending_manual_review,False,Character similarity only; equivalence not established
+ibm master data management,master data management,1,152,0.930233,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+programming languages,programming languages api,155,1,0.930233,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+programming languages,sql programming languages,155,1,0.930233,0.857143,pending_manual_review,False,Character similarity only; equivalence not established
+* data warehouse,data warehouses,1,144,0.928571,0.846154,pending_manual_review,False,Character similarity only; equivalence not established
+ability to work under pressure,ability to work well under pressure,54,1,0.928571,0.733333,pending_manual_review,False,Character similarity only; equivalence not established
+ai best practices,best practices,1,83,0.928571,0.846154,pending_manual_review,False,Character similarity only; equivalence not established
+ai model training,model training,2,99,0.928571,0.846154,pending_manual_review,False,Character similarity only; equivalence not established
+best practices,ml best practices,83,1,0.928571,0.846154,pending_manual_review,False,Character similarity only; equivalence not established
+collaboration,it collaboration,1072,3,0.928571,0.846154,pending_manual_review,False,Character similarity only; equivalence not established
+commissioning,decommissioning,56,4,0.928571,0.846154,pending_manual_review,False,Character similarity only; equivalence not established
+communication,fm communication,2489,1,0.928571,0.846154,pending_manual_review,False,Character similarity only; equivalence not established
+data analytics,hr data analytics,1381,2,0.928571,0.846154,pending_manual_review,False,Character similarity only; equivalence not established
+documentation,i9 documentation,404,2,0.928571,0.846154,pending_manual_review,False,Character similarity only; equivalence not established
+erosion control,version control,2,86,0.928571,0.6,pending_manual_review,False,Character similarity only; equivalence not established
+exam management,team management,4,150,0.928571,0.714286,pending_manual_review,False,Character similarity only; equivalence not established
+master's degree,masters' degree,292,1,0.928571,0.5,pending_manual_review,False,Character similarity only; equivalence not established
+master's degree,masters’ degree,292,1,0.928571,0.5,pending_manual_review,False,Character similarity only; equivalence not established
+master's degree,master’s degree,292,7,0.928571,0.6,pending_manual_review,False,Character similarity only; equivalence not established
+microsfot excel,microsoft excel,1,316,0.928571,0.5,pending_manual_review,False,Character similarity only; equivalence not established
+ml orchestration,orchestration,2,55,0.928571,0.846154,pending_manual_review,False,Character similarity only; equivalence not established
+model retraining,model training,3,99,0.928571,0.6,pending_manual_review,False,Character similarity only; equivalence not established
+prioritisation,prioritization,3,278,0.928571,0.6,pending_manual_review,False,Character similarity only; equivalence not established
+u.s. citizenship,us citizenship,51,72,0.928571,0.6,pending_manual_review,False,Character similarity only; equivalence not established
+virtualisation,virtualization,2,99,0.928571,0.6,pending_manual_review,False,Character similarity only; equivalence not established
+amt medical technologist,medical technologist,1,129,0.926829,0.85,pending_manual_review,False,Character similarity only; equivalence not established
+aws big data technologies,big data technologies,5,207,0.926829,0.85,pending_manual_review,False,Character similarity only; equivalence not established
+aws cloud infrastructure,cloud infrastructure,2,72,0.926829,0.85,pending_manual_review,False,Character similarity only; equivalence not established
+bi/software development,software development,1,650,0.926829,0.85,pending_manual_review,False,Character similarity only; equivalence not established
+big data etl technologies,big data technologies,1,207,0.926829,0.681818,pending_manual_review,False,Character similarity only; equivalence not established
+business development,new business development,95,3,0.926829,0.85,pending_manual_review,False,Character similarity only; equivalence not established
+database development,edc database development,110,1,0.926829,0.85,pending_manual_review,False,Character similarity only; equivalence not established
+database development,sql database development,110,2,0.926829,0.85,pending_manual_review,False,Character similarity only; equivalence not established
+database maintenance,kpi database maintenance,55,1,0.926829,0.85,pending_manual_review,False,Character similarity only; equivalence not established
+geostatistical analysis,statistical analysis,1,594,0.926829,0.85,pending_manual_review,False,Character similarity only; equivalence not established
+machine learning (ml),machine learning (ml) ops,60,5,0.926829,0.85,pending_manual_review,False,Character similarity only; equivalence not established
+medical lab technologist,medical technologist,2,129,0.926829,0.681818,pending_manual_review,False,Character similarity only; equivalence not established
+nonrelational databases,relational databases,26,309,0.926829,0.85,pending_manual_review,False,Character similarity only; equivalence not established
+nonverbal communication,verbal communication,2,303,0.926829,0.85,pending_manual_review,False,Character similarity only; equivalence not established
+quantitative analysis,quantitative analytics,120,5,0.926829,0.681818,pending_manual_review,False,Character similarity only; equivalence not established
+relational databases,sql relational databases,309,1,0.926829,0.85,pending_manual_review,False,Character similarity only; equivalence not established
+bs in clinical laboratory science,clinical laboratory science,1,78,0.925926,0.851852,pending_manual_review,False,Character similarity only; equivalence not established
+* data cleaning,data cleansing,1,307,0.923077,0.571429,pending_manual_review,False,Character similarity only; equivalence not established
+* data pipeline,data pipelines,1,760,0.923077,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+* devops,devops,1,478,0.923077,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+* docker,docker,2,505,0.923077,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+* github,github,1,165,0.923077,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+* hadoop,hadoop,1,1048,0.923077,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+* kanban,kanban,1,131,0.923077,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+* lambda,lambda,1,124,0.923077,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+* python,python,4,4755,0.923077,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+ai deep learning,deep learning,1,604,0.923077,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+architecture,bi architecture,103,2,0.923077,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+architecture,db architecture,103,1,0.923077,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+architecture,dc architecture,103,1,0.923077,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+architecture,hw architecture,103,2,0.923077,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+architecture,it architecture,103,1,0.923077,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+architecture,ml architecture,103,1,0.923077,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+azure synapse,or azure synapse,72,1,0.923077,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+bi tool,bi tools,2,63,0.923077,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+big data infrastructure,data infrastructure,6,118,0.923077,0.842105,pending_manual_review,False,Character similarity only; equivalence not established
+cap proficiency testing,proficiency testing,1,61,0.923077,0.842105,pending_manual_review,False,Character similarity only; equivalence not established
+clinical experience,clinical lab experience,88,1,0.923077,0.666667,pending_manual_review,False,Character similarity only; equivalence not established
+collaborating,collaboration,3,1072,0.923077,0.692308,pending_manual_review,False,Character similarity only; equivalence not established
+communicating,communication,3,2489,0.923077,0.692308,pending_manual_review,False,Character similarity only; equivalence not established
+data analysis,hr data analysis,3227,4,0.923077,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+data analysis,qc data analysis,3227,1,0.923077,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+data analysis,si data analysis,3227,1,0.923077,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+data asset development,database development,2,110,0.923077,0.458333,pending_manual_review,False,Character similarity only; equivalence not established
+data engineer,data engineer iv,59,1,0.923077,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+data exporting,data reporting,1,329,0.923077,0.466667,pending_manual_review,False,Character similarity only; equivalence not established
+data infrastructure,data/ml infrastructure,118,1,0.923077,0.666667,pending_manual_review,False,Character similarity only; equivalence not established
+data interpretation,mfl data interpretation,354,1,0.923077,0.842105,pending_manual_review,False,Character similarity only; equivalence not established
+data security,it data security,669,1,0.923077,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+data strategy,uk data strategy,140,1,0.923077,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+database architecture,dataset architecture,81,1,0.923077,0.590909,pending_manual_review,False,Character similarity only; equivalence not established
+database management,geodatabase management,236,1,0.923077,0.842105,pending_manual_review,False,Character similarity only; equivalence not established
+database management,pdm database management,236,1,0.923077,0.842105,pending_manual_review,False,Character similarity only; equivalence not established
+design,designs,160,1,0.923077,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+distributed ecosystems,distributed systems,2,255,0.923077,0.666667,pending_manual_review,False,Character similarity only; equivalence not established
+docker,dockers,505,1,0.923077,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+documentation,dokumentation,404,1,0.923077,0.571429,pending_manual_review,False,Character similarity only; equivalence not established
+dod systems engineering,systems engineering,1,93,0.923077,0.842105,pending_manual_review,False,Character similarity only; equivalence not established
+electrical engineer,electrical engineering,3,144,0.923077,0.842105,pending_manual_review,False,Character similarity only; equivalence not established
+gitlab,gitlabs,79,2,0.923077,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+information systems,lab information systems,185,6,0.923077,0.842105,pending_manual_review,False,Character similarity only; equivalence not established
+installation,os installation,58,1,0.923077,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+integration and testing,integration testing,1,56,0.923077,0.7,pending_manual_review,False,Character similarity only; equivalence not established
+ipython,python,1,4755,0.923077,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+lambda,lambdas,124,16,0.923077,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+mechanical engineer,mechanical engineering,1,95,0.923077,0.842105,pending_manual_review,False,Character similarity only; equivalence not established
+new product development,product development,2,116,0.923077,0.842105,pending_manual_review,False,Character similarity only; equivalence not established
+nosql databases,sql databases,162,26,0.923077,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+ops systems engineering,systems engineering,1,93,0.923077,0.842105,pending_manual_review,False,Character similarity only; equivalence not established
+organization,organizational,194,10,0.923077,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+predictive modeling,sas predictive modeling,198,1,0.923077,0.842105,pending_manual_review,False,Character similarity only; equivalence not established
+python,python 3,4755,3,0.923077,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+python,python3,4755,46,0.923077,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+qualitative analysis,quantitative analysis,51,120,0.923077,0.666667,pending_manual_review,False,Character similarity only; equivalence not established
+report,reports,1,75,0.923077,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+rf system design,system design,1,87,0.923077,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+software development cycle,software development life cycle,1,51,0.923077,0.714286,pending_manual_review,False,Character similarity only; equivalence not established
+statistical analysis,statistical analytics,594,3,0.923077,0.7,pending_manual_review,False,Character similarity only; equivalence not established
+system administration,system administrator,67,2,0.923077,0.75,pending_manual_review,False,Character similarity only; equivalence not established
+tableau,tableu,1671,3,0.923077,0.5,pending_manual_review,False,Character similarity only; equivalence not established
+visualisation,visualization,2,115,0.923077,0.571429,pending_manual_review,False,Character similarity only; equivalence not established
+configuration management,configuration management (cm),80,3,0.92,0.84,pending_manual_review,False,Character similarity only; equivalence not established
+configuration management,data configuration management,80,1,0.92,0.84,pending_manual_review,False,Character similarity only; equivalence not established
+data performance optimization,performance optimization,1,116,0.92,0.84,pending_manual_review,False,Character similarity only; equivalence not established
+equal opportunities employer,equal opportunity employer,2,158,0.92,0.703704,pending_manual_review,False,Character similarity only; equivalence not established
+equal opportunity employer,equal opportunity employment,158,6,0.92,0.769231,pending_manual_review,False,Character similarity only; equivalence not established
+amazon web services,aws amazon web services,104,1,0.918919,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+ascp certification,ascp mls certification,106,1,0.918919,0.65,pending_manual_review,False,Character similarity only; equivalence not established
+ascp certification,ascp mlt certification,106,1,0.918919,0.65,pending_manual_review,False,Character similarity only; equivalence not established
+ascp certification,ascpboc certification,106,3,0.918919,0.65,pending_manual_review,False,Character similarity only; equivalence not established
+ascp certification,mls ascp certification,106,1,0.918919,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+ascp certification,mlt ascp certification,106,16,0.918919,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+aws cloud technologies,cloud technologies,4,99,0.918919,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+cloud dwh technologies,cloud technologies,1,99,0.918919,0.65,pending_manual_review,False,Character similarity only; equivalence not established
+data asset management,database management,3,236,0.918919,0.434783,pending_manual_review,False,Character similarity only; equivalence not established
+data visualization,gis data visualization,2267,2,0.918919,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+database architect,database architecture,4,81,0.918919,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+dod security clearance,security clearance,11,59,0.918919,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+doe security clearance,security clearance,1,59,0.918919,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+i/o performance tuning,performance tuning,1,217,0.918919,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+nosql implementation,sql implementations,53,1,0.918919,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+npi project management,project management,1,1715,0.918919,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+nv1 security clearance,security clearance,5,59,0.918919,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+nv2 security clearance,security clearance,1,59,0.918919,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+operational research,operations research,10,84,0.918919,0.65,pending_manual_review,False,Character similarity only; equivalence not established
+performance tuning,performance tuning dba,217,1,0.918919,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+performance tuning,sql performance tuning,217,6,0.918919,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+pmi project management,project management,1,1715,0.918919,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+product management,production management,179,2,0.918919,0.65,pending_manual_review,False,Character similarity only; equivalence not established
+project management,sap project management,1715,1,0.918919,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+relational data sets,relational databases,1,309,0.918919,0.65,pending_manual_review,False,Character similarity only; equivalence not established
+security clearance,top security clearance,59,1,0.918919,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+security clearance,u.s security clearance,59,1,0.918919,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+software architect,software architecture,2,94,0.918919,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+statistical analysis,statistics analysis,594,1,0.918919,0.65,pending_manual_review,False,Character similarity only; equivalence not established
+statistical modeling,statistics modeling,331,1,0.918919,0.65,pending_manual_review,False,Character similarity only; equivalence not established
+statistical software,statistics software,61,1,0.918919,0.65,pending_manual_review,False,Character similarity only; equivalence not established
+crossfunctional collaboration,crossfunctional teams collaboration,176,1,0.918033,0.709677,pending_manual_review,False,Character similarity only; equivalence not established
+management information systems,mis (management information systems),51,2,0.918033,0.83871,pending_manual_review,False,Character similarity only; equivalence not established
+ai (artificial intelligence),artificial intelligence,3,657,0.916667,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+ai development,development,2,148,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+ai engineering,engineering,2,598,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+ai integration,integration,1,64,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+application development,test application development,99,1,0.916667,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+artificial intelligence,artificial intelligence (ai),657,57,0.916667,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+bachelor's degree in computer science,bachelor's degree in computer science or stem,67,1,0.916667,0.837838,pending_manual_review,False,Character similarity only; equivalence not established
+bi data analyst,data analyst,1,80,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+bi development,development,1,148,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+bi engineering,engineering,1,598,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+c# development,development,1,148,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+citizenship,us citizenship,4,72,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+cmms database administration,database administration,1,257,0.916667,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+codevelopment,development,1,148,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+construction cost management,construction management,2,97,0.916667,0.692308,pending_manual_review,False,Character similarity only; equivalence not established
+construction management,construction site management,97,1,0.916667,0.72,pending_manual_review,False,Character similarity only; equivalence not established
+coordinating,coordination,1,53,0.916667,0.666667,pending_manual_review,False,Character similarity only; equivalence not established
+data analysis,data analysts,3227,8,0.916667,0.666667,pending_manual_review,False,Character similarity only; equivalence not established
+data analyst,sr data analyst,80,1,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+data catalog,data catalogue,57,4,0.916667,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+data creation,data curation,3,71,0.916667,0.428571,pending_manual_review,False,Character similarity only; equivalence not established
+data curation,data duration,71,2,0.916667,0.538462,pending_manual_review,False,Character similarity only; equivalence not established
+data loading,data reloading,93,1,0.916667,0.538462,pending_manual_review,False,Character similarity only; equivalence not established
+data loading,data uploading,93,5,0.916667,0.538462,pending_manual_review,False,Character similarity only; equivalence not established
+data resources,data sources,1,52,0.916667,0.538462,pending_manual_review,False,Character similarity only; equivalence not established
+data visualization tools,test data visualization tools,92,1,0.916667,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+db maintenance,maintenance,1,119,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+development,it development,148,3,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+development,ml development,148,1,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+development,sw development,148,2,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+development,td development,148,2,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+development,ui development,148,7,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+elt pipelines,etl pipelines,3,126,0.916667,0.538462,pending_manual_review,False,Character similarity only; equivalence not established
+elt processes,etl processes,1,150,0.916667,0.538462,pending_manual_review,False,Character similarity only; equivalence not established
+engineering,ml engineering,598,14,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+engineering,qa engineering,598,1,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+engineering,reengineering,598,1,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+engineering,rf engineering,598,2,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+engineering,sw engineering,598,1,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+go programming,programming,1,265,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+informatica,informatica dq,167,3,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+informatica,informatica pc,167,1,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+inpatient care,patient care,1,82,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+integration,it integration,64,1,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+integration,rf integration,64,1,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+it performance,performance,1,78,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+mcsa sql server,ms sql server,1,54,0.916667,0.538462,pending_manual_review,False,Character similarity only; equivalence not established
+ml performance,performance,1,78,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+ms office suite,office suite,56,3,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+optimisation,optimization,2,191,0.916667,0.538462,pending_manual_review,False,Character similarity only; equivalence not established
+organisation,organization,1,194,0.916667,0.538462,pending_manual_review,False,Character similarity only; equivalence not established
+performance,qc performance,78,2,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+performance,uc performance,78,1,0.916667,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+local standard operating procedures,standard operating procedures,1,56,0.915254,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+medical laboratory technician,medical laboratory technician (mlt),104,20,0.915254,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+medical laboratory technician,mlt (medical laboratory technician),104,1,0.915254,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+standard operating procedure (sops),standard operating procedures,1,56,0.915254,0.774194,pending_manual_review,False,Character similarity only; equivalence not established
+standard operating procedures,standard operating procedures (sop),56,4,0.915254,0.833333,pending_manual_review,False,Character similarity only; equivalence not established
+aws data architecture,data architecture,1,728,0.914286,0.823529,pending_manual_review,False,Character similarity only; equivalence not established
+big data architecture,data architecture,6,728,0.914286,0.823529,pending_manual_review,False,Character similarity only; equivalence not established
+big data technologies,data technologies,207,16,0.914286,0.823529,pending_manual_review,False,Character similarity only; equivalence not established
+business analysis,e2e business analysis,321,1,0.914286,0.823529,pending_manual_review,False,Character similarity only; equivalence not established
+data architecture,dataset architecture,728,1,0.914286,0.631579,pending_manual_review,False,Character similarity only; equivalence not established
+data clarification,data classification,3,88,0.914286,0.631579,pending_manual_review,False,Character similarity only; equivalence not established
+data presentations,data representation,1,60,0.914286,0.631579,pending_manual_review,False,Character similarity only; equivalence not established
+data requirements,hcm data requirements,72,1,0.914286,0.823529,pending_manual_review,False,Character similarity only; equivalence not established
+data virtualization,data visualization,32,2267,0.914286,0.631579,pending_manual_review,False,Character similarity only; equivalence not established
+database management,dataset management,236,2,0.914286,0.55,pending_manual_review,False,Character similarity only; equivalence not established
+edc technical support,technical support,1,56,0.914286,0.823529,pending_manual_review,False,Character similarity only; equivalence not established
+financial analysis,financial analytics,106,3,0.914286,0.631579,pending_manual_review,False,Character similarity only; equivalence not established
+high availability,high availability rac,60,1,0.914286,0.823529,pending_manual_review,False,Character similarity only; equivalence not established
+ml models development,model development,1,74,0.914286,0.631579,pending_manual_review,False,Character similarity only; equivalence not established
+nontechnical support,technical support,1,56,0.914286,0.823529,pending_manual_review,False,Character similarity only; equivalence not established
+nontechnical writing,technical writing,1,232,0.914286,0.823529,pending_manual_review,False,Character similarity only; equivalence not established
+project management,prospect management,1715,1,0.914286,0.631579,pending_manual_review,False,Character similarity only; equivalence not established
+quality assurance,rpa quality assurance,254,1,0.914286,0.823529,pending_manual_review,False,Character similarity only; equivalence not established
+report generation,reporting generation,62,1,0.914286,0.631579,pending_manual_review,False,Character similarity only; equivalence not established
+software engineer,software engineering,7,520,0.914286,0.823529,pending_manual_review,False,Character similarity only; equivalence not established
+sql stored procedures,stored procedures,4,141,0.914286,0.823529,pending_manual_review,False,Character similarity only; equivalence not established
+ability to think and work independently and as part of a team,ability to work independently and as part of a team,1,51,0.913043,0.770833,pending_manual_review,False,Character similarity only; equivalence not established
+bs in information technology,information technology,1,199,0.913043,0.826087,pending_manual_review,False,Character similarity only; equivalence not established
+continuous integration,continuous integration (ci),171,3,0.913043,0.826087,pending_manual_review,False,Character similarity only; equivalence not established
+data quality management,data quality management plan,142,1,0.913043,0.826087,pending_manual_review,False,Character similarity only; equivalence not established
+data quality management,data quality rule management,142,1,0.913043,0.68,pending_manual_review,False,Character similarity only; equivalence not established
+data requirements gathering,requirements gathering,7,139,0.913043,0.826087,pending_manual_review,False,Character similarity only; equivalence not established
+deep reinforcement learning,reinforcement learning,2,209,0.913043,0.826087,pending_manual_review,False,Character similarity only; equivalence not established
+gpt4 reinforcement learning,reinforcement learning,1,209,0.913043,0.826087,pending_manual_review,False,Character similarity only; equivalence not established
+information technology,information technology (it),199,6,0.913043,0.826087,pending_manual_review,False,Character similarity only; equivalence not established
+performance management,team performance management,63,1,0.913043,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+requirements gathering,user requirements gathering,139,3,0.913043,0.826087,pending_manual_review,False,Character similarity only; equivalence not established
+streaming applications,streaming data applications,122,2,0.913043,0.68,pending_manual_review,False,Character similarity only; equivalence not established
+medical laboratory scientist,medical laboratory scientist (mls),76,18,0.912281,0.827586,pending_manual_review,False,Character similarity only; equivalence not established
+* agile,agile,2,949,0.909091,0.75,pending_manual_review,False,Character similarity only; equivalence not established
+* azure,azure,1,901,0.909091,0.75,pending_manual_review,False,Character similarity only; equivalence not established
+* bachelor’s degree,bachelor's degree,1,923,0.909091,0.611111,pending_manual_review,False,Character similarity only; equivalence not established
+* flink,flink,1,74,0.909091,0.75,pending_manual_review,False,Character similarity only; equivalence not established
+* hbase,hbase,1,95,0.909091,0.75,pending_manual_review,False,Character similarity only; equivalence not established
+* kafka,kafka,1,715,0.909091,0.75,pending_manual_review,False,Character similarity only; equivalence not established
+* nosql,nosql,1,730,0.909091,0.75,pending_manual_review,False,Character similarity only; equivalence not established
+* oozie,oozie,1,56,0.909091,0.75,pending_manual_review,False,Character similarity only; equivalence not established
+* redis,redis,1,58,0.909091,0.75,pending_manual_review,False,Character similarity only; equivalence not established
+* scala,scala,1,1032,0.909091,0.75,pending_manual_review,False,Character similarity only; equivalence not established
+* scrum,scrum,1,301,0.909091,0.75,pending_manual_review,False,Character similarity only; equivalence not established
+* spark,spark,2,1371,0.909091,0.75,pending_manual_review,False,Character similarity only; equivalence not established
+* storm,storm,1,71,0.909091,0.75,pending_manual_review,False,Character similarity only; equivalence not established
+5g networking,networking,1,183,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+5g technology,technology,1,91,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+a/b experimentation,experimentation,4,199,0.909091,0.8125,pending_manual_review,False,Character similarity only; equivalence not established
+a/c troubleshooting,troubleshooting,1,715,0.909091,0.8125,pending_manual_review,False,Character similarity only; equivalence not established
+ai / machine learning,machine learning,2,2632,0.909091,0.8125,pending_manual_review,False,Character similarity only; equivalence not established
+ai algorithms,algorithms,1,229,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+ai compliance,compliance,1,273,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+ai deployment,deployment,1,168,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+ai evaluation,evaluation,1,53,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+ai governance,governance,2,60,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+ai innovation,innovation,1,242,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+ai/machine learning,machine learning,5,2632,0.909091,0.8125,pending_manual_review,False,Character similarity only; equivalence not established
+algorithms,ml algorithms,229,7,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+algorithms,rl algorithms,229,1,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+ascp certification,aws certification,106,22,0.909091,0.611111,pending_manual_review,False,Character similarity only; equivalence not established
+ascp certification,cpa certification,106,2,0.909091,0.611111,pending_manual_review,False,Character similarity only; equivalence not established
+ascp certification,cpr certification,106,8,0.909091,0.611111,pending_manual_review,False,Character similarity only; equivalence not established
+ascp certification,psp certification,106,6,0.909091,0.705882,pending_manual_review,False,Character similarity only; equivalence not established
+ascp certification,sap certification,106,2,0.909091,0.705882,pending_manual_review,False,Character similarity only; equivalence not established
+ascp certification,sas certification,106,1,0.909091,0.705882,pending_manual_review,False,Character similarity only; equivalence not established
+ascp certification,scr certification,106,1,0.909091,0.611111,pending_manual_review,False,Character similarity only; equivalence not established
+automation,ui automation,378,2,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+aws machine learning,machine learning,2,2632,0.909091,0.8125,pending_manual_review,False,Character similarity only; equivalence not established
+bi (business intelligence),business intelligence,5,1004,0.909091,0.809524,pending_manual_review,False,Character similarity only; equivalence not established
+bi dashboards,dashboards,1,180,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+big data engineering,data engineering,8,1698,0.909091,0.8125,pending_manual_review,False,Character similarity only; equivalence not established
+big data integration,data integration,1,861,0.909091,0.8125,pending_manual_review,False,Character similarity only; equivalence not established
+business analysis,business analytics,321,143,0.909091,0.611111,pending_manual_review,False,Character similarity only; equivalence not established
+business data requirements,business requirements,3,149,0.909091,0.666667,pending_manual_review,False,Character similarity only; equivalence not established
+business intelligence,business intelligence (bi),1004,73,0.909091,0.809524,pending_manual_review,False,Character similarity only; equivalence not established
+c#/c++,c/c++,1,78,0.909091,0.4,pending_manual_review,False,Character similarity only; equivalence not established
+cad data engineering,data engineering,1,1698,0.909091,0.8125,pending_manual_review,False,Character similarity only; equivalence not established
+change management,channel management,267,1,0.909091,0.555556,pending_manual_review,False,Character similarity only; equivalence not established
+cloud,cloud+,108,6,0.909091,0.75,pending_manual_review,False,Character similarity only; equivalence not established
+cloud,cloud:,108,1,0.909091,0.75,pending_manual_review,False,Character similarity only; equivalence not established
+cloud,clouds,108,2,0.909091,0.75,pending_manual_review,False,Character similarity only; equivalence not established
+cloud,vcloud,108,1,0.909091,0.75,pending_manual_review,False,Character similarity only; equivalence not established
+compliance,hr compliance,273,1,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+compliance,it compliance,273,1,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+consulting,fs consulting,121,1,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+consulting,hr consulting,121,1,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+consulting,it consulting,121,5,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+ct technology,technology,1,91,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+dashboard development,kpi/dashboard development,51,1,0.909091,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+data bricks ml,databricks,1,497,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+data integration,emr data integration,861,1,0.909091,0.8125,pending_manual_review,False,Character similarity only; equivalence not established
+data lake administration,database administration,3,257,0.909091,0.6,pending_manual_review,False,Character similarity only; equivalence not established
+data lineage,data linkage,141,4,0.909091,0.5,pending_manual_review,False,Character similarity only; equivalence not established
+data programming languages,programming languages,1,155,0.909091,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+data relationship building,relationship building,1,91,0.909091,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+data shaping,data sharing,1,50,0.909091,0.5,pending_manual_review,False,Character similarity only; equivalence not established
+data warehousing,k12 data warehousing,1377,1,0.909091,0.8125,pending_manual_review,False,Character similarity only; equivalence not established
+databricks,databricks ml,497,1,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+db technology,technology,1,91,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+deployment,ml deployment,168,1,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+dimensional data modeling,dimensional data models,56,3,0.909091,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+distributed computing tools,distributed data/computing tools,4,70,0.909091,0.7,pending_manual_review,False,Character similarity only; equivalence not established
+distributed data/computing,distributed data/computing tools,6,70,0.909091,0.821429,pending_manual_review,False,Character similarity only; equivalence not established
+dod secret clearance,secret clearance,29,53,0.909091,0.8125,pending_manual_review,False,Character similarity only; equivalence not established
+dod ts/sci clearance,ts/sci clearance,1,83,0.909091,0.8125,pending_manual_review,False,Character similarity only; equivalence not established
+effective communication,executive communication,53,3,0.909091,0.6,pending_manual_review,False,Character similarity only; equivalence not established
+etl process,etl processes,6,150,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+fastpaced environment,fastpaced work environment,114,9,0.909091,0.666667,pending_manual_review,False,Character similarity only; equivalence not established
+financial analysis,financial analyst,106,3,0.909091,0.8125,pending_manual_review,False,Character similarity only; equivalence not established
+gc management,management,1,89,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+google analytics,google analytics 4.0,85,1,0.909091,0.8125,pending_manual_review,False,Character similarity only; equivalence not established
+governance,it governance,60,1,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+health care um,healthcare,1,119,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+healthcare,healthcare it,119,10,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+healthcare,it healthcare,119,1,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+hipaa,hipaa2,80,1,0.909091,0.75,pending_manual_review,False,Character similarity only; equivalence not established
+hr operations,operations,3,90,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+hr technology,technology,1,91,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+hw management,management,1,89,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+ia technology,technology,2,91,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+ic procedures,procedures,1,57,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+independent work,independent working,127,1,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+informatica,informatics,167,26,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+information technologies,information technology,2,199,0.909091,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+instrumentation,new instrumentation,51,2,0.909091,0.8125,pending_manual_review,False,Character similarity only; equivalence not established
+integration test,integration testing,2,56,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+ip networking,networking,4,183,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+ispark,spark,1,1371,0.909091,0.75,pending_manual_review,False,Character similarity only; equivalence not established
+it management,management,10,89,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+it operations,operations,8,90,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+linux,linux+,528,1,0.909091,0.75,pending_manual_review,False,Character similarity only; equivalence not established
+machine learning,machine learning ops,2632,4,0.909091,0.8125,pending_manual_review,False,Character similarity only; equivalence not established
+management,qa management,89,1,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+market analytics,marketing analytics,1,54,0.909091,0.611111,pending_manual_review,False,Character similarity only; equivalence not established
+microsoft office,microsoft office 365,332,12,0.909091,0.8125,pending_manual_review,False,Character similarity only; equivalence not established
+ml monitoring,monitoring,1,263,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+ml operations,operations,5,90,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+ms power point,powerpoint,3,206,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+ms powerpoint,powerpoint,9,206,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+ms sharepoint,sharepoint,4,136,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+natural language processing,natural language processing (nlp),335,33,0.909091,0.821429,pending_manual_review,False,Character similarity only; equivalence not established
+natural language processing,natural language processing tools,335,1,0.909091,0.821429,pending_manual_review,False,Character similarity only; equivalence not established
+natural language processing,nlp (natural language processing),335,2,0.909091,0.821429,pending_manual_review,False,Character similarity only; equivalence not established
+negotiating,negotiation,1,118,0.909091,0.636364,pending_manual_review,False,Character similarity only; equivalence not established
+nonstructured data,unstructured data,1,66,0.909091,0.8125,pending_manual_review,False,Character similarity only; equivalence not established
+object management,project management,1,1715,0.909091,0.705882,pending_manual_review,False,Character similarity only; equivalence not established
+object oriented programming (oop),objectoriented programming,1,61,0.909091,0.821429,pending_manual_review,False,Character similarity only; equivalence not established
+objectoriented programming,objectoriented programming (oop),61,1,0.909091,0.821429,pending_manual_review,False,Character similarity only; equivalence not established
+operating systems,operations systems,126,4,0.909091,0.526316,pending_manual_review,False,Character similarity only; equivalence not established
+peer relationship building,relationship building,1,91,0.909091,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+procedures,qa procedures,57,1,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+quantitative analysis,quantitative data analysis,120,6,0.909091,0.666667,pending_manual_review,False,Character similarity only; equivalence not established
+rdbms,rdbmss,212,2,0.909091,0.75,pending_manual_review,False,Character similarity only; equivalence not established
+regulatory compliance,regulatory compliance data,167,1,0.909091,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+rf technology,technology,1,91,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+secret clearance,top secret clearance,53,28,0.909091,0.8125,pending_manual_review,False,Character similarity only; equivalence not established
+secret clearance,topsecret clearance,53,7,0.909091,0.8125,pending_manual_review,False,Character similarity only; equivalence not established
+simulation,sw simulation,54,1,0.909091,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+spark,sparkr,1371,2,0.909091,0.75,pending_manual_review,False,Character similarity only; equivalence not established
+storm,storms,71,1,0.909091,0.75,pending_manual_review,False,Character similarity only; equivalence not established
+strategic planning,strategy planning,99,1,0.909091,0.611111,pending_manual_review,False,Character similarity only; equivalence not established
+supervising,supervision,5,55,0.909091,0.636364,pending_manual_review,False,Character similarity only; equivalence not established
+system administration,unix system administration,67,2,0.909091,0.818182,pending_manual_review,False,Character similarity only; equivalence not established
+technical skill sets,technical skills,1,106,0.909091,0.8125,pending_manual_review,False,Character similarity only; equivalence not established
+ts/sci clearance,ts/sci fsp clearance,83,1,0.909091,0.611111,pending_manual_review,False,Character similarity only; equivalence not established
+visio,vision,82,99,0.909091,0.75,pending_manual_review,False,Character similarity only; equivalence not established
+business intelligence (bi),business intelligence (bi) tools,73,6,0.90566,0.807692,pending_manual_review,False,Character similarity only; equivalence not established
+business intelligence (bi),power business intelligence (bi),73,1,0.90566,0.807692,pending_manual_review,False,Character similarity only; equivalence not established
+equal opportunity employer,equal opportunity employer (eeo),158,2,0.90566,0.814815,pending_manual_review,False,Character similarity only; equivalence not established
+medical laboratory science,mls (medical laboratory science),97,1,0.90566,0.814815,pending_manual_review,False,Character similarity only; equivalence not established
+software development cycles,software development life cycle,1,51,0.90566,0.689655,pending_manual_review,False,Character similarity only; equivalence not established
+ascp medical technologist,medical technologist,1,129,0.904762,0.809524,pending_manual_review,False,Character similarity only; equivalence not established
+business case development,business development,9,95,0.904762,0.652174,pending_manual_review,False,Character similarity only; equivalence not established
+business development,business rule development,95,1,0.904762,0.652174,pending_manual_review,False,Character similarity only; equivalence not established
+cloud data infrastructure,cloud infrastructure,3,72,0.904762,0.652174,pending_manual_review,False,Character similarity only; equivalence not established
+communication skills,good communication skills,1708,4,0.904762,0.809524,pending_manual_review,False,Character similarity only; equivalence not established
+communication skills,oral communication skills,1708,8,0.904762,0.809524,pending_manual_review,False,Character similarity only; equivalence not established
+data software development,software development,1,650,0.904762,0.809524,pending_manual_review,False,Character similarity only; equivalence not established
+data standardization,metadata standardization,95,1,0.904762,0.809524,pending_manual_review,False,Character similarity only; equivalence not established
+database & etl development,database development,1,110,0.904762,0.652174,pending_manual_review,False,Character similarity only; equivalence not established
+dimensional data modeling,dimensional modeling,56,42,0.904762,0.652174,pending_manual_review,False,Character similarity only; equivalence not established
+electrical engineering,electronic engineering,144,2,0.904762,0.52,pending_manual_review,False,Character similarity only; equivalence not established
+medical technologist,medical technologist (mt),129,15,0.904762,0.809524,pending_manual_review,False,Character similarity only; equivalence not established
+medical technologist,mt (medical technologist),129,1,0.904762,0.809524,pending_manual_review,False,Character similarity only; equivalence not established
+programming languages,r (programming language),155,28,0.904762,0.809524,pending_manual_review,False,Character similarity only; equivalence not established
+programming languages,sas programming language,155,2,0.904762,0.809524,pending_manual_review,False,Character similarity only; equivalence not established
+programming languages,sql programming language,155,4,0.904762,0.809524,pending_manual_review,False,Character similarity only; equivalence not established
+qualitative analysis,qualitative data analysis,51,6,0.904762,0.652174,pending_manual_review,False,Character similarity only; equivalence not established
+relational database tools,relational databases,1,309,0.904762,0.727273,pending_manual_review,False,Character similarity only; equivalence not established
+stakeholder engagement,stakeholder management,96,271,0.904762,0.583333,pending_manual_review,False,Character similarity only; equivalence not established
+statistical analysis,statistical data analysis,594,11,0.904762,0.652174,pending_manual_review,False,Character similarity only; equivalence not established
+technical leadership,technical leadership role,80,1,0.904762,0.809524,pending_manual_review,False,Character similarity only; equivalence not established
+technical leadership,technical team leadership,80,4,0.904762,0.652174,pending_manual_review,False,Character similarity only; equivalence not established
+workflow orchestration,workload orchestration,126,1,0.904762,0.541667,pending_manual_review,False,Character similarity only; equivalence not established
+aml risk assessment,risk assessment,1,107,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+analytical skills,analytics skills,1205,1,0.903226,0.588235,pending_manual_review,False,Character similarity only; equivalence not established
+api implementation,implementation,2,87,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+aws cloud computing,cloud computing,1,1111,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+aws data management,data management,1,1457,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+aws infrastructure,infrastructure,6,64,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+big data management,data management,6,1457,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+big data processing,data processing,23,366,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+bioinformaticians,bioinformatics,1,68,0.903226,0.6875,pending_manual_review,False,Character similarity only; equivalence not established
+bug prioritization,prioritization,1,278,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+business analysis,business analyst,321,29,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+cad data management,data management,1,1457,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+ci/cd pipelines,ci/cd/ct pipelines,71,1,0.903226,0.588235,pending_manual_review,False,Character similarity only; equivalence not established
+classification,job classification,73,1,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+cloud architect,cloud architecture,8,54,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+code development,model development,11,74,0.903226,0.588235,pending_manual_review,False,Character similarity only; equivalence not established
+crm data management,data management,3,1457,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+data collection,kpi data collection,408,1,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+data exploitation,data exploration,10,68,0.903226,0.588235,pending_manual_review,False,Character similarity only; equivalence not established
+data governance,data governance roi,1163,1,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+data governance,sap data governance,1163,1,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+data management,data management boe,1457,1,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+data management,dataset management,1457,2,0.903226,0.588235,pending_manual_review,False,Character similarity only; equivalence not established
+data management,dba team management,1457,1,0.903226,0.421053,pending_manual_review,False,Character similarity only; equivalence not established
+data management,ehr data management,1457,1,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+data management,gis data management,1457,3,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+data management,lab data management,1457,1,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+data preprocessing,data processing,82,366,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+data process mining,data processing,1,366,0.903226,0.588235,pending_manual_review,False,Character similarity only; equivalence not established
+data processing,data set processing,366,1,0.903226,0.588235,pending_manual_review,False,Character similarity only; equivalence not established
+data processing,log data processing,366,1,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+data protection,data protection act,200,5,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+data protection,data protection law,200,1,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+data warehouses,mpp data warehouses,144,1,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+database design,database designing,278,1,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+database design,gis database design,278,1,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+database design,sql database design,278,2,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+dba team management,team management,1,150,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+e2e implementation,implementation,1,87,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+erp implementation,implementation,7,87,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+facial analysis,financial analysis,1,106,0.903226,0.588235,pending_manual_review,False,Character similarity only; equivalence not established
+git version control,version control,2,86,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+hpc infrastructure,infrastructure,1,64,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+implementation,mdm implementation,87,1,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+implementation,rpa implementation,87,1,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+implementation,sla implementation,87,1,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+infrastructure,infrastructure p&l,64,1,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+infrastructure,san infrastructure,64,1,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+job prioritization,prioritization,1,278,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+microsoft azure,microsoft azure adf,286,1,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+nonstructured data,structured data,1,57,0.903226,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+sdlc (software development life cycle),software development life cycle,1,51,0.903226,0.8125,pending_manual_review,False,Character similarity only; equivalence not established
+sdlc (software development lifecycle),software development life cycle,1,51,0.903226,0.8125,pending_manual_review,False,Character similarity only; equivalence not established
+software development life cycle,software development life cycle (sdlc),51,12,0.903226,0.8125,pending_manual_review,False,Character similarity only; equivalence not established
+software development life cycle,software development lifecycle (sdlc),51,13,0.903226,0.8125,pending_manual_review,False,Character similarity only; equivalence not established
+software development life cycle,software development lifecycle models,51,1,0.903226,0.8125,pending_manual_review,False,Character similarity only; equivalence not established
+software development life cycle,software system development life cycle,51,1,0.903226,0.705882,pending_manual_review,False,Character similarity only; equivalence not established
+team working skills,teamwork skills,1,81,0.903226,0.588235,pending_manual_review,False,Character similarity only; equivalence not established
+teamwork skills,teamworking skills,81,1,0.903226,0.588235,pending_manual_review,False,Character similarity only; equivalence not established
+configuration drift management,configuration management,1,80,0.901961,0.678571,pending_manual_review,False,Character similarity only; equivalence not established
+configuration management,configuration management plans,80,1,0.901961,0.807692,pending_manual_review,False,Character similarity only; equivalence not established
+configuration management,configuration management tools,80,3,0.901961,0.807692,pending_manual_review,False,Character similarity only; equivalence not established
+data loss prevention (dlp),data loss prevention (dlp) tools,84,2,0.901961,0.807692,pending_manual_review,False,Character similarity only; equivalence not established
+performance optimization,query performance optimization,116,2,0.901961,0.807692,pending_manual_review,False,Character similarity only; equivalence not established
+* dashboard,dashboards,1,180,0.9,0.777778,pending_manual_review,False,Character similarity only; equivalence not established
+5s standards,standards,3,69,0.9,0.777778,pending_manual_review,False,Character similarity only; equivalence not established
+a/b testing,lab testing,328,7,0.9,0.6,pending_manual_review,False,Character similarity only; equivalence not established
+agile methodologies,safe agile methodologies,221,8,0.9,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+ai analytics,analytics,2,427,0.9,0.777778,pending_manual_review,False,Character similarity only; equivalence not established
+ai reporting,reporting,1,812,0.9,0.777778,pending_manual_review,False,Character similarity only; equivalence not established
+ai standards,standards,1,69,0.9,0.777778,pending_manual_review,False,Character similarity only; equivalence not established
+analytics,bi analytics,427,2,0.9,0.777778,pending_manual_review,False,Character similarity only; equivalence not established
+analytics,hr analytics,427,5,0.9,0.777778,pending_manual_review,False,Character similarity only; equivalence not established
+angular js,angular js 2+,51,1,0.9,0.777778,pending_manual_review,False,Character similarity only; equivalence not established
+automating,automation,1,378,0.9,0.6,pending_manual_review,False,Character similarity only; equivalence not established
+bachelor's degree in computer science,bachelor's in computer science,67,22,0.9,0.69697,pending_manual_review,False,Character similarity only; equivalence not established
+bi reporting,reporting,12,812,0.9,0.777778,pending_manual_review,False,Character similarity only; equivalence not established
+clinical experience,clinical work experience,88,1,0.9,0.636364,pending_manual_review,False,Character similarity only; equivalence not established
+cmms database management,database management,1,236,0.9,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+creativity,relativity,110,5,0.9,0.454545,pending_manual_review,False,Character similarity only; equivalence not established
+data administration,database administration,25,257,0.9,0.636364,pending_manual_review,False,Character similarity only; equivalence not established
+data assets development,database development,1,110,0.9,0.44,pending_manual_review,False,Character similarity only; equivalence not established
+data center,data centre,60,3,0.9,0.6,pending_manual_review,False,Character similarity only; equivalence not established
+data incident management,incident management,1,50,0.9,0.789474,pending_manual_review,False,Character similarity only; equivalence not established
+data infrastructure,data lake infrastructure,118,3,0.9,0.636364,pending_manual_review,False,Character similarity only; equivalence not established
+data infrastructure,database infrastructure,118,2,0.9,0.636364,pending_manual_review,False,Character similarity only; equivalence not established
+data interpretation,test data interpretation,354,1,0.9,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+data lake architecture,database architecture,6,81,0.9,0.565217,pending_manual_review,False,Character similarity only; equivalence not established
+data lake transformation,data transformation,1,414,0.9,0.636364,pending_manual_review,False,Character similarity only; equivalence not established
+data presentation skills,presentation skills,1,442,0.9,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+data process improvement,process improvement,2,194,0.9,0.789474,pending_manual_review,False,Character similarity only; equivalence not established
+data product development,product development,9,116,0.9,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+data quality control,metadata quality control,55,1,0.9,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+data stage,data storage,7,235,0.9,0.454545,pending_manual_review,False,Character similarity only; equivalence not established
+data storage,data store,235,3,0.9,0.6,pending_manual_review,False,Character similarity only; equivalence not established
+data storage,datastage,235,44,0.9,0.454545,pending_manual_review,False,Character similarity only; equivalence not established
+data storage,datastore,235,1,0.9,0.6,pending_manual_review,False,Character similarity only; equivalence not established
+data systems engineering,systems engineering,1,93,0.9,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+data transformation,metadata transformation,414,2,0.9,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+data visualization tools,data visualizations,92,43,0.9,0.714286,pending_manual_review,False,Character similarity only; equivalence not established
+data visualization tools,visualization tools,92,44,0.9,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+database management,database use & management,236,1,0.9,0.636364,pending_manual_review,False,Character similarity only; equivalence not established
+database management,database user management,236,1,0.9,0.636364,pending_manual_review,False,Character similarity only; equivalence not established
+database use,databases,3,352,0.9,0.6,pending_manual_review,False,Character similarity only; equivalence not established
+databases,kv databases,352,1,0.9,0.777778,pending_manual_review,False,Character similarity only; equivalence not established
+databricks,databrikcs,497,1,0.9,0.454545,pending_manual_review,False,Character similarity only; equivalence not established
+deployment,employment,168,3,0.9,0.6,pending_manual_review,False,Character similarity only; equivalence not established
+distributed data systems,distributed systems,4,255,0.9,0.636364,pending_manual_review,False,Character similarity only; equivalence not established
+distributed file systems,distributed systems,19,255,0.9,0.636364,pending_manual_review,False,Character similarity only; equivalence not established
+diversity & inclusion,diversity and inclusion,3,94,0.9,0.636364,pending_manual_review,False,Character similarity only; equivalence not established
+electrical engineering,electrical engineers,144,1,0.9,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+evaluation,valuations,53,3,0.9,0.777778,pending_manual_review,False,Character similarity only; equivalence not established
+experimental design,experimental test design,62,1,0.9,0.636364,pending_manual_review,False,Character similarity only; equivalence not established
+financial data reporting,financial reporting,1,69,0.9,0.636364,pending_manual_review,False,Character similarity only; equivalence not established
+hr reporting,reporting,8,812,0.9,0.777778,pending_manual_review,False,Character similarity only; equivalence not established
+integration,iteration,64,13,0.9,0.333333,pending_manual_review,False,Character similarity only; equivalence not established
+kubernates,kubernetes,2,562,0.9,0.454545,pending_manual_review,False,Character similarity only; equivalence not established
+liability,reliability,1,78,0.9,0.777778,pending_manual_review,False,Character similarity only; equivalence not established
+mi reporting,reporting,1,812,0.9,0.777778,pending_manual_review,False,Character similarity only; equivalence not established
+microsoft sql server,microsoft sql server 2019,147,1,0.9,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+microsoft sql server,microsoft sql server ssis,147,1,0.9,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+microsoft sql server,microsoft sql server ssrs,147,1,0.9,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+microsoft sql server,microsoft sqlserver 2012,147,1,0.9,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+microsoft sql server,microsoft sqlserver 2014,147,1,0.9,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+motivating,motivation,1,66,0.9,0.6,pending_manual_review,False,Character similarity only; equivalence not established
+ms sql server,sql server,54,411,0.9,0.777778,pending_manual_review,False,Character similarity only; equivalence not established
+ms sql server,sqlserver,54,10,0.9,0.777778,pending_manual_review,False,Character similarity only; equivalence not established
+mssql server,sql server,4,411,0.9,0.777778,pending_manual_review,False,Character similarity only; equivalence not established
+nonrelational database,relational databases,1,309,0.9,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+oral presentation skills,presentation skills,1,442,0.9,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+predictive data modeling,predictive modeling,2,198,0.9,0.636364,pending_manual_review,False,Character similarity only; equivalence not established
+pv reporting,reporting,1,812,0.9,0.777778,pending_manual_review,False,Character similarity only; equivalence not established
+regulation compliance,regulatory compliance,1,167,0.9,0.565217,pending_manual_review,False,Character similarity only; equivalence not established
+remore work,remote work,1,90,0.9,0.454545,pending_manual_review,False,Character similarity only; equivalence not established
+reporting,sd reporting,812,1,0.9,0.777778,pending_manual_review,False,Character similarity only; equivalence not established
+security+,security+ ce,98,5,0.9,0.777778,pending_manual_review,False,Character similarity only; equivalence not established
+self supervised learning,supervised learning,1,66,0.9,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+selfsupervised learning,supervised learning,6,66,0.9,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+semisupervised learning,supervised learning,2,66,0.9,0.8,pending_manual_review,False,Character similarity only; equivalence not established
+standard operating procedures,standard operating procedures (sops),56,9,0.9,0.806452,pending_manual_review,False,Character similarity only; equivalence not established
+statistica,statistics,1,985,0.9,0.777778,pending_manual_review,False,Character similarity only; equivalence not established
+supervised deep learning,supervised learning,1,66,0.9,0.636364,pending_manual_review,False,Character similarity only; equivalence not established
+system administration,system administrators,67,1,0.9,0.714286,pending_manual_review,False,Character similarity only; equivalence not established
+team management skills,time management skills,1,59,0.9,0.636364,pending_manual_review,False,Character similarity only; equivalence not established
+ui testing,unit testing,2,222,0.9,0.454545,pending_manual_review,False,Character similarity only; equivalence not established

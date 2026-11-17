@@ -1,0 +1,465 @@
+{
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:17:27) [MSC v.1929 64 bit (AMD64)]",
+  "interpreter": "C:\\Users\\92936\\Desktop\\DM\\dm project\\.venv\\Scripts\\python.exe",
+  "packages": {
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2"
+  },
+  "raw_sha256_before": {
+    "job_postings": "11146785a447cb571d0082b14d4151db7b8d2fe7369a8968fe1bb8500803bc3c",
+    "job_skills": "916c1eb6a807ba8e2b48590c7089493e21586edf17e60b4326a1af017ac99b49",
+    "job_summary": "7527ef82064aa355370a8820dc6d08b94881df1531f32be1e7c0a5096f925ba0"
+  },
+  "raw_sha256_after": {
+    "job_postings": "11146785a447cb571d0082b14d4151db7b8d2fe7369a8968fe1bb8500803bc3c",
+    "job_skills": "916c1eb6a807ba8e2b48590c7089493e21586edf17e60b4326a1af017ac99b49",
+    "job_summary": "7527ef82064aa355370a8820dc6d08b94881df1531f32be1e7c0a5096f925ba0"
+  },
+  "merge_indicators": {
+    "job_skills": {
+      "both": 12217,
+      "left_only": 0,
+      "right_only": 0
+    },
+    "job_summary": {
+      "both": 12217,
+      "left_only": 0,
+      "right_only": 0
+    }
+  },
+  "outputs": [
+    {
+      "file": "data\\processed\\integrated_jobs.csv",
+      "rows": 12217,
+      "columns": 17,
+      "readback": "PASS (all values and missing masks)",
+      "sha256": "ac0f07ed341af9ef2216fd0c4607a3e6d413a812d3d535041c83c59a6eacf0e7"
+    },
+    {
+      "file": "data\\processed\\cleaned_jobs.csv",
+      "rows": 12217,
+      "columns": 28,
+      "readback": "PASS (all values and missing masks)",
+      "sha256": "59e74b0b647a4252b6176951392ff2a63e3ce0709e726643764d22f33343b94d"
+    },
+    {
+      "file": "data\\processed\\job_skills_long.csv",
+      "rows": 314950,
+      "columns": 4,
+      "readback": "PASS (all values and missing masks)",
+      "sha256": "f49206f08d07c050f71ac7d6b629a38b37ae62106a507bbcc4de1f18b2d65f35"
+    },
+    {
+      "file": "data\\processed\\skill_frequency.csv",
+      "rows": 64957,
+      "columns": 6,
+      "readback": "PASS (all values and missing masks)",
+      "sha256": "ae5a30d1eeea2f7eb0671fa64b9292558c4bba67a22d006ac491a54a4524162a"
+    },
+    {
+      "file": "data\\processed\\modeling_features.csv",
+      "rows": 12217,
+      "columns": 21,
+      "readback": "PASS (all values and missing masks)",
+      "sha256": "684dfbbba6fbe87178b6fc488a06d19c032dd8755fbd724cebff6ccda8b041c0"
+    }
+  ],
+  "repeat_summary_stats": {
+    "unique_texts": 9661,
+    "repeated_groups": 721,
+    "jobs_in_repeated_groups": 3277,
+    "excess_occurrences": 2556,
+    "groups_with_multiple_companies": 85,
+    "groups_with_multiple_titles": 87,
+    "groups_with_multiple_locations": 501
+  },
+  "skill_stats": {
+    "token_rows": 314950,
+    "distinct_normalized_skills": 64957,
+    "jobs_with_skills": 12212,
+    "jobs_with_valid_tokens": 12212,
+    "empty_tokens_excluded": 0,
+    "repeated_normalized_tokens_within_job": 2704,
+    "normalized_skills_with_multiple_original_variants": 9910,
+    "max_token_characters": 315,
+    "tokens_over_100_characters": 331,
+    "fields_with_semicolons": 5,
+    "fields_with_newlines": 0,
+    "fields_with_commas_inside_parentheses": 1
+  },
+  "unusual_values": {
+    "unexpected_link_format": 0,
+    "unparsed_link_job_id": 0,
+    "duplicate_numeric_job_id_excess": 13,
+    "repeated_numeric_job_id_groups": 13,
+    "rows_with_repeated_numeric_job_ids": 26,
+    "processed_before_first_seen": 0,
+    "summaries_under_100_chars": 5,
+    "unexpected_job_type": 0,
+    "unexpected_job_level": 0
+  },
+  "feature_schema": [
+    {
+      "column": "job_link",
+      "dtype_in_memory": "string",
+      "missing": 0,
+      "role": "identifier / join only"
+    },
+    {
+      "column": "linkedin_job_id",
+      "dtype_in_memory": "string",
+      "missing": 0,
+      "role": "numeric URL identifier stored as text; identity/split metadata, not predictor"
+    },
+    {
+      "column": "summary_group_id",
+      "dtype_in_memory": "string",
+      "missing": 0,
+      "role": "group-aware split metadata; not predictor"
+    },
+    {
+      "column": "summary_group_size",
+      "dtype_in_memory": "Int64",
+      "missing": 0,
+      "role": "audit only; not predictor (full-snapshot frequency)"
+    },
+    {
+      "column": "first_seen_date",
+      "dtype_in_memory": "datetime64[us]",
+      "missing": 0,
+      "role": "temporal split metadata; evaluate before predictor use"
+    },
+    {
+      "column": "job_title_normalized",
+      "dtype_in_memory": "string",
+      "missing": 0,
+      "role": "candidate categorical input; potential target must be excluded from X"
+    },
+    {
+      "column": "company_normalized",
+      "dtype_in_memory": "string",
+      "missing": 0,
+      "role": "candidate categorical input; potential target must be excluded from X"
+    },
+    {
+      "column": "job_location_normalized",
+      "dtype_in_memory": "string",
+      "missing": 1,
+      "role": "candidate categorical input; potential target must be excluded from X"
+    },
+    {
+      "column": "search_city_normalized",
+      "dtype_in_memory": "string",
+      "missing": 0,
+      "role": "search metadata; optional categorical covariate with provenance caveat"
+    },
+    {
+      "column": "search_country_normalized",
+      "dtype_in_memory": "string",
+      "missing": 0,
+      "role": "search metadata; optional categorical covariate with provenance caveat"
+    },
+    {
+      "column": "search_position_normalized",
+      "dtype_in_memory": "string",
+      "missing": 0,
+      "role": "search metadata; optional categorical covariate with provenance caveat"
+    },
+    {
+      "column": "job_level_normalized",
+      "dtype_in_memory": "string",
+      "missing": 0,
+      "role": "candidate categorical input; potential target must be excluded from X"
+    },
+    {
+      "column": "job_type_normalized",
+      "dtype_in_memory": "string",
+      "missing": 0,
+      "role": "candidate categorical input; potential target must be excluded from X"
+    },
+    {
+      "column": "skill_count",
+      "dtype_in_memory": "Int64",
+      "missing": 5,
+      "role": "candidate numeric input; missingness preserved"
+    },
+    {
+      "column": "skill_token_count",
+      "dtype_in_memory": "Int64",
+      "missing": 5,
+      "role": "candidate numeric input; missingness preserved"
+    },
+    {
+      "column": "summary_char_count",
+      "dtype_in_memory": "Int64",
+      "missing": 0,
+      "role": "candidate numeric input; missingness preserved"
+    },
+    {
+      "column": "summary_word_count",
+      "dtype_in_memory": "Int64",
+      "missing": 0,
+      "role": "candidate numeric input; missingness preserved"
+    },
+    {
+      "column": "title_char_count",
+      "dtype_in_memory": "Int64",
+      "missing": 0,
+      "role": "candidate numeric input; missingness preserved"
+    },
+    {
+      "column": "job_skills_missing",
+      "dtype_in_memory": "boolean",
+      "missing": 0,
+      "role": "missingness indicator; check for constant values in chosen subset"
+    },
+    {
+      "column": "job_location_missing",
+      "dtype_in_memory": "boolean",
+      "missing": 0,
+      "role": "missingness indicator; check for constant values in chosen subset"
+    },
+    {
+      "column": "job_summary_missing",
+      "dtype_in_memory": "boolean",
+      "missing": 0,
+      "role": "missingness indicator; check for constant values in chosen subset"
+    }
+  ],
+  "dataframe_dtypes": {
+    "integrated_jobs": {
+      "job_link": "string",
+      "last_processed_time": "string",
+      "last_status": "string",
+      "got_summary": "string",
+      "got_ner": "string",
+      "is_being_worked": "string",
+      "job_title": "string",
+      "company": "string",
+      "job_location": "string",
+      "first_seen": "string",
+      "search_city": "string",
+      "search_country": "string",
+      "search_position": "string",
+      "job_level": "string",
+      "job_type": "string",
+      "job_skills": "string",
+      "job_summary": "string"
+    },
+    "cleaned_jobs": {
+      "job_link": "string",
+      "last_processed_time": "string",
+      "last_status": "string",
+      "got_summary": "string",
+      "got_ner": "string",
+      "is_being_worked": "string",
+      "job_title": "string",
+      "company": "string",
+      "job_location": "string",
+      "first_seen": "string",
+      "search_city": "string",
+      "search_country": "string",
+      "search_position": "string",
+      "job_level": "string",
+      "job_type": "string",
+      "job_skills": "string",
+      "job_summary": "string",
+      "job_skills_missing": "boolean",
+      "job_location_missing": "boolean",
+      "job_summary_missing": "boolean",
+      "last_processed_at_utc": "datetime64[us, UTC]",
+      "first_seen_date": "datetime64[us]",
+      "got_summary_bool": "boolean",
+      "got_ner_bool": "boolean",
+      "is_being_worked_bool": "boolean",
+      "summary_group_id": "string",
+      "summary_group_size": "Int64",
+      "linkedin_job_id": "string"
+    },
+    "job_skills_long": {
+      "job_link": "string",
+      "skill": "string",
+      "skill_original": "string",
+      "skill_position": "int64"
+    },
+    "skill_frequency": {
+      "skill": "string",
+      "job_count": "int64",
+      "occurrence_count": "int64",
+      "original_variant_count": "int64",
+      "percent_all_jobs": "float64",
+      "percent_jobs_with_skills": "float64"
+    },
+    "modeling_features": {
+      "job_link": "string",
+      "linkedin_job_id": "string",
+      "summary_group_id": "string",
+      "summary_group_size": "Int64",
+      "first_seen_date": "datetime64[us]",
+      "job_title_normalized": "string",
+      "company_normalized": "string",
+      "job_location_normalized": "string",
+      "search_city_normalized": "string",
+      "search_country_normalized": "string",
+      "search_position_normalized": "string",
+      "job_level_normalized": "string",
+      "job_type_normalized": "string",
+      "skill_count": "Int64",
+      "skill_token_count": "Int64",
+      "summary_char_count": "Int64",
+      "summary_word_count": "Int64",
+      "title_char_count": "Int64",
+      "job_skills_missing": "boolean",
+      "job_location_missing": "boolean",
+      "job_summary_missing": "boolean"
+    }
+  },
+  "figures": [
+    {
+      "file": "outputs\\figures\\01_job_type.png",
+      "sha256": "4c129ea49ace20d1389dbd0a2b3d264663b4508785fd76b626d5fa95031f9286"
+    },
+    {
+      "file": "outputs\\figures\\02_job_level.png",
+      "sha256": "75b0bf7b9cb0b5532e9e00037f3e68d235feb4cf62a164b457ea1f77a0202f86"
+    },
+    {
+      "file": "outputs\\figures\\03_search_country.png",
+      "sha256": "6c41db6c4f7f562be708c0b3de62de89b758ab8b2a5f5fb415c80dfed5310a78"
+    },
+    {
+      "file": "outputs\\figures\\04_top_locations.png",
+      "sha256": "807d2a5dda89821cad2b68151ddcf06d72182700d2788fb5f3babcc1fdc44780"
+    },
+    {
+      "file": "outputs\\figures\\05_top20_skills.png",
+      "sha256": "617b3970ff622429575135c4d46015b28ad907d0fc2521793227fc258d1a7683"
+    },
+    {
+      "file": "outputs\\figures\\06_skill_comparison_country.png",
+      "sha256": "8011e656680898779b9ec4d7405ef3df22d0a3cecfa86da1d9fc415c45b9a9d2"
+    },
+    {
+      "file": "outputs\\figures\\07_top_job_titles.png",
+      "sha256": "56ef1d1f109a3d724ad896d4f3ff7d276d78671aab1974d5c6ac5170131cd9c5"
+    },
+    {
+      "file": "outputs\\figures\\08_summary_length.png",
+      "sha256": "7511dcf80d678cde07dadaede48bee0e5d04cfd0869b57a4b36414a751843c9d"
+    },
+    {
+      "file": "outputs\\figures\\09_missing_values.png",
+      "sha256": "083bd31eb061f6dd9d333545ea55e5afe1ce9182c02cd92b52e95ca7e5dca960"
+    },
+    {
+      "file": "outputs\\figures\\10_skill_count.png",
+      "sha256": "3707f12dc41a4022708dd63b0d44b902c60c1d68dcbfabe97509acacfd66ad01"
+    }
+  ],
+  "prior_existing_outputs_inspected": [
+    {
+      "path": "data\\processed\\integrated_jobs.csv",
+      "bytes": 61595248,
+      "sha256": "ac0f07ed341af9ef2216fd0c4607a3e6d413a812d3d535041c83c59a6eacf0e7"
+    },
+    {
+      "path": "data\\processed\\cleaned_jobs.csv",
+      "bytes": 63368445,
+      "sha256": "ab1be83ea1f79fb933bc7b07e89eded653b83e03e124b709b56666e88d5350b8"
+    },
+    {
+      "path": "data\\processed\\job_skills_long.csv",
+      "bytes": 43911095,
+      "sha256": "f49206f08d07c050f71ac7d6b629a38b37ae62106a507bbcc4de1f18b2d65f35"
+    },
+    {
+      "path": "data\\processed\\skill_frequency.csv",
+      "bytes": 3157388,
+      "sha256": "ae5a30d1eeea2f7eb0671fa64b9292558c4bba67a22d006ac491a54a4524162a"
+    },
+    {
+      "path": "data\\processed\\modeling_features.csv",
+      "bytes": 4320294,
+      "sha256": "60894d273d6a5ae0b177d52ce231425cef0d4c3a2c099376d515f52e857161b0"
+    },
+    {
+      "path": "outputs\\figures\\01_job_type.png",
+      "bytes": 43980,
+      "sha256": "4c129ea49ace20d1389dbd0a2b3d264663b4508785fd76b626d5fa95031f9286"
+    },
+    {
+      "path": "outputs\\figures\\02_job_level.png",
+      "bytes": 33895,
+      "sha256": "75b0bf7b9cb0b5532e9e00037f3e68d235feb4cf62a164b457ea1f77a0202f86"
+    },
+    {
+      "path": "outputs\\figures\\03_search_country.png",
+      "bytes": 46921,
+      "sha256": "6c41db6c4f7f562be708c0b3de62de89b758ab8b2a5f5fb415c80dfed5310a78"
+    },
+    {
+      "path": "outputs\\figures\\04_top_locations.png",
+      "bytes": 103974,
+      "sha256": "807d2a5dda89821cad2b68151ddcf06d72182700d2788fb5f3babcc1fdc44780"
+    },
+    {
+      "path": "outputs\\figures\\05_top20_skills.png",
+      "bytes": 129303,
+      "sha256": "617b3970ff622429575135c4d46015b28ad907d0fc2521793227fc258d1a7683"
+    },
+    {
+      "path": "outputs\\figures\\06_skill_comparison_country.png",
+      "bytes": 134738,
+      "sha256": "8011e656680898779b9ec4d7405ef3df22d0a3cecfa86da1d9fc415c45b9a9d2"
+    },
+    {
+      "path": "outputs\\figures\\07_top_job_titles.png",
+      "bytes": 122536,
+      "sha256": "56ef1d1f109a3d724ad896d4f3ff7d276d78671aab1974d5c6ac5170131cd9c5"
+    },
+    {
+      "path": "outputs\\figures\\08_summary_length.png",
+      "bytes": 46518,
+      "sha256": "7511dcf80d678cde07dadaede48bee0e5d04cfd0869b57a4b36414a751843c9d"
+    },
+    {
+      "path": "outputs\\figures\\09_missing_values.png",
+      "bytes": 93592,
+      "sha256": "083bd31eb061f6dd9d333545ea55e5afe1ce9182c02cd92b52e95ca7e5dca960"
+    },
+    {
+      "path": "outputs\\figures\\10_skill_count.png",
+      "bytes": 35789,
+      "sha256": "3707f12dc41a4022708dd63b0d44b902c60c1d68dcbfabe97509acacfd66ad01"
+    },
+    {
+      "path": "outputs\\data_cleaning_report.md",
+      "bytes": 7471,
+      "sha256": "0368db3a6a8b7394c97ac3c76cb20793c1adabecd8101154fadc248a537b48db"
+    },
+    {
+      "path": "outputs\\feature_preparation_report.md",
+      "bytes": 9250,
+      "sha256": "b0cfbc3de1ebd723b4d5e7d2d10bd457d5b8fdaed7829da118afc1413b2946de"
+    },
+    {
+      "path": "outputs\\eda_report.md",
+      "bytes": 3496,
+      "sha256": "c023beb9a600a5e0dd8f51dc16325dabb92f405c29625174ca72be666d2d79da"
+    },
+    {
+      "path": "outputs\\part02_quality_control.md",
+      "bytes": 2563,
+      "sha256": "0873b33e4f802d4fd5ffd980682dad6ff0c7cb63c922eff8726432085edd4511"
+    },
+    {
+      "path": "outputs\\part02_manifest.json",
+      "bytes": 13642,
+      "sha256": "7f206887cb1ff932a33470d14fbc351e04eaee90eecd99cbfe0e4561a58bf1a9"
+    }
+  ],
+  "script_sha256": "98ab63b8b1f74ca90d25b47ca5fb26aed68bb5fe69299d556cf71823911a2619",
+  "all_checks_passed": true
+}

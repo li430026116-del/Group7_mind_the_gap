@@ -1,0 +1,720 @@
+canonical_skill,distinct_job_count,percent_all_jobs,minimum_distinct_jobs
+python,4755,38.921175,50
+sql,4520,36.997626,50
+communication,4175,34.173692,50
+data analysis,3227,26.414013,50
+machine learning,2632,21.543751,50
+data visualization,2267,18.55611,50
+project management,1715,14.037816,50
+aws,1714,14.029631,50
+data engineering,1698,13.898666,50
+tableau,1671,13.677662,50
+data science,1656,13.554883,50
+r,1528,12.507162,50
+data modeling,1498,12.261603,50
+data management,1457,11.926005,50
+java,1418,11.606777,50
+power bi,1403,11.483998,50
+problem solving,1395,11.418515,50
+data analytics,1381,11.303921,50
+data warehousing,1377,11.27118,50
+spark,1371,11.222068,50
+teamwork,1223,10.010641,50
+analytical skills,1205,9.863305,50
+data governance,1163,9.519522,50
+cloud computing,1111,9.093886,50
+attention to detail,1076,8.8074,50
+collaboration,1072,8.774658,50
+computer science,1070,8.758288,50
+hadoop,1048,8.578211,50
+snowflake,1041,8.520913,50
+scala,1032,8.447246,50
+business intelligence,1004,8.218057,50
+problemsolving,989,8.095277,50
+data mining,987,8.078906,50
+statistics,985,8.062536,50
+agile,949,7.767864,50
+bachelor's degree,923,7.555046,50
+data quality,915,7.489564,50
+azure,901,7.374969,50
+leadership,888,7.26856,50
+data integration,861,7.047557,50
+etl,855,6.998445,50
+reporting,812,6.646476,50
+excel,761,6.229025,50
+data pipelines,760,6.22084,50
+nosql,730,5.97528,50
+data architecture,728,5.95891,50
+kafka,715,5.852501,50
+troubleshooting,715,5.852501,50
+tensorflow,673,5.508717,50
+data security,669,5.475976,50
+artificial intelligence,657,5.377752,50
+software development,650,5.320455,50
+time management,647,5.295899,50
+big data,627,5.132193,50
+hive,615,5.033969,50
+deep learning,604,4.943931,50
+natural language processing,604,4.943931,50
+pytorch,599,4.903004,50
+engineering,598,4.894819,50
+statistical analysis,594,4.862077,50
+kubernetes,562,4.600147,50
+interpersonal skills,554,4.534665,50
+linux,528,4.321847,50
+mysql,523,4.28092,50
+redshift,520,4.256364,50
+software engineering,520,4.256364,50
+critical thinking,512,4.190882,50
+docker,505,4.133584,50
+databricks,497,4.068102,50
+organizational skills,486,3.978063,50
+jira,485,3.969878,50
+devops,478,3.912581,50
+oracle,460,3.765245,50
+problemsolving skills,456,3.732504,50
+presentation skills,442,3.617909,50
+analytics,427,3.49513,50
+gcp,427,3.49513,50
+data integrity,425,3.478759,50
+git,422,3.454203,50
+agile development,418,3.421462,50
+data transformation,414,3.388721,50
+airflow,413,3.380535,50
+microsoft office suite,412,3.37235,50
+sql server,411,3.364165,50
+customer service,410,3.355979,50
+data collection,408,3.339609,50
+sas,406,3.323238,50
+documentation,404,3.306867,50
+mathematics,401,3.282312,50
+mentoring,401,3.282312,50
+written communication,401,3.282312,50
+data manipulation,383,3.134976,50
+automation,378,3.094049,50
+risk management,372,3.044937,50
+data processing,366,2.995825,50
+cassandra,365,2.98764,50
+emr,364,2.979455,50
+multitasking,356,2.913972,50
+data interpretation,354,2.897602,50
+databases,352,2.881231,50
+pyspark,345,2.823934,50
+data extraction,343,2.807563,50
+quality control,337,2.758451,50
+research,335,2.742081,50
+microsoft office,332,2.717525,50
+statistical modeling,331,2.709339,50
+adaptability,329,2.692969,50
+data reporting,329,2.692969,50
+a/b testing,328,2.684783,50
+flexibility,328,2.684783,50
+c++,326,2.668413,50
+data entry,326,2.668413,50
+business analysis,321,2.627486,50
+microsoft excel,316,2.58656,50
+relational databases,309,2.529263,50
+data cleansing,307,2.512892,50
+apache spark,306,2.504707,50
+unix/linux,305,2.496521,50
+verbal communication,303,2.480151,50
+scrum,301,2.46378,50
+data privacy,293,2.398297,50
+mongodb,293,2.398297,50
+master's degree,292,2.390112,50
+mapreduce,288,2.357371,50
+data validation,287,2.349186,50
+pandas,287,2.349186,50
+microsoft azure,286,2.341,50
+ci/cd,283,2.316444,50
+data migration,282,2.308259,50
+database design,278,2.275518,50
+prioritization,278,2.275518,50
+s3,274,2.242776,50
+compliance,273,2.234591,50
+google cloud,272,2.226406,50
+scikitlearn,272,2.226406,50
+stakeholder management,271,2.218221,50
+change management,267,2.185479,50
+programming,265,2.169109,50
+team leadership,265,2.169109,50
+data structures,264,2.160923,50
+monitoring,263,2.152738,50
+gurobi,258,2.111811,50
+database administration,257,2.103626,50
+data warehouse,256,2.095441,50
+distributed systems,255,2.087255,50
+quality assurance,254,2.07907,50
+shell scripting,252,2.0627,50
+training,247,2.021773,50
+analytical thinking,246,2.013588,50
+testing,246,2.013588,50
+innovation,242,1.980846,50
+numpy,242,1.980846,50
+security,238,1.948105,50
+database management,236,1.931734,50
+data storage,235,1.923549,50
+postgresql,233,1.907179,50
+technical writing,232,1.898993,50
+algorithms,229,1.874437,50
+finance,227,1.858067,50
+decision making,226,1.849881,50
+unit testing,222,1.81714,50
+agile methodologies,221,1.808955,50
+business acumen,217,1.776213,50
+performance tuning,217,1.776213,50
+ai,212,1.735287,50
+data profiling,212,1.735287,50
+rdbms,212,1.735287,50
+javascript,211,1.727102,50
+unix,211,1.727102,50
+reinforcement learning,209,1.710731,50
+big data technologies,207,1.69436,50
+economics,207,1.69436,50
+computer vision,206,1.686175,50
+data cleaning,206,1.686175,50
+jenkins,206,1.686175,50
+powerpoint,206,1.686175,50
+terraform,205,1.67799,50
+confluence,204,1.669804,50
+ssis,204,1.669804,50
+azure data factory,200,1.637063,50
+data protection,200,1.637063,50
+mongo,200,1.637063,50
+experimentation,199,1.628878,50
+information technology,199,1.628878,50
+data lakes,198,1.620692,50
+predictive modeling,198,1.620692,50
+data preparation,197,1.612507,50
+microservices,194,1.587951,50
+organization,194,1.587951,50
+process improvement,194,1.587951,50
+optimization,191,1.563395,50
+c#,187,1.530654,50
+looker,187,1.530654,50
+agile engineering practices,185,1.514283,50
+information systems,185,1.514283,50
+sap,185,1.514283,50
+networking,183,1.497913,50
+google cloud platform,182,1.489727,50
+scalability,182,1.489727,50
+accuracy,180,1.473357,50
+dashboards,180,1.473357,50
+tsql,180,1.473357,50
+dbt,179,1.465171,50
+product management,179,1.465171,50
+data lake,178,1.456986,50
+postgres,177,1.448801,50
+crossfunctional collaboration,176,1.440616,50
+cybersecurity,175,1.43243,50
+data modelling,175,1.43243,50
+continuous integration,171,1.399689,50
+hypothesis testing,171,1.399689,50
+data ingestion,169,1.383318,50
+distributed computing,169,1.383318,50
+forecasting,169,1.383318,50
+generative ai,169,1.383318,50
+deployment,168,1.375133,50
+mlops,168,1.375133,50
+informatica,167,1.366948,50
+medical technology,167,1.366948,50
+regulatory compliance,167,1.366948,50
+github,165,1.350577,50
+scripting,164,1.342392,50
+windows,163,1.334206,50
+nosql databases,162,1.326021,50
+data mapping,160,1.30965,50
+design,160,1.30965,50
+presentation,160,1.30965,50
+data accuracy,158,1.29328,50
+datadriven decision making,158,1.29328,50
+equal opportunity employer,158,1.29328,50
+diversity,156,1.276909,50
+xml,156,1.276909,50
+json,155,1.268724,50
+pl/sql,155,1.268724,50
+programming languages,155,1.268724,50
+llms,153,1.252353,50
+predictive analytics,153,1.252353,50
+master data management,152,1.244168,50
+matlab,151,1.235983,50
+bash,150,1.227797,50
+etl processes,150,1.227797,50
+team management,150,1.227797,50
+business requirements,149,1.219612,50
+chemistry,149,1.219612,50
+data models,148,1.211427,50
+development,148,1.211427,50
+microsoft sql server,147,1.203241,50
+scheduling,147,1.203241,50
+data warehouses,144,1.178685,50
+electrical engineering,144,1.178685,50
+business analytics,143,1.1705,50
+data quality management,142,1.162315,50
+statistical methods,142,1.162315,50
+autonomy,141,1.154129,50
+data lineage,141,1.154129,50
+stored procedures,141,1.154129,50
+data strategy,140,1.145944,50
+planning,139,1.137759,50
+requirements gathering,139,1.137759,50
+travel,138,1.129574,50
+inclusion,137,1.121388,50
+team collaboration,137,1.121388,50
+sharepoint,136,1.113203,50
+initiative,135,1.105018,50
+model deployment,135,1.105018,50
+open source rdbms,135,1.105018,50
+root cause analysis,135,1.105018,50
+data standards,134,1.096832,50
+probabilistic graphs,133,1.088647,50
+realtime data,133,1.088647,50
+vendor management,132,1.080462,50
+data gathering,131,1.072276,50
+kanban,131,1.072276,50
+leadership skills,131,1.072276,50
+powershell,131,1.072276,50
+salesforce,131,1.072276,50
+medical technologist,129,1.055906,50
+ssrs,129,1.055906,50
+confidentiality,128,1.04772,50
+modeling,128,1.04772,50
+independent work,127,1.039535,50
+metadata management,127,1.039535,50
+people management,127,1.039535,50
+azure devops,126,1.03135,50
+etl pipelines,126,1.03135,50
+microsoft word,126,1.03135,50
+operating systems,126,1.03135,50
+workflow orchestration,126,1.03135,50
+cism,125,1.023164,50
+cloud services,125,1.023164,50
+analysis,124,1.014979,50
+cissp,124,1.014979,50
+lambda,124,1.014979,50
+word,124,1.014979,50
+report writing,123,1.006794,50
+streaming applications,122,0.998608,50
+alteryx,121,0.990423,50
+coaching,121,0.990423,50
+consulting,121,0.990423,50
+budgeting,120,0.982238,50
+quantitative analysis,120,0.982238,50
+statistical techniques,120,0.982238,50
+team player,120,0.982238,50
+disaster recovery,119,0.974053,50
+healthcare,119,0.974053,50
+high school diploma,119,0.974053,50
+maintenance,119,0.974053,50
+data infrastructure,118,0.965867,50
+negotiation,118,0.965867,50
+data presentation,117,0.957682,50
+life insurance,117,0.957682,50
+selfmotivation,117,0.957682,50
+performance optimization,116,0.949497,50
+product development,116,0.949497,50
+product ownership,116,0.949497,50
+clustering,115,0.941311,50
+distributed microservices,115,0.941311,50
+visualization,115,0.941311,50
+fastpaced environment,114,0.933126,50
+keras,114,0.933126,50
+program management,114,0.933126,50
+saas,114,0.933126,50
+advanced analytics,113,0.924941,50
+agile methodology,113,0.924941,50
+feature engineering,113,0.924941,50
+jupyter,113,0.924941,50
+apis,112,0.916755,50
+cisa,112,0.916755,50
+cloud platforms,112,0.916755,50
+continuous improvement,111,0.90857,50
+data center operations,111,0.90857,50
+creativity,110,0.900385,50
+database development,110,0.900385,50
+financial services,110,0.900385,50
+accounting,109,0.892199,50
+cloud,108,0.884014,50
+data architect,108,0.884014,50
+mlflow,108,0.884014,50
+bigquery,107,0.875829,50
+ms excel,107,0.875829,50
+risk assessment,107,0.875829,50
+spss,107,0.875829,50
+ascp certification,106,0.867643,50
+collaboration skills,106,0.867643,50
+financial analysis,106,0.867643,50
+oral communication,106,0.867643,50
+technical skills,106,0.867643,50
+data quality assurance,105,0.859458,50
+teamfirst mentality,105,0.859458,50
+amazon web services,104,0.851273,50
+medical laboratory technician,104,0.851273,50
+architecture,103,0.843088,50
+gdpr,103,0.843088,50
+ms office,103,0.843088,50
+physics,103,0.843088,50
+safety,103,0.843088,50
+business,102,0.834902,50
+hiring,102,0.834902,50
+strategic thinking,102,0.834902,50
+decisionmaking,100,0.818532,50
+application development,99,0.810346,50
+cloud technologies,99,0.810346,50
+metadata,99,0.810346,50
+microbiology,99,0.810346,50
+model training,99,0.810346,50
+strategic planning,99,0.810346,50
+virtualization,99,0.810346,50
+vision,99,0.810346,50
+html,98,0.802161,50
+inventory management,98,0.802161,50
+model evaluation,98,0.802161,50
+security+,98,0.802161,50
+construction management,97,0.793976,50
+data acquisition,97,0.793976,50
+english,97,0.793976,50
+medical laboratory science,97,0.793976,50
+regression,97,0.793976,50
+coding,96,0.78579,50
+go,96,0.78579,50
+stakeholder engagement,96,0.78579,50
+apache airflow,95,0.777605,50
+azure databricks,95,0.777605,50
+business development,95,0.777605,50
+data standardization,95,0.777605,50
+etl tools,95,0.777605,50
+hbase,95,0.777605,50
+information security,95,0.777605,50
+mechanical engineering,95,0.777605,50
+sales,95,0.777605,50
+diversity and inclusion,94,0.76942,50
+golang,94,0.76942,50
+software architecture,94,0.76942,50
+ascp,93,0.761234,50
+data loading,93,0.761234,50
+debugging,93,0.761234,50
+hematology,93,0.761234,50
+marketing,93,0.761234,50
+systems engineering,93,0.761234,50
+ccsp,92,0.753049,50
+data visualization tools,92,0.753049,50
+ml ops,92,0.753049,50
+neural networks,92,0.753049,50
+sdlc,92,0.753049,50
+ansible,91,0.744864,50
+elasticsearch,91,0.744864,50
+pig,91,0.744864,50
+relationship building,91,0.744864,50
+technology,91,0.744864,50
+data wrangling,90,0.736678,50
+db2,90,0.736678,50
+operations,90,0.736678,50
+remote work,90,0.736678,50
+code reviews,89,0.728493,50
+dask,89,0.728493,50
+data stewardship,89,0.728493,50
+database security,89,0.728493,50
+management,89,0.728493,50
+microsoft power bi,89,0.728493,50
+clinical experience,88,0.720308,50
+data classification,88,0.720308,50
+numba,88,0.720308,50
+detailoriented,87,0.712122,50
+implementation,87,0.712122,50
+system design,87,0.712122,50
+data compliance,86,0.703937,50
+team work,86,0.703937,50
+version control,86,0.703937,50
+access,85,0.695752,50
+giac,85,0.695752,50
+google analytics,85,0.695752,50
+graph databases,85,0.695752,50
+aws cloud practitioner,84,0.687567,50
+containerization,84,0.687567,50
+data loss prevention (dlp),84,0.687567,50
+operations research,84,0.687567,50
+best practices,83,0.679381,50
+glue,83,0.679381,50
+ts/sci clearance,83,0.679381,50
+active directory,82,0.671196,50
+apache kafka,82,0.671196,50
+code review,82,0.671196,50
+data preprocessing,82,0.671196,50
+patient care,82,0.671196,50
+visio,82,0.671196,50
+budget management,81,0.663011,50
+continuous learning,81,0.663011,50
+crossfunctional teams,81,0.663011,50
+database architecture,81,0.663011,50
+health insurance,81,0.663011,50
+teamwork skills,81,0.663011,50
+configuration management,80,0.654825,50
+data analyst,80,0.654825,50
+data platforms,80,0.654825,50
+ec2,80,0.654825,50
+hipaa,80,0.654825,50
+medical terminology,80,0.654825,50
+tdd,80,0.654825,50
+technical leadership,80,0.654825,50
+teradata,80,0.654825,50
+gitlab,79,0.64664,50
+healthcare data,79,0.64664,50
+software design,79,0.64664,50
+aws solution architect professional,78,0.638455,50
+business strategy,78,0.638455,50
+c/c++,78,0.638455,50
+clinical laboratory science,78,0.638455,50
+conflict resolution,78,0.638455,50
+dynamodb,78,0.638455,50
+efficiency,78,0.638455,50
+gis,78,0.638455,50
+performance,78,0.638455,50
+reliability,78,0.638455,50
+torch,78,0.638455,50
+computer engineering,77,0.630269,50
+computer skills,77,0.630269,50
+nycbased,77,0.630269,50
+ability to work independently,76,0.622084,50
+equity,76,0.622084,50
+full stack systems,76,0.622084,50
+medical laboratory scientist,76,0.622084,50
+business administration,75,0.613899,50
+reports,75,0.613899,50
+aws solution architect associate,74,0.605713,50
+flink,74,0.605713,50
+model development,74,0.605713,50
+selfstarter,74,0.605713,50
+business intelligence (bi),73,0.597528,50
+classification,73,0.597528,50
+data retrieval,73,0.597528,50
+anomaly detection,72,0.589343,50
+aws developer associate,72,0.589343,50
+aws glue,72,0.589343,50
+aws security specialty,72,0.589343,50
+azure data lake,72,0.589343,50
+azure synapse,72,0.589343,50
+cloud infrastructure,72,0.589343,50
+cyber security,72,0.589343,50
+data requirements,72,0.589343,50
+hvac,72,0.589343,50
+integrity,72,0.589343,50
+us citizenship,72,0.589343,50
+ci/cd pipelines,71,0.581157,50
+data curation,71,0.581157,50
+etl/elt,71,0.581157,50
+helm,71,0.581157,50
+professionalism,71,0.581157,50
+storm,71,0.581157,50
+trend analysis,71,0.581157,50
+avro,70,0.572972,50
+data products,70,0.572972,50
+distributed data/computing tools,70,0.572972,50
+pivot tables,70,0.572972,50
+project planning,70,0.572972,50
+sparql,70,0.572972,50
+crm,69,0.564787,50
+financial reporting,69,0.564787,50
+standards,69,0.564787,50
+strong communication skills,69,0.564787,50
+vba,69,0.564787,50
+bioinformatics,68,0.556601,50
+continuous delivery,68,0.556601,50
+data exploration,68,0.556601,50
+large language models,68,0.556601,50
+passion for vision,68,0.556601,50
+talend,68,0.556601,50
+bachelor's degree in computer science,67,0.548416,50
+css,67,0.548416,50
+matplotlib,67,0.548416,50
+ms access,67,0.548416,50
+presentations,67,0.548416,50
+qlik,67,0.548416,50
+system administration,67,0.548416,50
+azure sql,66,0.540231,50
+construction,66,0.540231,50
+data solutions,66,0.540231,50
+data storytelling,66,0.540231,50
+lean,66,0.540231,50
+microsoft access,66,0.540231,50
+motivation,66,0.540231,50
+prototyping,66,0.540231,50
+storage,66,0.540231,50
+supervised learning,66,0.540231,50
+teaching,66,0.540231,50
+unstructured data,66,0.540231,50
+audio classification,65,0.532046,50
+data pipeline,65,0.532046,50
+data retention,65,0.532046,50
+networks,65,0.532046,50
+ontology,65,0.532046,50
+rds,65,0.532046,50
+biostatistics,64,0.52386,50
+cabling,64,0.52386,50
+datadriven insights,64,0.52386,50
+fda approvals,64,0.52386,50
+financial workflows,64,0.52386,50
+infrastructure,64,0.52386,50
+integration,64,0.52386,50
+rdf,64,0.52386,50
+stata,64,0.52386,50
+writing,64,0.52386,50
+bi tools,63,0.515675,50
+performance management,63,0.515675,50
+splunk,63,0.515675,50
+validation,63,0.515675,50
+applied mathematics,62,0.50749,50
+biology,62,0.50749,50
+data ethics,62,0.50749,50
+experimental design,62,0.50749,50
+kinesis,62,0.50749,50
+laboratory testing,62,0.50749,50
+lifting,62,0.50749,50
+phd,62,0.50749,50
+react,62,0.50749,50
+report generation,62,0.50749,50
+servicenow,62,0.50749,50
+accountability,61,0.499304,50
+database,61,0.499304,50
+iaas,61,0.499304,50
+objectoriented programming,61,0.499304,50
+proficiency testing,61,0.499304,50
+schema design,61,0.499304,50
+statistical software,61,0.499304,50
+api,60,0.491119,50
+automated testing,60,0.491119,50
+data center,60,0.491119,50
+data representation,60,0.491119,50
+governance,60,0.491119,50
+high availability,60,0.491119,50
+machine learning (ml),60,0.491119,50
+mentorship,60,0.491119,50
+privacy,60,0.491119,50
+problem solving skills,60,0.491119,50
+robotics,60,0.491119,50
+team building,60,0.491119,50
+ability to meet deadlines,59,0.482934,50
+ai/ml,59,0.482934,50
+c,59,0.482934,50
+causal inference,59,0.482934,50
+cloud security,59,0.482934,50
+curiosity,59,0.482934,50
+data engineer,59,0.482934,50
+datadriven decisionmaking,59,0.482934,50
+equipment maintenance,59,0.482934,50
+manufacturing,59,0.482934,50
+security clearance,59,0.482934,50
+software,59,0.482934,50
+speech processing,59,0.482934,50
+time management skills,59,0.482934,50
+clinical research,58,0.474748,50
+data dictionaries,58,0.474748,50
+installation,58,0.474748,50
+phlebotomy,58,0.474748,50
+record keeping,58,0.474748,50
+redis,58,0.474748,50
+ruby,58,0.474748,50
+strong work ethic,58,0.474748,50
+technical documentation,58,0.474748,50
+web proxy,58,0.474748,50
+artificial intelligence (ai),57,0.466563,50
+athena,57,0.466563,50
+backup and recovery,57,0.466563,50
+ccpa,57,0.466563,50
+data catalog,57,0.466563,50
+data enrichment,57,0.466563,50
+elt,57,0.466563,50
+machine learning algorithms,57,0.466563,50
+metrics,57,0.466563,50
+procedures,57,0.466563,50
+public health,57,0.466563,50
+structured data,57,0.466563,50
+banking,56,0.458378,50
+commissioning,56,0.458378,50
+dimensional data modeling,56,0.458378,50
+email,56,0.458378,50
+hdfs,56,0.458378,50
+integration testing,56,0.458378,50
+microstrategy,56,0.458378,50
+ms office suite,56,0.458378,50
+oozie,56,0.458378,50
+perl,56,0.458378,50
+qlikview,56,0.458378,50
+standard operating procedures,56,0.458378,50
+synapse,56,0.458378,50
+technical support,56,0.458378,50
+401(k),55,0.450192,50
+data quality control,55,0.450192,50
+database maintenance,55,0.450192,50
+dax,55,0.450192,50
+infrastructure as code,55,0.450192,50
+neptune,55,0.450192,50
+openapi/yaml,55,0.450192,50
+orchestration,55,0.450192,50
+outlook,55,0.450192,50
+procurement,55,0.450192,50
+storytelling,55,0.450192,50
+supervision,55,0.450192,50
+transformers,55,0.450192,50
+ability to work under pressure,54,0.442007,50
+cloud architecture,54,0.442007,50
+cognos,54,0.442007,50
+collibra,54,0.442007,50
+configuration,54,0.442007,50
+data completeness,54,0.442007,50
+marketing analytics,54,0.442007,50
+ms sql server,54,0.442007,50
+owl,54,0.442007,50
+performance monitoring,54,0.442007,50
+simulation,54,0.442007,50
+unsupervised learning,54,0.442007,50
+autocad,53,0.433822,50
+coordination,53,0.433822,50
+data center construction,53,0.433822,50
+data.world,53,0.433822,50
+delta lake,53,0.433822,50
+dental,53,0.433822,50
+effective communication,53,0.433822,50
+evaluation,53,0.433822,50
+feedback,53,0.433822,50
+grafana,53,0.433822,50
+nosql implementation,53,0.433822,50
+secret clearance,53,0.433822,50
+skos,53,0.433822,50
+spreadsheets,53,0.433822,50
+stardog,53,0.433822,50
+topquadrant,53,0.433822,50
+anzograph,52,0.425636,50
+data flows,52,0.425636,50
+data reconciliation,52,0.425636,50
+data sources,52,0.425636,50
+it,52,0.425636,50
+poolparty,52,0.425636,50
+protégé,52,0.425636,50
+rdfs,52,0.425636,50
+visibility,52,0.425636,50
+writing skills,52,0.425636,50
+ability to work independently and as part of a team,51,0.417451,50
+angular js,51,0.417451,50
+benefits,51,0.417451,50
+bitbucket,51,0.417451,50
+dashboard development,51,0.417451,50
+data dictionary,51,0.417451,50
+dataops,51,0.417451,50
+hardware,51,0.417451,50
+instrumentation,51,0.417451,50
+management information systems,51,0.417451,50
+presto,51,0.417451,50
+qualitative analysis,51,0.417451,50
+software development life cycle,51,0.417451,50
+sparkstreaming,51,0.417451,50
+u.s. citizenship,51,0.417451,50
+urinalysis,51,0.417451,50
+waterfall,51,0.417451,50
+amt,50,0.409266,50
+aws rds,50,0.409266,50
+capacity planning,50,0.409266,50
+clia,50,0.409266,50
+data sharing,50,0.409266,50
+erwin,50,0.409266,50
+incident management,50,0.409266,50

@@ -1,0 +1,589 @@
+{
+  "script": "scripts\\complete_part02.py",
+  "script_sha256": "f0aa59f4c27a46c140861ad53f008b57b40f6031382ad4ee9cc3846aab7c9f68",
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:17:27) [MSC v.1929 64 bit (AMD64)]",
+  "interpreter": "C:\\Users\\92936\\Desktop\\DM\\dm project\\.venv\\Scripts\\python.exe",
+  "packages": {
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "Pillow": "13.0.0"
+  },
+  "protected_input_hashes": {
+    "scripts\\prepare_part02.py": "98ab63b8b1f74ca90d25b47ca5fb26aed68bb5fe69299d556cf71823911a2619",
+    "outputs\\part02_manifest.json": "bcba14b9a17fbe229b302f8782893fd5c3c2be1cf5fd2d3bd9831075560a585b",
+    "data\\raw\\job_postings.csv": "11146785a447cb571d0082b14d4151db7b8d2fe7369a8968fe1bb8500803bc3c",
+    "data\\raw\\job_skills.csv": "916c1eb6a807ba8e2b48590c7089493e21586edf17e60b4326a1af017ac99b49",
+    "data\\raw\\job_summary.csv": "7527ef82064aa355370a8820dc6d08b94881df1531f32be1e7c0a5096f925ba0",
+    "data\\processed\\integrated_jobs.csv": "ac0f07ed341af9ef2216fd0c4607a3e6d413a812d3d535041c83c59a6eacf0e7",
+    "data\\processed\\cleaned_jobs.csv": "59e74b0b647a4252b6176951392ff2a63e3ce0709e726643764d22f33343b94d",
+    "data\\processed\\job_skills_long.csv": "f49206f08d07c050f71ac7d6b629a38b37ae62106a507bbcc4de1f18b2d65f35",
+    "data\\processed\\skill_frequency.csv": "ae5a30d1eeea2f7eb0671fa64b9292558c4bba67a22d006ac491a54a4524162a",
+    "data\\processed\\modeling_features.csv": "684dfbbba6fbe87178b6fc488a06d19c032dd8755fbd724cebff6ccda8b041c0",
+    "outputs\\figures\\01_job_type.png": "4c129ea49ace20d1389dbd0a2b3d264663b4508785fd76b626d5fa95031f9286",
+    "outputs\\figures\\02_job_level.png": "75b0bf7b9cb0b5532e9e00037f3e68d235feb4cf62a164b457ea1f77a0202f86",
+    "outputs\\figures\\03_search_country.png": "6c41db6c4f7f562be708c0b3de62de89b758ab8b2a5f5fb415c80dfed5310a78",
+    "outputs\\figures\\04_top_locations.png": "807d2a5dda89821cad2b68151ddcf06d72182700d2788fb5f3babcc1fdc44780",
+    "outputs\\figures\\05_top20_skills.png": "617b3970ff622429575135c4d46015b28ad907d0fc2521793227fc258d1a7683",
+    "outputs\\figures\\06_skill_comparison_country.png": "8011e656680898779b9ec4d7405ef3df22d0a3cecfa86da1d9fc415c45b9a9d2",
+    "outputs\\figures\\07_top_job_titles.png": "56ef1d1f109a3d724ad896d4f3ff7d276d78671aab1974d5c6ac5170131cd9c5",
+    "outputs\\figures\\08_summary_length.png": "7511dcf80d678cde07dadaede48bee0e5d04cfd0869b57a4b36414a751843c9d",
+    "outputs\\figures\\09_missing_values.png": "083bd31eb061f6dd9d333545ea55e5afe1ce9182c02cd92b52e95ca7e5dca960",
+    "outputs\\figures\\10_skill_count.png": "3707f12dc41a4022708dd63b0d44b902c60c1d68dcbfabe97509acacfd66ad01",
+    "outputs\\data_cleaning_report.md": "b6b64edc52f26551da3ed118a30dbf267264ff269781968a173167cea083e565",
+    "outputs\\feature_preparation_report.md": "5d534fb4fec8b1db7acd45fbb9907e957f4da390762c73306622953ccc961f02",
+    "outputs\\eda_report.md": "05dedfa20869aa4961ce45d9d8633ad96da3c649d577635eed59a57c679796a4",
+    "outputs\\part02_quality_control.md": "685e8108dd2b776152ef927020b37e92a0657a0fdec8f2228eadda55d280d0d8",
+    "outputs\\column_inspection_report.md": "ef7d2f90678d49d05d6e0b283cb67415a21e66b1ecd69b753bc3b75c741708e8"
+  },
+  "protected_hashes_after": {
+    "scripts\\prepare_part02.py": "98ab63b8b1f74ca90d25b47ca5fb26aed68bb5fe69299d556cf71823911a2619",
+    "outputs\\part02_manifest.json": "bcba14b9a17fbe229b302f8782893fd5c3c2be1cf5fd2d3bd9831075560a585b",
+    "data\\raw\\job_postings.csv": "11146785a447cb571d0082b14d4151db7b8d2fe7369a8968fe1bb8500803bc3c",
+    "data\\raw\\job_skills.csv": "916c1eb6a807ba8e2b48590c7089493e21586edf17e60b4326a1af017ac99b49",
+    "data\\raw\\job_summary.csv": "7527ef82064aa355370a8820dc6d08b94881df1531f32be1e7c0a5096f925ba0",
+    "data\\processed\\integrated_jobs.csv": "ac0f07ed341af9ef2216fd0c4607a3e6d413a812d3d535041c83c59a6eacf0e7",
+    "data\\processed\\cleaned_jobs.csv": "59e74b0b647a4252b6176951392ff2a63e3ce0709e726643764d22f33343b94d",
+    "data\\processed\\job_skills_long.csv": "f49206f08d07c050f71ac7d6b629a38b37ae62106a507bbcc4de1f18b2d65f35",
+    "data\\processed\\skill_frequency.csv": "ae5a30d1eeea2f7eb0671fa64b9292558c4bba67a22d006ac491a54a4524162a",
+    "data\\processed\\modeling_features.csv": "684dfbbba6fbe87178b6fc488a06d19c032dd8755fbd724cebff6ccda8b041c0",
+    "outputs\\figures\\01_job_type.png": "4c129ea49ace20d1389dbd0a2b3d264663b4508785fd76b626d5fa95031f9286",
+    "outputs\\figures\\02_job_level.png": "75b0bf7b9cb0b5532e9e00037f3e68d235feb4cf62a164b457ea1f77a0202f86",
+    "outputs\\figures\\03_search_country.png": "6c41db6c4f7f562be708c0b3de62de89b758ab8b2a5f5fb415c80dfed5310a78",
+    "outputs\\figures\\04_top_locations.png": "807d2a5dda89821cad2b68151ddcf06d72182700d2788fb5f3babcc1fdc44780",
+    "outputs\\figures\\05_top20_skills.png": "617b3970ff622429575135c4d46015b28ad907d0fc2521793227fc258d1a7683",
+    "outputs\\figures\\06_skill_comparison_country.png": "8011e656680898779b9ec4d7405ef3df22d0a3cecfa86da1d9fc415c45b9a9d2",
+    "outputs\\figures\\07_top_job_titles.png": "56ef1d1f109a3d724ad896d4f3ff7d276d78671aab1974d5c6ac5170131cd9c5",
+    "outputs\\figures\\08_summary_length.png": "7511dcf80d678cde07dadaede48bee0e5d04cfd0869b57a4b36414a751843c9d",
+    "outputs\\figures\\09_missing_values.png": "083bd31eb061f6dd9d333545ea55e5afe1ce9182c02cd92b52e95ca7e5dca960",
+    "outputs\\figures\\10_skill_count.png": "3707f12dc41a4022708dd63b0d44b902c60c1d68dcbfabe97509acacfd66ad01",
+    "outputs\\data_cleaning_report.md": "b6b64edc52f26551da3ed118a30dbf267264ff269781968a173167cea083e565",
+    "outputs\\feature_preparation_report.md": "5d534fb4fec8b1db7acd45fbb9907e957f4da390762c73306622953ccc961f02",
+    "outputs\\eda_report.md": "05dedfa20869aa4961ce45d9d8633ad96da3c649d577635eed59a57c679796a4",
+    "outputs\\part02_quality_control.md": "685e8108dd2b776152ef927020b37e92a0657a0fdec8f2228eadda55d280d0d8",
+    "outputs\\column_inspection_report.md": "ef7d2f90678d49d05d6e0b283cb67415a21e66b1ecd69b753bc3b75c741708e8"
+  },
+  "outputs": [
+    {
+      "path": "data\\processed\\skill_normalization_map.csv",
+      "sha256": "f6f93f785cd03286a0be8bdb457221be18a90478b74a37768bb21189db12f425",
+      "bytes": 14246552,
+      "rows": 64957,
+      "columns": 9,
+      "column_names": [
+        "source_normalized_skill",
+        "original_skill_variants_json",
+        "source_distinct_jobs",
+        "source_occurrences",
+        "canonical_skill",
+        "normalization_method",
+        "rule_id",
+        "reason",
+        "decision_status"
+      ]
+    },
+    {
+      "path": "data\\processed\\skill_similarity_candidates.csv",
+      "sha256": "2f972d77be0a5de3b1bb184c77217350207de9e72bef4251080876f3bb1ed156",
+      "bytes": 150220,
+      "rows": 1077,
+      "columns": 9,
+      "column_names": [
+        "skill_a",
+        "skill_b",
+        "a_distinct_jobs",
+        "b_distinct_jobs",
+        "character_similarity",
+        "trigram_jaccard",
+        "review_status",
+        "mapping_applied",
+        "reason"
+      ]
+    },
+    {
+      "path": "data\\processed\\skill_exclusion_log.csv",
+      "sha256": "09d20027596f7543f25c7a52f9b04b4adb5d0b218285fec00023ad8098427445",
+      "bytes": 3426311,
+      "rows": 9675,
+      "columns": 9,
+      "column_names": [
+        "job_link",
+        "source_normalized_skill",
+        "skill_original",
+        "skill_position",
+        "canonical_skill",
+        "category",
+        "action",
+        "rule_id",
+        "reason"
+      ]
+    },
+    {
+      "path": "data\\processed\\cleaned_skill_transactions.csv",
+      "sha256": "2587c8a60e3c35be791b7d223b56022cc3782ed09494731add79a8598a9790c7",
+      "bytes": 55452989,
+      "rows": 311669,
+      "columns": 7,
+      "column_names": [
+        "job_link",
+        "canonical_skill",
+        "original_skills_json",
+        "source_normalized_skills_json",
+        "source_positions_json",
+        "source_occurrence_count",
+        "review_flags"
+      ]
+    },
+    {
+      "path": "data\\processed\\selected_skill_frequency.csv",
+      "sha256": "fb0cf09d64c24b4578f1d3b6442f9f4abd608f7dc170d408b8423300a5c6b8a1",
+      "bytes": 21245,
+      "rows": 719,
+      "columns": 4,
+      "column_names": [
+        "canonical_skill",
+        "distinct_job_count",
+        "percent_all_jobs",
+        "minimum_distinct_jobs"
+      ]
+    },
+    {
+      "path": "data\\processed\\job_skill_matrix_rows.csv",
+      "sha256": "8c8539e2cddd5fd853b87b99233107147f3c4d6eb64daa6366bdcce723789c98",
+      "bytes": 1568252,
+      "rows": 12217,
+      "columns": 7,
+      "column_names": [
+        "row_index",
+        "job_link",
+        "skills_missing",
+        "observed_baseline_skill_count",
+        "cleaned_canonical_skill_count",
+        "selected_skill_count",
+        "zero_selected_skills"
+      ]
+    },
+    {
+      "path": "data\\processed\\job_skill_matrix_columns.csv",
+      "sha256": "e74b17b8261e88b327ea918188d6f2cebfe4503e24514178092f9d36c93436e8",
+      "bytes": 34834,
+      "rows": 719,
+      "columns": 5,
+      "column_names": [
+        "column_index",
+        "canonical_skill",
+        "distinct_job_count",
+        "percent_all_jobs",
+        "idf"
+      ]
+    },
+    {
+      "path": "data\\processed\\job_category_labels.csv",
+      "sha256": "a6f634b0fa9e39179343cd60b38f0e394ef28048668f2578d91ee899fd257c3f",
+      "bytes": 2793769,
+      "rows": 12217,
+      "columns": 7,
+      "column_names": [
+        "job_link",
+        "job_title",
+        "job_category",
+        "classification_status",
+        "matched_categories",
+        "matched_category_count",
+        "reason"
+      ]
+    },
+    {
+      "path": "data\\processed\\job_skill_binary_matrix.npz",
+      "sha256": "6df6236a8619cab5696a1e5fa61e2718a4f6bcd29cb62e8deb7d8a340f3f1a69",
+      "bytes": 230427,
+      "shape": [
+        12217,
+        719
+      ],
+      "nnz": 165396,
+      "format": "CSR"
+    },
+    {
+      "path": "data\\processed\\job_skill_tfidf_matrix.npz",
+      "sha256": "2111dd6b4f099111691f12a0779c63e8d1267a6cc1e006e7c110ad270a8951dc",
+      "bytes": 1460976,
+      "shape": [
+        12217,
+        719
+      ],
+      "nnz": 165396,
+      "format": "CSR"
+    },
+    {
+      "path": "outputs\\figures\\11_canonical_skill_long_tail.png",
+      "sha256": "01f95f1f96199d6d8dd81099222a590e2a3e390624fb6026886408481363a484",
+      "bytes": 73818
+    },
+    {
+      "path": "outputs\\figures\\12_job_category_distribution.png",
+      "sha256": "d85e4cfba884c0b46a66e283aaa5aba667bde3f8951194b59506e24e1467d210",
+      "bytes": 71623
+    },
+    {
+      "path": "outputs\\figures\\13_top_selected_canonical_skills.png",
+      "sha256": "67401937b1bf1576a08405f00d3daf308610db23065c78e3d5096066631af7dc",
+      "bytes": 130598
+    },
+    {
+      "path": "outputs\\skill_normalization_review.md",
+      "sha256": "a52e73d7392eedca07236452a108dc4db4b00b0fae98f0072cdfc901e1215b14",
+      "bytes": 9052
+    },
+    {
+      "path": "outputs\\job_category_label_report.md",
+      "sha256": "dc04cbad6d5651c2fd0b579ff76e479ac619ad0a674b1461f989dbca0f3c50da",
+      "bytes": 5604
+    },
+    {
+      "path": "outputs\\eda_report_addendum.md",
+      "sha256": "8fb2db563a3fc2ab122be10111efd4cc9a013b840da8d2bbbb4d4c83474c8259",
+      "bytes": 3028
+    },
+    {
+      "path": "outputs\\part02_completion_report.md",
+      "sha256": "957544e3171bc226dc8ae4d4369e806a5d44799d40f8968c9f44141da601cee2",
+      "bytes": 12075
+    }
+  ],
+  "statistics": {
+    "jobs": 12217,
+    "baseline_skill_names": 64957,
+    "canonical_names_before_exclusion": 64954,
+    "canonical_names_after_exclusion": 64936,
+    "selected_skills": 719,
+    "below_threshold_skills_not_selected": 64217,
+    "threshold_distinct_jobs": 50,
+    "source_token_occurrences": 314950,
+    "excluded_occurrences": 539,
+    "excluded_distinct_job_skill_pairs": 539,
+    "excluded_canonical_labels": 18,
+    "jobs_with_exclusions": 310,
+    "retained_review_occurrences": 9136,
+    "retained_review_labels": 3988,
+    "cleaned_distinct_job_skill_pairs": 311669,
+    "similarity_candidate_pairs": 1077,
+    "singleton_canonical_skills": 46174,
+    "missing_skill_source_jobs": 5,
+    "zero_matrix_rows": 148,
+    "observed_zero_matrix_rows": 143,
+    "unclassified_jobs": 6596,
+    "ambiguous_jobs": 39,
+    "binary_shape": [
+      12217,
+      719
+    ],
+    "binary_nnz": 165396,
+    "binary_density_percent": 1.8829185670392712,
+    "tfidf_shape": [
+      12217,
+      719
+    ],
+    "tfidf_nnz": 165396
+  },
+  "category_counts": [
+    {
+      "category": "Data Analyst",
+      "jobs": 1883,
+      "percent_all_jobs": 15.4129
+    },
+    {
+      "category": "Data Scientist",
+      "jobs": 798,
+      "percent_all_jobs": 6.5319
+    },
+    {
+      "category": "Data Engineer",
+      "jobs": 1715,
+      "percent_all_jobs": 14.0378
+    },
+    {
+      "category": "ML Engineer",
+      "jobs": 818,
+      "percent_all_jobs": 6.6956
+    },
+    {
+      "category": "Data Architect",
+      "jobs": 368,
+      "percent_all_jobs": 3.0122
+    },
+    {
+      "category": "Ambiguous",
+      "jobs": 39,
+      "percent_all_jobs": 0.3192
+    },
+    {
+      "category": "Unclassified",
+      "jobs": 6596,
+      "percent_all_jobs": 53.9903
+    }
+  ],
+  "normalization_alias_rules": {
+    "powerbi": [
+      "power bi",
+      "ALIAS_POWERBI",
+      "User-specified product-name spacing variant"
+    ],
+    "nlp": [
+      "natural language processing",
+      "ALIAS_NLP",
+      "User-specified abbreviation expansion"
+    ],
+    "communication skills": [
+      "communication",
+      "ALIAS_COMMUNICATION",
+      "User-specified generic skills suffix variant"
+    ]
+  },
+  "benefit_exclusion_exact_labels": [
+    "401(k) match",
+    "401(k) matching",
+    "401(k) with company match",
+    "401(k) with employer match",
+    "401k match",
+    "401k matching",
+    "401k with company match",
+    "company paid holidays",
+    "dental insurance",
+    "employee discounts",
+    "paid holidays",
+    "paid parental leave",
+    "paid time off",
+    "paid time off (pto)",
+    "paid timeoff",
+    "paid vacation",
+    "tuition reimbursement",
+    "vision insurance"
+  ],
+  "ui_exclusion_exact_labels": [
+    "apply now",
+    "click here",
+    "show less",
+    "show more"
+  ],
+  "category_regex_rules": {
+    "Data Analyst": [
+      "\\bdata[\\s-]+analysts?\\b"
+    ],
+    "Data Scientist": [
+      "\\bdata[\\s-]+scientists?\\b"
+    ],
+    "Data Engineer": [
+      "\\bdata[\\s-]+engineer(?:s|ing)?\\b"
+    ],
+    "ML Engineer": [
+      "\\b(?:machine[\\s-]+learning|ml|mlops|deep[\\s-]+learning|artificial[\\s-]+intelligence|ai)\\b",
+      "\\bengineer(?:s|ing)?\\b"
+    ],
+    "Data Architect": [
+      "\\b(?:data|database)[\\s-]+(?:warehouse[\\s-]+|engineering[\\s-]+)?architects?\\b"
+    ]
+  },
+  "tfidf_parameters": {
+    "norm": "l2",
+    "smooth_idf": true,
+    "sublinear_tf": false,
+    "use_idf": true
+  },
+  "tfidf_corpus_rows": 12217,
+  "matrix_zero_semantics": "Unobserved selected skill; consult missing-source mask",
+  "requirements": [
+    {
+      "requirement": "Integration, source preservation, missingness and duplicate audit",
+      "before": "COMPLETED",
+      "after": "COMPLETED",
+      "evidence": "Verified original hashes, dimensions and source-key completeness; reused"
+    },
+    {
+      "requirement": "A. Rule-based normalization, canonical map and similarity candidates",
+      "before": "PARTIALLY COMPLETED",
+      "after": "COMPLETED",
+      "evidence": "Original whitespace/casefold baseline extended; ambiguous candidates remain review-only"
+    },
+    {
+      "requirement": "B. Non-skill detection, review log and conservative exclusions",
+      "before": "NOT COMPLETED",
+      "after": "COMPLETED",
+      "evidence": "Occurrence-level review log; narrow exact exclusions only"
+    },
+    {
+      "requirement": "C. At least 50 DISTINCT jobs per canonical skill",
+      "before": "NOT COMPLETED",
+      "after": "COMPLETED",
+      "evidence": "Recalculated after aliases and exclusions"
+    },
+    {
+      "requirement": "D. Sparse job-by-skill binary matrix with row/column maps",
+      "before": "NOT COMPLETED",
+      "after": "COMPLETED",
+      "evidence": "All jobs retained; missing-source masks provided"
+    },
+    {
+      "requirement": "E. Full-dataset descriptive TF-IDF matrix",
+      "before": "NOT COMPLETED",
+      "after": "COMPLETED",
+      "evidence": "Smoothed IDF and L2 normalization; not a supervised pre-fit"
+    },
+    {
+      "requirement": "F. Five heuristic job categories plus ambiguous/unclassified",
+      "before": "NOT COMPLETED",
+      "after": "COMPLETED",
+      "evidence": "Transparent regex rules; no tie-breaking assignment"
+    },
+    {
+      "requirement": "G1. Top skill frequency EDA",
+      "before": "COMPLETED",
+      "after": "COMPLETED",
+      "evidence": "Original chart reused; additional canonical-skill chart supplied"
+    },
+    {
+      "requirement": "G2. Long-tail skill frequency EDA",
+      "before": "NOT COMPLETED",
+      "after": "COMPLETED",
+      "evidence": "New log-log rank-frequency plot"
+    },
+    {
+      "requirement": "G3. Number of distinct skills per job EDA",
+      "before": "COMPLETED",
+      "after": "COMPLETED",
+      "evidence": "Verified and reused 10_skill_count.png; no duplicate chart"
+    },
+    {
+      "requirement": "G4. Five job category distribution EDA",
+      "before": "NOT COMPLETED",
+      "after": "COMPLETED",
+      "evidence": "New plot includes ambiguous and unclassified jobs"
+    },
+    {
+      "requirement": "G5. Country distribution EDA",
+      "before": "COMPLETED",
+      "after": "COMPLETED",
+      "evidence": "Reused 03_search_country.png; query-country caveat retained"
+    },
+    {
+      "requirement": "Reproducibility and final validation",
+      "before": "PARTIALLY COMPLETED",
+      "after": "COMPLETED",
+      "evidence": "Original pipeline kept; additional script and manifest cover new artifacts"
+    }
+  ],
+  "validations": {
+    "csv_roundtrip_skill_normalization_map": true,
+    "csv_roundtrip_skill_similarity_candidates": true,
+    "csv_roundtrip_skill_exclusion_log": true,
+    "csv_roundtrip_cleaned_skill_transactions": true,
+    "csv_roundtrip_selected_skill_frequency": true,
+    "csv_roundtrip_job_skill_matrix_rows": true,
+    "csv_roundtrip_job_skill_matrix_columns": true,
+    "csv_roundtrip_job_category_labels": true,
+    "sparse_roundtrip_job_skill_binary_matrix": true,
+    "sparse_roundtrip_job_skill_tfidf_matrix": true,
+    "original_hashes_unchanged": true,
+    "original_script_and_manifest_unchanged": true,
+    "all_original_outputs_unchanged": true,
+    "canonical_map_covers_all_labels": true,
+    "token_provenance_fully_accounted": true,
+    "missing_skill_flags_preserved": true,
+    "threshold_uses_distinct_jobs": true,
+    "unique_canonical_transactions": true,
+    "all_job_rows_preserved": true,
+    "sparse_binary_values_only": true,
+    "sparse_coordinates_match_transactions": true,
+    "independent_tfidf_formula": true,
+    "category_counts_reconcile": true,
+    "ambiguous_categories_not_forced": true,
+    "new_pngs_readable": true
+  },
+  "manual_review_pending": true,
+  "all_automated_checks_passed": true,
+  "inspected_existing_additional_outputs": [
+    {
+      "path": "data\\processed\\skill_normalization_map.csv",
+      "sha256": "f6f93f785cd03286a0be8bdb457221be18a90478b74a37768bb21189db12f425",
+      "bytes": 14246552
+    },
+    {
+      "path": "data\\processed\\skill_similarity_candidates.csv",
+      "sha256": "2f972d77be0a5de3b1bb184c77217350207de9e72bef4251080876f3bb1ed156",
+      "bytes": 150220
+    },
+    {
+      "path": "data\\processed\\skill_exclusion_log.csv",
+      "sha256": "09d20027596f7543f25c7a52f9b04b4adb5d0b218285fec00023ad8098427445",
+      "bytes": 3426311
+    },
+    {
+      "path": "data\\processed\\cleaned_skill_transactions.csv",
+      "sha256": "2587c8a60e3c35be791b7d223b56022cc3782ed09494731add79a8598a9790c7",
+      "bytes": 55452989
+    },
+    {
+      "path": "data\\processed\\selected_skill_frequency.csv",
+      "sha256": "fb0cf09d64c24b4578f1d3b6442f9f4abd608f7dc170d408b8423300a5c6b8a1",
+      "bytes": 21245
+    },
+    {
+      "path": "data\\processed\\job_skill_matrix_rows.csv",
+      "sha256": "8c8539e2cddd5fd853b87b99233107147f3c4d6eb64daa6366bdcce723789c98",
+      "bytes": 1568252
+    },
+    {
+      "path": "data\\processed\\job_skill_matrix_columns.csv",
+      "sha256": "e74b17b8261e88b327ea918188d6f2cebfe4503e24514178092f9d36c93436e8",
+      "bytes": 34834
+    },
+    {
+      "path": "data\\processed\\job_category_labels.csv",
+      "sha256": "a6f634b0fa9e39179343cd60b38f0e394ef28048668f2578d91ee899fd257c3f",
+      "bytes": 2793769
+    },
+    {
+      "path": "data\\processed\\job_skill_binary_matrix.npz",
+      "sha256": "6df6236a8619cab5696a1e5fa61e2718a4f6bcd29cb62e8deb7d8a340f3f1a69",
+      "bytes": 230427
+    },
+    {
+      "path": "data\\processed\\job_skill_tfidf_matrix.npz",
+      "sha256": "2111dd6b4f099111691f12a0779c63e8d1267a6cc1e006e7c110ad270a8951dc",
+      "bytes": 1460976
+    },
+    {
+      "path": "outputs\\figures\\11_canonical_skill_long_tail.png",
+      "sha256": "01f95f1f96199d6d8dd81099222a590e2a3e390624fb6026886408481363a484",
+      "bytes": 73818
+    },
+    {
+      "path": "outputs\\figures\\12_job_category_distribution.png",
+      "sha256": "d85e4cfba884c0b46a66e283aaa5aba667bde3f8951194b59506e24e1467d210",
+      "bytes": 71623
+    },
+    {
+      "path": "outputs\\figures\\13_top_selected_canonical_skills.png",
+      "sha256": "67401937b1bf1576a08405f00d3daf308610db23065c78e3d5096066631af7dc",
+      "bytes": 130598
+    },
+    {
+      "path": "outputs\\skill_normalization_review.md",
+      "sha256": "a52e73d7392eedca07236452a108dc4db4b00b0fae98f0072cdfc901e1215b14",
+      "bytes": 9052
+    },
+    {
+      "path": "outputs\\job_category_label_report.md",
+      "sha256": "dc04cbad6d5651c2fd0b579ff76e479ac619ad0a674b1461f989dbca0f3c50da",
+      "bytes": 5604
+    },
+    {
+      "path": "outputs\\eda_report_addendum.md",
+      "sha256": "8fb2db563a3fc2ab122be10111efd4cc9a013b840da8d2bbbb4d4c83474c8259",
+      "bytes": 3028
+    }
+  ]
+}
