@@ -1,0 +1,9 @@
+# 模型权重和可再生嵌入缓存不得提交。
+*.npy
+*.npz
+*.safetensors
+*.bin
+cache/
+models/
+# 最初的局部调试输出；可审阅实验为 offline_smoke_300/。
+smoke/
