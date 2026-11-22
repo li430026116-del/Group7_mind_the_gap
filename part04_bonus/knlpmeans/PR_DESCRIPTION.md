@@ -3,7 +3,7 @@
 为岗位技能数据新增 k-NLPmeans：周期性把簇内抽取式摘要重新编码为质心，参与后续岗位分配。
 同一条命令在去重主分析及有效全量上，对比 TF-IDF + K-means、嵌入 + K-means 和 k-NLPmeans，
 输出多种子质量、稳定性、解释性代理指标，以及每个最终簇的可读摘要和来源矩阵行号。
-本 PR 以 `bonus` 为基线，只增加 Bonus 模块、测试和 Bonus 输出。
+本 PR 以远程 `main` 为基线，只增加 Bonus 模块、测试和 Bonus 输出。
 
 ## 论文方法与改编
 
@@ -51,6 +51,7 @@ classified 分别为 5,552 / 4,143 行；其标签只是职位名规则产生的
 | `part04_bonus/knlpmeans/reporting.py` | 跨种子汇总、配对区间、比较报告与最终簇摘要 |
 | `part04_bonus/knlpmeans/run.py` | argparse CLI、两种口径三方法实验、运行元数据及逐表说明 |
 | `part04_bonus/knlpmeans/README.md` | 完整方法改编、公式口径、限制、离线及 GPU 复现命令 |
+| `part04_bonus/knlpmeans/requirements.txt` | 本模块额外依赖，不要求远程具有本地 Bonus 起步文件 |
 | `part04_bonus/knlpmeans/PR_DESCRIPTION.md` | 本 PR 说明的本地副本 |
 | `tests/test_knlpmeans.py` | 真实数据小子集的 16 项离线测试；阻断网络连接 |
 | `outputs/bonus/knlpmeans/README.md`、`.gitignore` | 输出口径说明及模型/缓存排除规则 |
@@ -84,7 +85,7 @@ python -m part04_bonus.knlpmeans.run --backend hash --limit 300 --k 6 --seeds 0 
 在 `D:\dm-project` 切换本 PR 分支，激活 `.venv` 后：
 
 ```powershell
-python -m pip install -r requirements.txt -r requirements-bonus.txt
+python -m pip install -r requirements.txt -r part04_bonus/knlpmeans/requirements.txt
 # 例：CUDA 12.8 wheel；请按显卡驱动选择 PyTorch 官方 CUDA wheel。
 python -m pip install --upgrade torch --index-url https://download.pytorch.org/whl/cu128
 python -c "import torch; print(torch.__version__, torch.cuda.is_available()); assert torch.cuda.is_available()"
