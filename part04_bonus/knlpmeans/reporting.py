@@ -53,7 +53,8 @@ def write_overview(output, metrics, stability, summaries, config):
         pd.DataFrame(records).to_csv(output / f"{name}.csv", index=False, encoding="utf-8-sig")
         (output / f"{name}.md").write_text(
             f"# {name}\n\n{common}\n" + ("mean_delta = k-NLPmeans − baseline，按相同种子配对。\n" if name == "paired_deltas" else "每行一个口径、方法和指标；seeds_n 是非缺失种子数。\n"), encoding="utf-8")
-    lines = ["# 岗位技能聚类比较", "", common,
+    input_form = config.get("input_form", "skills")
+    lines = [f"# 岗位聚类比较：{input_form}", "", common,
              "| 口径 | 方法 | 指标 | 均值 | 标准差 |", "| --- | --- | --- | --- | --- |"]
     for row in aggregate_rows:
         mean = f"{row['mean']:.4f}" if row["mean"] is not None else "NA"
@@ -69,7 +70,8 @@ def write_overview(output, metrics, stability, summaries, config):
                   "若各指标相互冲突，应报告取舍，不宣称全面提升。不能用启发式标签挑选 k 或最佳种子。"])
     (output / "comparison.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     seed = config["arguments"]["seeds"][0]
-    lines = ["# 最终簇摘要", "", warning, "", f"固定展示预先指定的首个种子 {seed}；所有种子见 summaries.csv。以下文本均为技能档案原文抽取拼接。"]
+    unit = "技能档案" if input_form == "skills" else "职位描述句子/行片段"
+    lines = ["# 最终簇摘要", "", warning, "", f"固定展示预先指定的首个种子 {seed}；所有种子见 summaries.csv。以下文本均为{unit}原文抽取拼接。"]
     for row in summaries:
         if row["seed"] != seed:
             continue

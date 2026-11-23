@@ -25,6 +25,7 @@ ROOT = Path(__file__).resolve().parents[2]
 def parser():
     """路径以仓库根目录为基准；种子、抽样和模型参数均可配置。"""
     p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--experiment", choices=["skills", "input-form"], default="skills")
     p.add_argument("--root", type=Path, default=ROOT)
     p.add_argument("--output", type=Path, default=Path("outputs/bonus/knlpmeans"))
     p.add_argument("--backend", choices=["sentence-transformers", "hash"], default="sentence-transformers")
@@ -48,6 +49,9 @@ def parser():
 
 def run(args):
     """运行两个口径、相同种子的三方法比较及重复组稳定性实验。"""
+    if args.experiment == "input-form":
+        from .paired import run_paired
+        return run_paired(args)
     if len(set(args.seeds)) != len(args.seeds) or len(args.seeds) < 2:
         raise ValueError("At least two distinct seeds are required")
     if args.k < 2 or args.iterations < 2 or not 0 < args.summary_every < args.iterations:

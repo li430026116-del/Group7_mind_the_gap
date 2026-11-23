@@ -11,15 +11,17 @@ from .algorithm import extract_summary
 METHODS = ("tfidf_kmeans", "embedding_kmeans", "knlpmeans")
 
 
-def describe(data, embedding, labels, q):
+def describe(data, embedding, labels, q, summarizer=None, skill_selector=None):
     """为每种方法使用同一抽取器，提供来源、覆盖度及簇间区分度。"""
     counts = np.asarray(data.binary.sum(axis=0)).ravel()
     n = len(labels)
     summaries = []
     for cluster in np.unique(labels):
         indices = np.flatnonzero(labels == cluster)
-        summary = extract_summary(data.texts, embedding, indices, q=q)
-        selected = np.asarray(data.binary[list(summary.source_indices)].sum(axis=0)).ravel() > 0
+        summary = (summarizer(indices, q) if summarizer else
+                   extract_summary(data.texts, embedding, indices, q=q))
+        selected = (skill_selector(summary.text) if skill_selector else
+                    np.asarray(data.binary[list(summary.source_indices)].sum(axis=0)).ravel() > 0)
         selected_counts = np.asarray(data.binary[indices][:, selected].sum(axis=1)).ravel()
         job_counts = np.asarray(data.binary[indices].sum(axis=1)).ravel()
         inside = np.asarray(data.binary[indices].sum(axis=0)).ravel()
@@ -30,9 +32,10 @@ def describe(data, embedding, labels, q):
         lift = inside[selected] / len(indices) - (outside[selected] / outside_n if outside_n else 0)
         summaries.append({"cluster": int(cluster), "size": len(indices), "summary": summary.text,
                           "source_row_indices": [int(data.rows.iloc[i].row_index) for i in summary.source_indices],
+                          "source_spans": list(summary.source_spans),
                           "selected_skill_count": int(selected.sum()),
                           "skill_coverage": float(np.mean(selected_counts / job_counts)),
-                          "skill_prevalence_difference": float(np.average(lift, weights=weights))})
+                          "skill_prevalence_difference": float(np.average(lift, weights=weights)) if weights.sum() else 0.0})
     return summaries
 
 

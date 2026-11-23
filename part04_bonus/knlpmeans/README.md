@@ -1,5 +1,9 @@
 # k-NLPmeans 岗位技能聚类
 
+新增的技能清单/职位描述配对实验见 [INPUT_FORM_EXPERIMENT.md](INPUT_FORM_EXPERIMENT.md)。
+使用 `python -m part04_bonus.knlpmeans.run --experiment input-form --device cuda --output outputs/bonus/knlpmeans/qwen_input_form_k8` 一次运行两输入。
+正式模型 revision、k=8 和五个种子已预先固定；真实嵌入由组员在本机 GPU 运行。以下说明原有技能实验入口。
+
 实现 [Summaries as Centroids for Interpretable and Scalable Text Clustering](https://arxiv.org/abs/2502.09667v5)
 第 3.1 节及算法 1 的 **Centroid extractive / multiple** 变体。原理是周期性抽取簇摘要，
 用同一个编码器重新编码摘要，并将该向量作为下一次分配的质心。其余轮次执行普通欧氏 K-means。

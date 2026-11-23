@@ -14,6 +14,7 @@ class Summary:
 
     text: str
     source_indices: tuple[int, ...]
+    source_spans: tuple[tuple[int, int], ...] = ()
 
 
 def extract_summary(texts, embeddings, indices, q=5) -> Summary:
@@ -72,7 +73,8 @@ class FitResult:
     summary_history: list[dict]
 
 
-def fit(x, k, seed=42, iterations=120, summary_every=0, texts=None, encoder=None, q=5):
+def fit(x, k, seed=42, iterations=120, summary_every=0, texts=None, encoder=None, q=5,
+        summarizer=None):
     """同一 Lloyd 循环支持普通 K-means 和周期性 summary-as-centroid。"""
     if x.ndim != 2 or x.shape[1] < 1 or not 1 <= k <= x.shape[0]:
         raise ValueError("Expected a nonempty matrix and 1 <= k <= n")
@@ -88,12 +90,14 @@ def fit(x, k, seed=42, iterations=120, summary_every=0, texts=None, encoder=None
     for step in range(1, iterations + 1):
         use_summary = bool(summary_every and step % summary_every == 0 and step < iterations)
         if use_summary:
-            summaries = [extract_summary(texts, x, np.flatnonzero(labels == c), q) for c in range(k)]
+            summaries = [(summarizer(np.flatnonzero(labels == c), q) if summarizer else
+                          extract_summary(texts, x, np.flatnonzero(labels == c), q)) for c in range(k)]
             centers = encoder.encode([s.text for s in summaries])
             if centers.shape != (k, x.shape[1]):
                 raise ValueError("Summary embeddings must match document dimensions")
             history.extend({"step": step, "cluster": c, "text": s.text,
-                            "source_indices": list(s.source_indices)} for c, s in enumerate(summaries))
+                            "source_indices": list(s.source_indices),
+                            "source_spans": list(s.source_spans)} for c, s in enumerate(summaries))
         else:
             centers = means(x, labels, k)
         previous = labels
