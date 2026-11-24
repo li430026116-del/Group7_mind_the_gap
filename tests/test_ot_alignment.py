@@ -15,6 +15,11 @@ from part04_bonus.ot_alignment.analysis import (
     load_inputs, skill_embeddings, solve_transport, supply_counts,
 )
 from part04_bonus.ot_alignment.run import export_results
+from part04_bonus.ot_alignment.experiments import (
+    COURSE_SCENARIOS, MAPPING_CASES, enumerate_additions, mapping_sensitivity,
+    mapping_variant, single_course_search, validate_evidence,
+)
+from part04_bonus.ot_alignment.experiment_reports import export_experiments
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -185,3 +190,132 @@ def test_degenerate_inputs_fail():
         group_distances(np.zeros((3, 2)), [[0], [1]])
     with pytest.raises(ValueError, match="归一化"):
         solve_transport(np.array([1., 1.]), np.array([.5, .5]), np.eye(2))
+
+
+@pytest.fixture(scope="module")
+def evidence():
+    """只读真实课程证据，不访问问卷数据。"""
+    return pd.read_csv(ROOT / "data/curriculum/curriculum_map_evidence.csv")
+
+
+@pytest.fixture(scope="module")
+def extensions(small, result, evidence):
+    """共享真实岗位子集、固定一次 SVD 的补充实验。"""
+    return mapping_sensitivity(small, result, evidence), single_course_search(small, result)
+
+
+def test_evidence_validation_and_mapping_isolation(data, evidence):
+    """拒绝证据冲突；只修改 medium/low 的指定格子，保持原表及 note=0 不变。"""
+    validate_evidence(data, evidence)
+    original = data.curriculum.copy(deep=True)
+    changed, count = mapping_variant(data, evidence, {"medium": 0, "low": 0})
+    original_cells = original.set_index("course_code")[data.groups.group_id]
+    changed_cells = changed.curriculum.set_index("course_code")[data.groups.group_id]
+    actual = (original_cells != changed_cells).stack()
+    expected = set(evidence.loc[evidence.confidence.isin(["medium", "low"]), ["course_code", "group_id"]].itertuples(index=False, name=None))
+    assert set(actual[actual].index) == expected
+    assert count == 11
+    pd.testing.assert_frame_equal(data.curriculum, original)
+    same, count = mapping_variant(data, evidence, {"medium": 1, "low": 1})
+    pd.testing.assert_frame_equal(same.curriculum, original)
+    assert count == 0
+    bad = evidence.copy()
+    bad.loc[0, "value"] = 1 - bad.loc[0, "value"]
+    with pytest.raises(ValueError, match="不一致"):
+        validate_evidence(data, bad)
+    with pytest.raises(ValueError, match="重复"):
+        validate_evidence(data, pd.concat([evidence, evidence.iloc[:1]]))
+
+
+def test_mapping_baseline_and_coverage_contract(result, extensions):
+    """置 1 不改变实际基准；置 0 不会增加直接覆盖，距离不强加单调性。"""
+    sensitivity, _ = extensions
+    summary = sensitivity["summary"]
+    keys = ["cohort", "scenario", "job_category"]
+    original = result["summary"].set_index(keys).sort_index()
+    assert len(summary) == 7 * 4 * 2 * 5
+    for case in MAPPING_CASES:
+        subset = summary.query("mapping_case == @case").set_index(keys).sort_index()
+        if case == "baseline" or case.endswith("_1"):
+            np.testing.assert_allclose(subset[["ot_distance", "direct_coverage"]],
+                                       original[["ot_distance", "direct_coverage"]], atol=1e-12)
+        else:
+            assert (subset.direct_coverage <= original.direct_coverage + 1e-12).all()
+    effect = sensitivity["de_effect"]
+    np.testing.assert_allclose(effect.ot_change, effect.electives_ot - effect.required_ot)
+    np.testing.assert_allclose(effect.coverage_change, effect.electives_coverage - effect.required_coverage)
+    assert effect.phenomenon_holds.equals((effect.ot_change > 1e-12) & (effect.coverage_change > 1e-12))
+
+
+def test_course_candidates_exhaustive_and_mass(data, extensions):
+    """用组合数及真实映射逐候选验证无遗漏、无重复、只添加零供给组。"""
+    from math import comb
+    _, course = extensions
+    ids = data.groups.group_id.tolist()
+    for scenario in COURSE_SCENARIOS:
+        supply = supply_counts(data, scenario)
+        eligible = set(data.groups.loc[supply == 0, "group_id"])
+        additions = list(enumerate_additions(supply, ids))
+        assert len(additions) == sum(comb(len(eligible), k) for k in (1, 2, 3))
+        assert len({chosen for chosen, _ in additions}) == len(additions)
+        for chosen, added in additions:
+            assert set(chosen) <= eligible and 1 <= len(chosen) <= 3
+            expected_increment = np.array([float(g in chosen) for g in ids])
+            np.testing.assert_array_equal(added - supply, expected_increment)
+            assert added.sum() == supply.sum() + len(chosen)
+        for cohort in ("deduplicated", "full"):
+            frame = course["candidates"].query("scenario == @scenario and cohort == @cohort")
+            assert set(frame.group_ids) == {"|".join(chosen) for chosen, _ in additions}
+            assert frame.groupby("k").size().to_dict() == {k: comb(len(eligible), k) for k in (1, 2, 3)}
+
+
+def test_course_equal_weights_optimum_and_full_evaluation(extensions):
+    """目标严格等权，最优值由完整枚举核对，full 必须使用去重选中的同一组合。"""
+    _, course = extensions
+    frame, best = course["candidates"], course["best"]
+    columns = ["ot_after__" + c.lower().replace(" ", "_") for c in CATEGORIES]
+    np.testing.assert_allclose(frame.mean_ot_after, frame[columns].mean(axis=1), atol=1e-12)
+    np.testing.assert_allclose(frame.mean_ot_reduction, frame.mean_ot_before - frame.mean_ot_after, atol=1e-12)
+    main = best.query("cohort == 'deduplicated'")
+    for row in main.itertuples():
+        available = frame.query("scenario == @row.scenario and cohort == 'deduplicated' and k == @row.k")
+        assert np.isclose(row.mean_ot_after, available.mean_ot_after.min(), atol=1e-12, rtol=0)
+        full = best.query("scenario == @row.scenario and cohort == 'full' and k == @row.k").iloc[0]
+        assert row.group_ids == full.group_ids
+    assert len(course["impacts"]) == 2 * 2 * 3 * 5
+
+
+def test_new_course_winners_against_independent_lp(small, result, extensions):
+    """为两种基准的最佳课，用独立 HiGHS LP 核验逐类距离并重算覆盖。"""
+    _, course = extensions
+    ids = small.groups.group_id.tolist()
+    n = len(ids)
+    constraints = sp.vstack([sp.kron(sp.eye(n), np.ones((1, n))), sp.kron(np.ones((1, n)), sp.eye(n))]).tocsr()
+    for row in course["best"].query("cohort == 'deduplicated' and is_best_overall").itertuples():
+        supply = supply_counts(small, row.scenario)
+        chosen = row.group_ids.split("|")
+        supply[[ids.index(g) for g in chosen]] += 1
+        a = supply / supply.sum()
+        for category in CATEGORIES:
+            b = result["demand"].query("cohort == 'deduplicated' and job_category == @category").set_index("group_id").loc[ids, "demand_share"].to_numpy()
+            independent = linprog(result["cost"].ravel(), A_eq=constraints, b_eq=np.r_[a, b], bounds=(0, None), method="highs")
+            assert independent.success
+            impact = course["impacts"].query("cohort == 'deduplicated' and scenario == @row.scenario and k == @row.k and job_category == @category").iloc[0]
+            assert np.isclose(impact.ot_after, independent.fun, atol=1e-9, rtol=0)
+            assert np.isclose(impact.coverage_after, b[supply > 0].sum(), atol=1e-12)
+            assert np.isclose(impact.coverage_change, b[[ids.index(g) for g in chosen]].sum(), atol=1e-12)
+
+
+def test_experiment_export_roundtrip(small, result, extensions, tmp_path):
+    """九张 CSV 都有口径说明；重复导出不叠加主总结，候选结果无损重读。"""
+    sensitivity, course = extensions
+    export_results(small, result, tmp_path, 16, {})
+    export_experiments(small, sensitivity, course, tmp_path, {})
+    report = (tmp_path / "conclusions_zh.md").read_text(encoding="utf-8")
+    export_experiments(small, sensitivity, course, tmp_path, {})
+    assert (tmp_path / "conclusions_zh.md").read_text(encoding="utf-8") == report
+    assert "不是课程设计建议" in (tmp_path / "robustness_and_course_zh.md").read_text(encoding="utf-8")
+    for path in tmp_path.glob("*.csv"):
+        assert path.with_suffix(".md").is_file()
+    actual = pd.read_csv(tmp_path / "single_course_candidates.csv")
+    np.testing.assert_allclose(actual.mean_ot_after, course["candidates"].mean_ot_after, atol=1e-15)

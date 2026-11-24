@@ -9,6 +9,7 @@
 ```powershell
 .venv/Scripts/python.exe -m pip install -r part04_bonus/ot_alignment/requirements.txt
 .venv/Scripts/python.exe -m part04_bonus.ot_alignment.run
+.venv/Scripts/python.exe -m part04_bonus.ot_alignment.run --extensions
 .venv/Scripts/python.exe -m pytest -q
 ```
 
@@ -66,3 +67,14 @@ assert np.isclose((P.to_numpy() * M.to_numpy()).sum(), entry.ot_distance)
 ```
 
 传输方案可能不唯一。动画可以展示所存的一个最优解，但不能把某条路径解释为真实课程迁移、学生人数或因果关系。
+
+## 映射敏感性与新增课程模拟
+
+`--extensions` 在同一次计算的固定 PPMI 几何、需求上补做两项实验，同时生成两张 16:9 图与中文总结 `robustness_and_course_zh.md`，并更新 `conclusions_zh.md`。命令仍完全离线、CPU 可运行。未加该参数时只重建基础分析；如需保留补充结论，使用带参数命令重跑。
+
+- `experiments.py`：验证证据表与最终映射一致；medium/low 分别全置 0/1、共同全置 0/1，加原映射共七情景，覆盖四种供给和两种样本口径；所有变更只在内存副本中进行。
+- `experiment_reports.py`：九组 CSV/同名口径说明、实验元数据、补充中文总结和主总结更新。
+- `experiment_plots.py`：`ot_mapping_sensitivity.png`、`ot_single_course_comparison.png`，白底、灰色、#E8710A，3200×1800、200 dpi。
+- 新增课程按原始课表的零供给组穷举 1–3 元组合：必修基准 15 组/575 组合，全选修基准 10 组/175 组合。每个选中组加一次供给计数，重新归一化；五类岗位各权重 1/5。每个 k 最优组合按去重样本选择，在 full 上评估同一组合；全部候选与逐类影响可审计。
+
+三种置 1 情景与原映射相同（当前 medium/low 都为 1），不应解释为独立证据或置信区间。新增课程是本模型下的推演，不是课程设计建议；不包含课时、学分、课程容量、先修关系与真实学习效果。扩展只读取岗位与课程映射，不读取 `data/survey/`。

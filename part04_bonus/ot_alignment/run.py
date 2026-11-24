@@ -173,17 +173,35 @@ def main() -> None:
     parser.add_argument("--figures-dir", type=Path, default=Path("outputs/bonus/figures"))
     parser.add_argument("--dim", type=int, default=64)
     parser.add_argument("--skip-figures", action="store_true")
+    parser.add_argument("--extensions", action="store_true", help="补算映射敏感性及新增一门课穷举")
     args = parser.parse_args()
     root = args.root.resolve()
     before = input_hashes(root)
+    if args.extensions:
+        evidence_path = "data/curriculum/curriculum_map_evidence.csv"
+        before[evidence_path] = hashlib.sha256((root / evidence_path).read_bytes()).hexdigest()
     data = load_inputs(root)
     result = analyze(data, args.dim)
     out = root / args.output_dir
     export_results(data, result, out, args.dim, before)
+    if args.extensions:
+        from .experiments import mapping_sensitivity, single_course_search
+        from .experiment_reports import export_experiments
+        evidence = pd.read_csv(root / evidence_path)
+        sensitivity = mapping_sensitivity(data, result, evidence)
+        course = single_course_search(data, result)
+        export_experiments(data, sensitivity, course, out, before)
+        if not args.skip_figures:
+            from .experiment_plots import make_experiment_figures
+            make_experiment_figures(sensitivity, course, root / args.figures_dir)
+        print(course["best"].query("cohort == 'deduplicated'")[["scenario", "k", "group_names", "mean_ot_before", "mean_ot_after"]].to_string(index=False))
     if not args.skip_figures:
         from .plots import make_figures
         make_figures(result, root / args.figures_dir)
-    assert input_hashes(root) == before, "只读输入发生变化"
+    after = input_hashes(root)
+    if args.extensions:
+        after[evidence_path] = hashlib.sha256((root / evidence_path).read_bytes()).hexdigest()
+    assert after == before, "只读输入发生变化"
     print(result["summary"].query("cohort == 'deduplicated'")[["scenario", "job_category", "n_jobs", "ot_distance", "direct_coverage"]].to_string(index=False))
     print(f"Saved {len(result['plans'])} transport plans to {out}")
 

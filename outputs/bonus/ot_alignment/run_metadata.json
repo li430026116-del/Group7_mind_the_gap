@@ -14,7 +14,8 @@
     "data/processed/job_category_labels.csv": "8849bb290ea6e4d1f5f93d379c0d60078525f19670c139cca62c74238ef2af0f",
     "data/processed/cleaned_jobs.csv": "bf10630eac0b9983794cfd76084c3f2d462ff3cb19357cd49190af64630b06b3",
     "data/curriculum/skill_groups.csv": "13c591b2b9fbf09ae6bc0cb99c56a82c3401ecbb35ff6361833fa122c4dda988",
-    "data/curriculum/curriculum_map_final.csv": "610a3787f6b626bbabef8f212db39b3c5af5b9d26b3082d1b784d94dbb285963"
+    "data/curriculum/curriculum_map_final.csv": "610a3787f6b626bbabef8f212db39b3c5af5b9d26b3082d1b784d94dbb285963",
+    "data/curriculum/curriculum_map_evidence.csv": "09b7a7abcc0f496a9a129e34c5ab269737c4f1cf5b40eed4ce456c869f0aeff9"
   },
   "packages": {
     "numpy": "2.5.5",
