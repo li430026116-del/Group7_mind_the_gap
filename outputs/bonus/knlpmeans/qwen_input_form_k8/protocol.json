@@ -1,0 +1,39 @@
+{
+  "protocol_version": 1,
+  "model": "Qwen/Qwen3-Embedding-0.6B",
+  "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+  "k": 8,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "iterations": 120,
+  "summary_every": 20,
+  "summary_sentences": 5,
+  "sample_fraction": 0.8,
+  "silhouette_sample": 1000,
+  "max_length": 4096,
+  "prompt": "",
+  "description_source": "data/processed/cleaned_jobs.csv:job_summary",
+  "long_text_policy": "right-prefix with tokenizer offsets, reserve special tokens; both methods and TF-IDF use the same effective document; summary sentences must fit the same budget",
+  "description_tfidf": {
+    "lowercase": true,
+    "ngram_range": [
+      1,
+      1
+    ],
+    "min_df": 2,
+    "max_df": 1.0,
+    "max_features": 30000,
+    "sublinear_tf": true,
+    "norm": "l2",
+    "stop_words": "english"
+  },
+  "sentence_split": "newline or whitespace after .!? followed by uppercase/digit; retain source character spans; no learned splitter or boilerplate filter",
+  "sentence_selection": "cosine to cluster document mean; exact-text deduplication; deterministic row/span tie break; at most one sentence per job; greedy token budget; q=5",
+  "primary_contrast": "deduplicated: knlpmeans minus embedding_kmeans within each input, then description minus skills paired by seed",
+  "interpretation": "silhouette spaces differ by input; interaction is descriptive, not a causal length effect; skill-anchor silhouette shares a reference space across inputs; heuristic labels and exact canonical-skill matching are secondary; require human summary review"
+}
