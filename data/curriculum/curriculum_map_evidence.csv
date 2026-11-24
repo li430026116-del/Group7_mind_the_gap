@@ -1,0 +1,63 @@
+﻿course_code,course_name,group_id,value,confidence,evidence
+AI3133,Natural Language Processing,nlp,1,high,课程名
+COMP2013,Object-Oriented Programming,java,1,high,组员修课经历确认（2026-11-23）：用 Java
+COMP3013,Database Management Systems,data_modeling,1,medium,数据库设计通常含 ER 建模
+COMP3013,Database Management Systems,sql,1,high,数据库课程核心内容
+COMP3063,Software Engineering,software_eng,1,high,课程名
+COMP3083,Numerical Computation,mathematics,1,high,课程名
+COMP3103,Design Patterns,software_eng,1,medium,软件工程相关
+COMP3123,Software Testing,software_eng,1,medium,软件工程相关
+COMP4023,Computer and Network Security,data_governance,1,low,只覆盖数据安全这一小部分
+COMP4053,Database System Implementation,sql,1,medium,数据库实现课程
+COMP4073,Distributed Computing Systems,big_data,1,low,分布式计算与大数据生态相关，不一定讲 Hadoop/Spark
+COMP4113,Computer Vision and Pattern Recognition,machine_learning,1,medium,模式识别
+COMP4163,Neural Networks and Deep Learning,deep_learning,1,high,课程名
+COMP4163,Neural Networks and Deep Learning,machine_learning,1,medium,深度学习属于机器学习
+COMP4223,Deep Learning for Computer Vision,deep_learning,1,high,课程名
+DS1023,Advanced Mathematics for Data Science,mathematics,1,high,课程名
+DS2033,Linux System Management and Programming,software_eng,1,high,该组包含 linux
+DS2043,Data Processing Workshop I,python,1,high,IST+DS 方案注明 AI1003 Python Programming 等同于本课
+DS2053,Probability and Mathematical Statistics,mathematics,1,high,课程名
+DS2053,Probability and Mathematical Statistics,statistics,1,high,课程名
+DS3043,Data Processing Workshop II,data_visualization,1,high,组员修课经历确认（2026-11-23）：教可视化
+DS3043,Data Processing Workshop II,other_cloud,1,medium,组员修课经历确认（2026-11-23）：涉及云服务器；该组含 cloud computing，但也含 Snowflake/Redshift 等云数仓，覆盖面偏宽
+DS3043,Data Processing Workshop II,python,1,high,组员修课经历确认（2026-11-23）：用 Python/Pandas
+DS3063,Computational Statistics and Programming,r,1,medium,组员说统计类选修用 R；本课为 DS 编号，按同类推断
+DS3063,Computational Statistics and Programming,statistics,1,high,课程名
+DS4023,Machine Learning,machine_learning,1,high,课程名
+DS4033,Text Mining and Analytics,data_mining,1,high,课程名
+DS4033,Text Mining and Analytics,nlp,1,high,文本挖掘
+DS4073,Introduction to Data Visualisation,data_visualization,1,high,课程名
+DS4083,Big Data Analytics,big_data,1,high,组员修课经历确认（2026-11-23）：用 Spark/Hadoop
+DS4083,Big Data Analytics,spark,1,high,组员修课经历确认（2026-11-23）：用 Spark/Hadoop
+DS4093,Introduction to Recommender System,machine_learning,1,high,推荐系统属于机器学习应用
+MATH1003,Linear Algebra,mathematics,1,high,课程名
+MATH1123,Calculus for Science and Engineering,mathematics,1,high,课程名
+MATH1163,Advanced Calculus,mathematics,1,high,课程名
+MATH2003,Discrete Structures,mathematics,1,high,课程名
+OR4023,Optimization,mathematics,1,high,课程名
+STAT2013,Regression Analysis,r,1,high,组员修课经历确认（2026-11-23）：用 R
+STAT2013,Regression Analysis,statistics,1,high,课程名
+STAT3003,Survey Sampling,r,1,high,组员修课经历确认（2026-11-23）：统计类选修用 R
+STAT3003,Survey Sampling,statistics,1,high,课程名
+STAT3033,Bayesian Statistics,r,1,high,组员修课经历确认（2026-11-23）：统计类选修用 R
+STAT3033,Bayesian Statistics,statistics,1,high,课程名
+STAT3073,Statistical Computing,r,1,high,组员修课经历确认（2026-11-23）：统计类选修用 R
+STAT3073,Statistical Computing,statistics,1,high,课程名
+STAT4003,Experimental Design,r,1,high,组员修课经历确认（2026-11-23）：统计类选修用 R
+STAT4003,Experimental Design,statistics,1,high,课程名
+STAT4013,Multivariate Analysis,r,1,high,组员修课经历确认（2026-11-23）：统计类选修用 R
+STAT4013,Multivariate Analysis,statistics,1,high,课程名
+STAT4043,Categorical Data Analysis,r,1,high,组员修课经历确认（2026-11-23）：统计类选修用 R
+STAT4043,Categorical Data Analysis,statistics,1,high,课程名
+STAT4063,Time Series Analysis,r,1,high,组员修课经历确认（2026-11-23）：统计类选修用 R
+STAT4063,Time Series Analysis,statistics,1,high,课程名
+STAT4073,Data Mining,data_mining,1,high,课程名
+STAT4073,Data Mining,machine_learning,1,medium,课程含分类和聚类
+STAT4073,Data Mining,python,1,high,组员修课经历确认（2026-11-23）：用 Python
+DS3043,Data Processing Workshop II,etl_pipelines,0,note,Pandas 数据清洗接近 data transformation，但招聘里的 ETL 多指生产级数据管道，保守标 0
+COMP3013,Database Management Systems,nosql,0,note,组员确认只讲普通 SQL
+COMP3013,Database Management Systems,data_warehousing,0,note,组员确认只讲普通 SQL
+DS4073,Introduction to Data Visualisation,tableau,0,note,组员确认不用 Tableau/Power BI
+DS4073,Introduction to Data Visualisation,power_bi,0,note,组员确认不用 Tableau/Power BI
+DS4023,Machine Learning,python,0,note,尚未修读，工具未知，保守标 0
