@@ -1,0 +1,7 @@
+/results*/
+/__pycache__/
+**/.ipynb_checkpoints/
+*.log
+/PART03_REPORT.pdf
+/PART03_REPORT.md
+/course_alignment.csv

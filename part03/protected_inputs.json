@@ -1,0 +1,14 @@
+{
+  "outputs/part02_completion_manifest.json": "f8c6992f934c58ff3844e3a6e1b82b03fec3c400b7c97c8e59f3791621cada62",
+  "outputs/part02_completion_report.md": "1245ee05ab8bd9077c50b14554f794a8d918e4d32c484c6e9cd01676d125e12d",
+  "outputs/part02_manifest.json": "e1bb465b919e1c1fefb87f4b97b0cdf9d5b7475e17f7d359e4a6dff18c76f401",
+  "scripts/complete_part02.py": "f0aa59f4c27a46c140861ad53f008b57b40f6031382ad4ee9cc3846aab7c9f68",
+  "scripts/prepare_part02.py": "98ab63b8b1f74ca90d25b47ca5fb26aed68bb5fe69299d556cf71823911a2619",
+  "data/processed/job_skill_matrix_columns.csv": "e74b17b8261e88b327ea918188d6f2cebfe4503e24514178092f9d36c93436e8",
+  "data/processed/job_skill_matrix_rows.csv": "8c8539e2cddd5fd853b87b99233107147f3c4d6eb64daa6366bdcce723789c98",
+  "data/processed/job_category_labels.csv": "a6f634b0fa9e39179343cd60b38f0e394ef28048668f2578d91ee899fd257c3f",
+  "data/processed/job_skill_binary_matrix.npz": "6df6236a8619cab5696a1e5fa61e2718a4f6bcd29cb62e8deb7d8a340f3f1a69",
+  "data/raw/job_skills.csv": "916c1eb6a807ba8e2b48590c7089493e21586edf17e60b4326a1af017ac99b49",
+  "data/raw/job_postings.csv": "11146785a447cb571d0082b14d4151db7b8d2fe7369a8968fe1bb8500803bc3c",
+  "data/raw/job_summary.csv": "7527ef82064aa355370a8820dc6d08b94881df1531f32be1e7c0a5096f925ba0"
+}
