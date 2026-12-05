@@ -1,0 +1,5 @@
+﻿input_form,cohort,n,truncated_n,truncated_fraction,median_tokens,max_tokens,median_characters,min_complete_visible_sentences
+skills,full,12069,0,0.0,38.0,202,186.0,1
+skills,deduplicated,9548,0,0.0,36.0,189,174.5,1
+descriptions,full,12069,0,0.0,750.0,3813,4014.0,2
+descriptions,deduplicated,9548,0,0.0,717.5,3813,3835.0,2

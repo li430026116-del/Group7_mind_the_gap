@@ -1,0 +1,6 @@
+# 基础数据依赖由仓库根 requirements.txt 提供。
+scipy>=1.10
+pytest>=7
+sentence-transformers>=3.0
+transformers>=4.51
+# CUDA torch 请根据 README 单独安装。
