@@ -1,0 +1,44 @@
+﻿rater,course_code,course_name,course_type,python,sql,r,excel,tableau,aws,spark,machine_learning,deep_learning,statistics,java,scala,sas,power_bi,data_visualization,mathematics,nlp,data_mining,data_modeling,data_warehousing,etl_pipelines,big_data,other_cloud,nosql,data_governance,software_eng,devops
+final_v1,COMP1023,Foundations of C Programming,required,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+final_v1,MATH1003,Linear Algebra,required,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+final_v1,MATH1123,Calculus for Science and Engineering,required,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+final_v1,COMP2013,Object-Oriented Programming,required,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+final_v1,DS1023,Advanced Mathematics for Data Science,required,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+final_v1,MATH2003,Discrete Structures,required,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+final_v1,COMP2003,Data Structures and Algorithms,required,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+final_v1,DS2043,Data Processing Workshop I,required,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+final_v1,DS2053,Probability and Mathematical Statistics,required,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+final_v1,COMP3013,Database Management Systems,required,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+final_v1,DS3043,Data Processing Workshop II,required,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0
+final_v1,STAT2013,Regression Analysis,required,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+final_v1,COMP3023,Design and Analysis of Algorithms,required,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+final_v1,OR4023,Optimization,required,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+final_v1,STAT4073,Data Mining,required,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+final_v1,DS4023,Machine Learning,required,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+final_v1,COMP4163,Neural Networks and Deep Learning,required,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+final_v1,UCAI1003,Introduction to AI Literacy,required,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+final_v1,AI3133,Natural Language Processing,elective,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+final_v1,COMP3033,Operating Systems,elective,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+final_v1,COMP3063,Software Engineering,elective,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+final_v1,COMP3083,Numerical Computation,elective,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+final_v1,COMP3103,Design Patterns,elective,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+final_v1,COMP3123,Software Testing,elective,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+final_v1,COMP4023,Computer and Network Security,elective,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+final_v1,COMP4053,Database System Implementation,elective,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+final_v1,COMP4073,Distributed Computing Systems,elective,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+final_v1,COMP4113,Computer Vision and Pattern Recognition,elective,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+final_v1,COMP4223,Deep Learning for Computer Vision,elective,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+final_v1,DS2033,Linux System Management and Programming,elective,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+final_v1,DS3063,Computational Statistics and Programming,elective,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+final_v1,DS4033,Text Mining and Analytics,elective,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0
+final_v1,DS4073,Introduction to Data Visualisation,elective,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+final_v1,DS4083,Big Data Analytics,elective,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+final_v1,DS4093,Introduction to Recommender System,elective,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+final_v1,MATH1163,Advanced Calculus,elective,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+final_v1,STAT3003,Survey Sampling,elective,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+final_v1,STAT3033,Bayesian Statistics,elective,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+final_v1,STAT3073,Statistical Computing,elective,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+final_v1,STAT4003,Experimental Design,elective,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+final_v1,STAT4013,Multivariate Analysis,elective,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+final_v1,STAT4043,Categorical Data Analysis,elective,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+final_v1,STAT4063,Time Series Analysis,elective,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

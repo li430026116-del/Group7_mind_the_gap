@@ -1,0 +1,7 @@
+# 仅 CPU OT 分析；无需安装 sentence-transformers 或下载模型。
+numpy
+pandas
+scipy
+POT>=0.9.5
+matplotlib
+pytest
