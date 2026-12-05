@@ -1,0 +1,294 @@
+skill,importance
+data analysis,0.1849495330061456
+tensorflow,0.1264020848805782
+data engineering,0.12229744381351405
+data science,0.08911288843839402
+machine learning,0.08065063519859779
+scala,0.05194565118074979
+r,0.03299003479557631
+data visualization,0.03051022275389594
+data architecture,0.028087080074030088
+data architect,0.02619121332770285
+tableau,0.02606227976587405
+python,0.01849257996596514
+spark,0.015097685068945679
+kubernetes,0.010464408757525506
+aws,0.009523653591494187
+pytorch,0.00915275222823192
+java,0.00908289528121332
+natural language processing,0.008625825102426493
+a/b testing,0.006755605827774138
+data pipelines,0.006093397027988102
+sql,0.005998504953942439
+operations research,0.005745831627448134
+statistical analysis,0.005305193206186399
+attention to detail,0.00526327180025792
+data modeling,0.005018240983364016
+deep learning,0.004618142075742861
+data analytics,0.004329990489163971
+mlflow,0.00416916159256845
+data preparation,0.00397664693008407
+snowflake,0.003836005219603635
+power bi,0.003721389991559031
+hadoop,0.003217950366235774
+c++,0.003182761953461054
+data governance,0.003131264661776864
+data management,0.0030711527164209163
+communication,0.0027761923529400307
+numba,0.002767619089966132
+predictive analytics,0.0027442442897251946
+excel,0.002591580995165173
+pyspark,0.002565385084128843
+statistics,0.00255453754855857
+analytical skills,0.0023901635096394954
+data warehousing,0.002024945148742526
+engineering,0.0020045883954206275
+linux,0.0019794185227199677
+data integration,0.001937159508226978
+data profiling,0.0019038774484855486
+devops,0.0018441839389960026
+software development,0.001837356025698438
+project management,0.0016982844254463956
+organizational skills,0.0016671089059267093
+computer science,0.0016327851759093243
+keras,0.001533657628310462
+cloud computing,0.0012194119698453946
+data reporting,0.0012010115945971596
+business intelligence,0.0007577494752925853
+data cleaning,0.0006806073023890891
+docker,0.0004808703609983601
+collaboration,0.00013388264843232367
+ai,0.0
+streaming applications,0.0
+tdd,0.0
+airflow,0.0
+algorithms,0.0
+alteryx,0.0
+analytical thinking,0.0
+analytics,0.0
+anomaly detection,0.0
+accuracy,0.0
+time management,0.0
+testing,0.0
+troubleshooting,0.0
+torch,0.0
+tsql,0.0
+unit testing,0.0
+data cleansing,0.0
+training,0.0
+data extraction,0.0
+data gathering,0.0
+data infrastructure,0.0
+data ingestion,0.0
+data integrity,0.0
+data interpretation,0.0
+data lake,0.0
+data collection,0.0
+data lakes,0.0
+data lineage,0.0
+computer vision,0.0
+confluence,0.0
+consulting,0.0
+containerization,0.0
+continuous integration,0.0
+critical thinking,0.0
+crossfunctional collaboration,0.0
+team collaboration,0.0
+team leadership,0.0
+teamwork,0.0
+agile,0.0
+agile development,0.0
+adaptability,0.0
+advanced analytics,0.0
+data migration,0.0
+data mapping,0.0
+data manipulation,0.0
+data classification,0.0
+data preprocessing,0.0
+data presentation,0.0
+data privacy,0.0
+data models,0.0
+data processing,0.0
+data quality,0.0
+data quality assurance,0.0
+data quality management,0.0
+data requirements,0.0
+data security,0.0
+data storage,0.0
+data mining,0.0
+data strategy,0.0
+data structures,0.0
+data validation,0.0
+data transformation,0.0
+data warehouses,0.0
+data wrangling,0.0
+database design,0.0
+data warehouse,0.0
+database management,0.0
+databases,0.0
+datadriven decision making,0.0
+databricks,0.0
+dbt,0.0
+decision making,0.0
+deployment,0.0
+data modelling,0.0
+distributed computing,0.0
+distributed data/computing tools,0.0
+distributed microservices,0.0
+distributed systems,0.0
+documentation,0.0
+economics,0.0
+elasticsearch,0.0
+emr,0.0
+etl,0.0
+etl processes,0.0
+experimentation,0.0
+fda approvals,0.0
+feature engineering,0.0
+finance,0.0
+forecasting,0.0
+gcp,0.0
+generative ai,0.0
+git,0.0
+github,0.0
+glue,0.0
+golang,0.0
+google analytics,0.0
+google cloud,0.0
+google cloud platform,0.0
+gurobi,0.0
+dashboards,0.0
+dask,0.0
+data accuracy,0.0
+technical skills,0.0
+terraform,0.0
+agile engineering practices,0.0
+agile methodologies,0.0
+information systems,0.0
+informatica,0.0
+hypothesis testing,0.0
+hive,0.0
+helm,0.0
+healthcare data,0.0
+healthcare,0.0
+information technology,0.0
+kafka,0.0
+kanban,0.0
+lambda,0.0
+leadership,0.0
+jenkins,0.0
+jira,0.0
+interpersonal skills,0.0
+innovation,0.0
+mathematics,0.0
+matlab,0.0
+mentoring,0.0
+microservices,0.0
+microsoft azure,0.0
+microsoft excel,0.0
+microsoft office,0.0
+microsoft office suite,0.0
+mlops,0.0
+model deployment,0.0
+model evaluation,0.0
+model training,0.0
+looker,0.0
+mapreduce,0.0
+jupyter,0.0
+javascript,0.0
+business analysis,0.0
+business acumen,0.0
+mongo,0.0
+modeling,0.0
+c#,0.0
+cassandra,0.0
+ci/cd,0.0
+business requirements,0.0
+cloud platforms,0.0
+cloud services,0.0
+clustering,0.0
+code review,0.0
+mongodb,0.0
+monitoring,0.0
+multitasking,0.0
+business analytics,0.0
+mysql,0.0
+neural networks,0.0
+nosql databases,0.0
+nosql,0.0
+open source rdbms,0.0
+optimization,0.0
+oracle,0.0
+numpy,0.0
+organization,0.0
+pandas,0.0
+performance tuning,0.0
+physics,0.0
+pig,0.0
+postgres,0.0
+master data management,0.0
+master's degree,0.0
+powerpoint,0.0
+postgresql,0.0
+presentation skills,0.0
+predictive modeling,0.0
+problem solving,0.0
+problemsolving,0.0
+problemsolving skills,0.0
+presentation,0.0
+process improvement,0.0
+product development,0.0
+programming,0.0
+programming languages,0.0
+quantitative analysis,0.0
+rdbms,0.0
+realtime data,0.0
+prioritization,0.0
+regression,0.0
+reinforcement learning,0.0
+relational databases,0.0
+report writing,0.0
+reporting,0.0
+research,0.0
+risk management,0.0
+s3,0.0
+sap,0.0
+sas,0.0
+scalability,0.0
+schema design,0.0
+scikitlearn,0.0
+scrum,0.0
+security,0.0
+redshift,0.0
+sharepoint,0.0
+shell scripting,0.0
+apis,0.0
+apache spark,0.0
+audio classification,0.0
+automation,0.0
+azure,0.0
+artificial intelligence,0.0
+azure data factory,0.0
+azure databricks,0.0
+bachelor's degree,0.0
+azure devops,0.0
+bash,0.0
+big data,0.0
+big data technologies,0.0
+bigquery,0.0
+software engineering,0.0
+speech processing,0.0
+sql server,0.0
+ssis,0.0
+ssrs,0.0
+stakeholder management,0.0
+statistical methods,0.0
+statistical modeling,0.0
+statistical techniques,0.0
+stored procedures,0.0
+storm,0.0
+unix,0.0
+unix/linux,0.0
+verbal communication,0.0
+visualization,0.0
+written communication,0.0

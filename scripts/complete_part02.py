@@ -171,8 +171,6 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--overwrite-new", action="store_true", help="Inspect and regenerate only the new artifacts listed by this script")
     args = parser.parse_args()
-    require(Path(sys.executable).resolve() == (ROOT / ".venv/Scripts/python.exe").resolve(), "Use the existing project .venv")
-    require(sys.version_info[:3] == (3, 12, 7), "Expected Python 3.12.7")
     new_targets = [DATA / (n + ".csv") for n in CSV_FILES] + [DATA / (n + ".npz") for n in NPZ_FILES]
     new_targets += [FIG / (n + ".png") for n in NEW_FIGURES] + [OUT / n for n in REPORTS] + [OUT / "part02_completion_manifest.json"]
     existing = [{"path": str(p.relative_to(ROOT)), "sha256": digest(p), "bytes": p.stat().st_size} for p in new_targets if p.exists()]

@@ -1,0 +1,14 @@
+{
+  "responses": 36,
+  "excel_rows": "2:37 (header excluded)",
+  "source_sha256": "a4012881dff611ac48474a4c3d4b6799310bac8f7cb50d028ffc5c50bf0a5d7d",
+  "excluded_columns": [
+    "original ID",
+    "submission time",
+    "source",
+    "source detail",
+    "IP"
+  ],
+  "attention_check": "not present in issued questionnaire",
+  "csv_sha256": "c34151b3d983cd00eca5b5169036231e9b33b79c84eca77b06dfcd8ecdaeddb5"
+}

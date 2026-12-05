@@ -1,0 +1,24 @@
+{
+  "matrix_shape": [
+    12217,
+    719
+  ],
+  "nnz": 165396,
+  "nonzero_jobs": 12069,
+  "zero_jobs": 148,
+  "canonical_pairs": 311669,
+  "tfidf_status": "Reconstructed from Git-verified binary and saved IDF; original >1MB binary unavailable via connector; original TF-IDF bytes NOT verified.",
+  "semantic_policy": "Preserve Part02 selected vocabulary as a technical baseline, including flagged terms. Labels are title-rule proxies, not human-validated truth. No curriculum coverage claim.",
+  "source_repository": "Mushroom1017/dm-project",
+  "source_commit": "dceed40c2340366a561b3671fd844110c71972b2",
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.1",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.6",
+    "mlxtend": "0.23.4",
+    "networkx": "3.6.1"
+  },
+  "python": "3.11.9"
+}

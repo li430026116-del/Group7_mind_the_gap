@@ -105,8 +105,8 @@ def write_report(data, result: dict, out: Path, dim: int) -> None:
     details = result["details"].query("cohort == 'deduplicated'")
     lines = ["# 课程—岗位需求 OT 对齐：中文结论", "",
              "## 展示口径", "",
-             f"本次使用 {len(data.curriculum.query('course_type == \"required\"'))} 门必修、"
-             f"{len(data.curriculum.query('course_type == \"elective\"'))} 门选修和 {len(data.groups)} 个技能组。"
+             f"本次使用 {int(data.curriculum.course_type.eq('required').sum())} 门必修、"
+             f"{int(data.curriculum.course_type.eq('elective').sum())} 门选修和 {len(data.groups)} 个技能组。"
              f"共 {len(data.rows):,} 条岗位，排除 {int(data.rows.skills_missing.sum())} 条技能缺失；"
              f"主分析按 summary_group_id 全局保留第一条后有 {result['cohort_sizes']['deduplicated']:,} 条，"
              "再按 classified 筛选五类岗位。岗位类别是职位名正则产生的启发式标签，不是真值。", "",

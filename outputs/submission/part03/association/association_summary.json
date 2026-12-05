@@ -1,0 +1,10 @@
+{
+  "observed_transactions": 12212,
+  "missing_excluded": 5,
+  "observed_empty_selected_baskets": 143,
+  "max_len": 3,
+  "overall_itemsets": 1382,
+  "overall_rules": 1257,
+  "subgroup_rules": 70723,
+  "interpretation": "Exploratory within fixed 719-term baseline. Empty observed baskets stay in denominator; missing-source jobs excluded. All support/confidence/lift are descriptive, not causal or significance tests."
+}

@@ -1,0 +1,32 @@
+{
+  "skills": {
+    "n": 9548,
+    "k": 8,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "match_min": 0.743715961457897,
+    "match_max": 0.994449099287809,
+    "fit_overhead_percent": 13.935084251107476,
+    "timing_source": "historical fit_seconds, excluding encoding; not a fresh CPU benchmark"
+  },
+  "descriptions": {
+    "n": 9548,
+    "k": 8,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "match_min": 0.9770632593213239,
+    "match_max": 0.9961248428990365,
+    "fit_overhead_percent": 112.6460485831903,
+    "timing_source": "historical fit_seconds, excluding encoding; not a fresh CPU benchmark"
+  }
+}

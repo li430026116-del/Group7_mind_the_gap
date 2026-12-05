@@ -1,0 +1,107 @@
+{
+  "core": {
+    "command": [
+      "python",
+      "scripts/audit_core.py",
+      "--output",
+      "outputs\\reproduction\\core"
+    ],
+    "returncode": 0,
+    "elapsed_seconds": 2.4392816000035964
+  },
+  "deduplicated": {
+    "command": [
+      "python",
+      "scripts/clustering_deduplicated.py",
+      "--output",
+      "outputs\\reproduction\\deduplicated"
+    ],
+    "returncode": 0,
+    "elapsed_seconds": 35.09057329999632
+  },
+  "environment": {
+    "command": [
+      "python",
+      "-m",
+      "pip",
+      "freeze"
+    ],
+    "returncode": 0,
+    "elapsed_seconds": 0.8220306000002893
+  },
+  "knlpmeans": {
+    "command": [
+      "python",
+      "-m",
+      "part04_bonus.knlpmeans.cached",
+      "--output",
+      "outputs\\reproduction\\knlpmeans"
+    ],
+    "returncode": 0,
+    "elapsed_seconds": 3.721023999998579
+  },
+  "ot": {
+    "command": [
+      "python",
+      "-m",
+      "part04_bonus.ot_alignment.slide_analysis",
+      "--output",
+      "outputs\\reproduction\\ot"
+    ],
+    "returncode": 0,
+    "elapsed_seconds": 35.408719300001394
+  },
+  "part02_complete": {
+    "command": [
+      "python",
+      "outputs\\reproduction\\workspace\\scripts\\complete_part02.py",
+      "--overwrite-new"
+    ],
+    "returncode": 0,
+    "elapsed_seconds": 125.35910200000217
+  },
+  "part02_prepare": {
+    "command": [
+      "python",
+      "outputs\\reproduction\\workspace\\scripts\\prepare_part02.py",
+      "--overwrite"
+    ],
+    "returncode": 0,
+    "elapsed_seconds": 29.532811299999594
+  },
+  "part03": {
+    "command": [
+      "python",
+      "part03/run_all.py",
+      "--project-root",
+      "outputs\\reproduction\\workspace",
+      "--output-root",
+      "outputs\\reproduction\\part03"
+    ],
+    "returncode": 0,
+    "elapsed_seconds": 645.3338502999977
+  },
+  "report": {
+    "command": [
+      "python",
+      "scripts/build_cleanup_report.py",
+      "--run",
+      "outputs\\reproduction"
+    ],
+    "returncode": 0,
+    "elapsed_seconds": 0.8028924000100233
+  },
+  "survey": {
+    "command": [
+      "python",
+      "-m",
+      "part04_bonus.survey.run",
+      "--ot",
+      "outputs\\reproduction\\ot",
+      "--output",
+      "outputs\\reproduction\\survey"
+    ],
+    "returncode": 0,
+    "elapsed_seconds": 110.765782699993
+  }
+}

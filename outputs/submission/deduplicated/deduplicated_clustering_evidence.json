@@ -1,0 +1,9 @@
+{
+  "n": 9548,
+  "sample": 2000,
+  "selected": {
+    "k": 8.0,
+    "silhouette_mean": 0.026384144678485082
+  },
+  "policy": "exclude zero vectors, then first eligible row in each summary_group_id, matching Bonus loader; retain Part02 unsupervised IDF to isolate cohort change"
+}

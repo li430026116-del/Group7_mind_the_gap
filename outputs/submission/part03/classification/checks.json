@@ -1,0 +1,46 @@
+[
+  {
+    "check": "Row map order",
+    "passed": true
+  },
+  {
+    "check": "Column map order",
+    "passed": true
+  },
+  {
+    "check": "No exact-summary/numeric-ID connected group crosses holdout",
+    "passed": true
+  },
+  {
+    "check": "No duplicate group crosses CV fold 0",
+    "passed": true
+  },
+  {
+    "check": "Vocabulary learned exclusively from current training partition",
+    "passed": true
+  },
+  {
+    "check": "No duplicate group crosses CV fold 1",
+    "passed": true
+  },
+  {
+    "check": "Vocabulary learned exclusively from current training partition",
+    "passed": true
+  },
+  {
+    "check": "No duplicate group crosses CV fold 2",
+    "passed": true
+  },
+  {
+    "check": "Vocabulary learned exclusively from current training partition",
+    "passed": true
+  },
+  {
+    "check": "Vocabulary learned exclusively from current training partition",
+    "passed": true
+  },
+  {
+    "check": "All accessed Part01/02 input files unchanged",
+    "passed": true
+  }
+]

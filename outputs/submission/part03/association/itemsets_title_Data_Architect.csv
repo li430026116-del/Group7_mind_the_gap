@@ -1,0 +1,389 @@
+support,itemsets
+0.4673913043478261,data architecture
+0.328804347826087,data governance
+0.20652173913043478,aws
+0.14673913043478262,azure
+0.14402173913043478,data analysis
+0.10869565217391304,sql server
+0.07880434782608696,data modelling
+0.07065217391304347,metadata management
+0.07065217391304347,data standards
+0.057065217391304345,data profiling
+0.05434782608695652,informatica
+0.2907608695652174,data warehousing
+0.22010869565217392,data architect
+0.14673913043478262,etl
+0.1358695652173913,power bi
+0.09782608695652174,data migration
+0.09782608695652174,databricks
+0.08423913043478261,tableau
+0.07065217391304347,data pipelines
+0.0625,data storage
+0.05434782608695652,reporting
+0.05434782608695652,data lake
+0.41847826086956524,data modeling
+0.26902173913043476,communication
+0.25,data integration
+0.20923913043478262,data security
+0.20923913043478262,data quality
+0.15489130434782608,business intelligence
+0.14945652173913043,data analytics
+0.10869565217391304,analytical skills
+0.06793478260869565,software development
+0.059782608695652176,problem solving
+0.24728260869565216,python
+0.11413043478260869,hadoop
+0.11413043478260869,spark
+0.10326086956521739,java
+0.09239130434782608,collaboration
+0.057065217391304345,kafka
+0.20380434782608695,data management
+0.16032608695652173,snowflake
+0.08967391304347826,oracle
+0.07608695652173914,analytics
+0.358695652173913,sql
+0.11684782608695653,computer science
+0.10054347826086957,big data
+0.10054347826086957,cloud computing
+0.08152173913043478,data lakes
+0.07608695652173914,data privacy
+0.057065217391304345,scalability
+0.057065217391304345,scala
+0.05434782608695652,security
+0.05434782608695652,gcp
+0.08423913043478261,problemsolving
+0.05434782608695652,data lineage
+0.16032608695652173,data visualization
+0.07608695652173914,data mining
+0.1793478260869565,data engineering
+0.08423913043478261,data science
+0.08423913043478261,artificial intelligence
+0.0625,azure data factory
+0.059782608695652176,data warehouse
+0.1331521739130435,machine learning
+0.08967391304347826,devops
+0.10326086956521739,nosql
+0.0625,bachelor's degree
+0.059782608695652176,agile
+0.06521739130434782,data strategy
+0.07336956521739131,database design
+0.07880434782608696,project management
+0.05434782608695652,agile development
+0.057065217391304345,leadership
+0.1983695652173913,data architecture | data governance
+0.20652173913043478,data governance | data modeling
+0.1358695652173913,data governance | sql
+0.12228260869565218,data architecture | data governance | data modeling
+0.10054347826086957,data governance | data modeling | sql
+0.09239130434782608,data architecture | data governance | sql
+0.10054347826086957,aws | data architecture
+0.08423913043478261,aws | data governance
+0.10054347826086957,aws | data modeling
+0.07880434782608696,aws | data warehousing
+0.07336956521739131,aws | python
+0.06793478260869565,aws | data security
+0.06793478260869565,aws | data architect
+0.09510869565217392,aws | sql
+0.057065217391304345,aws | communication
+0.059782608695652176,aws | data architecture | data modeling
+0.06521739130434782,aws | data governance | data modeling
+0.057065217391304345,aws | data modeling | data warehousing
+0.10054347826086957,aws | azure
+0.08967391304347826,azure | data architecture
+0.06521739130434782,azure | data governance
+0.07065217391304347,azure | data modeling
+0.057065217391304345,azure | data warehousing
+0.07065217391304347,azure | sql
+0.06521739130434782,aws | azure | data architecture
+0.0625,aws | azure | data modeling
+0.05434782608695652,aws | azure | sql
+0.08152173913043478,data analysis | data governance
+0.07608695652173914,data analysis | data architecture
+0.07880434782608696,data analysis | data modeling
+0.0625,data analysis | data warehousing
+0.057065217391304345,data analysis | data integration
+0.05434782608695652,data analysis | data visualization
+0.05434782608695652,data analysis | sql
+0.06793478260869565,data analysis | data management
+0.057065217391304345,data architecture | sql server
+0.20108695652173914,data modeling | data warehousing
+0.1358695652173913,data governance | data warehousing
+0.15760869565217392,data architecture | data warehousing
+0.14130434782608695,data warehousing | sql
+0.10597826086956522,data governance | data modeling | data warehousing
+0.08695652173913043,data architecture | data governance | data warehousing
+0.07336956521739131,data governance | data warehousing | sql
+0.11684782608695653,data architecture | data modeling | data warehousing
+0.10326086956521739,data modeling | data warehousing | sql
+0.08967391304347826,data architecture | data warehousing | sql
+0.06793478260869565,data architect | data warehousing
+0.08967391304347826,data architect | data modeling
+0.07336956521739131,data architect | sql
+0.06793478260869565,communication | data architect
+0.08152173913043478,data architect | data governance
+0.059782608695652176,data architect | data integration
+0.08423913043478261,data warehousing | etl
+0.09510869565217392,data modeling | etl
+0.07880434782608696,data architecture | etl
+0.08152173913043478,etl | sql
+0.057065217391304345,data governance | etl
+0.0625,data modeling | data warehousing | etl
+0.05434782608695652,data modeling | etl | sql
+0.05434782608695652,data warehousing | etl | sql
+0.0625,data warehousing | power bi
+0.07336956521739131,data architecture | power bi
+0.05434782608695652,data modeling | power bi
+0.059782608695652176,power bi | sql
+0.05434782608695652,data governance | power bi
+0.06793478260869565,data migration | data modeling
+0.057065217391304345,databricks | snowflake
+0.21739130434782608,data architecture | data modeling
+0.12771739130434784,communication | data modeling
+0.12228260869565218,communication | data warehousing
+0.11413043478260869,communication | data governance
+0.11413043478260869,communication | sql
+0.12228260869565218,communication | data architecture
+0.08423913043478261,communication | data modeling | data warehousing
+0.05434782608695652,communication | data architecture | data warehousing
+0.07880434782608696,communication | data governance | data modeling
+0.0625,communication | data governance | data warehousing
+0.05434782608695652,communication | data governance | sql
+0.06521739130434782,communication | data architecture | data governance
+0.06521739130434782,communication | data modeling | sql
+0.057065217391304345,communication | data architecture | sql
+0.059782608695652176,communication | data warehousing | sql
+0.057065217391304345,communication | data architecture | data modeling
+0.16576086956521738,data governance | data integration
+0.15217391304347827,data integration | data modeling
+0.10326086956521739,data integration | data warehousing
+0.07880434782608696,communication | data integration
+0.15489130434782608,data architecture | data integration
+0.11141304347826086,data integration | sql
+0.10597826086956522,data governance | data integration | data modeling
+0.09510869565217392,data architecture | data integration | data modeling
+0.07880434782608696,data governance | data integration | data warehousing
+0.07608695652173914,data integration | data modeling | data warehousing
+0.07065217391304347,data architecture | data integration | data warehousing
+0.06521739130434782,data integration | data warehousing | sql
+0.0625,communication | data governance | data integration
+0.057065217391304345,communication | data integration | data modeling
+0.10054347826086957,data architecture | data governance | data integration
+0.08152173913043478,data architecture | data integration | sql
+0.07880434782608696,data governance | data integration | sql
+0.07336956521739131,data integration | data modeling | sql
+0.14130434782608695,data governance | data security
+0.1331521739130435,data modeling | data security
+0.11684782608695653,data security | data warehousing
+0.10597826086956522,data integration | data security
+0.08967391304347826,communication | data security
+0.14130434782608695,data architecture | data security
+0.059782608695652176,data security | python
+0.10869565217391304,data security | sql
+0.09510869565217392,data architecture | data governance | data security
+0.10054347826086957,data governance | data modeling | data security
+0.09510869565217392,data architecture | data modeling | data security
+0.08967391304347826,data modeling | data security | data warehousing
+0.08695652173913043,data governance | data security | data warehousing
+0.08695652173913043,data architecture | data security | data warehousing
+0.09510869565217392,data governance | data integration | data security
+0.07065217391304347,data integration | data modeling | data security
+0.06793478260869565,data integration | data security | data warehousing
+0.06793478260869565,data architecture | data integration | data security
+0.0625,communication | data governance | data security
+0.057065217391304345,communication | data security | data warehousing
+0.05434782608695652,communication | data modeling | data security
+0.05434782608695652,communication | data architecture | data security
+0.05434782608695652,data architecture | data security | python
+0.07608695652173914,data architecture | data security | sql
+0.06793478260869565,data governance | data security | sql
+0.06521739130434782,data security | data warehousing | sql
+0.06521739130434782,data modeling | data security | sql
+0.14673913043478262,data governance | data quality
+0.14130434782608695,data modeling | data quality
+0.11141304347826086,data integration | data quality
+0.10326086956521739,data quality | data security
+0.10054347826086957,data quality | data warehousing
+0.07065217391304347,communication | data quality
+0.1358695652173913,data architecture | data quality
+0.09239130434782608,data quality | sql
+0.05434782608695652,data quality | python
+0.11684782608695653,data governance | data modeling | data quality
+0.08695652173913043,data governance | data integration | data quality
+0.07336956521739131,data integration | data modeling | data quality
+0.07880434782608696,data architecture | data integration | data quality
+0.08423913043478261,data governance | data quality | data security
+0.07880434782608696,data modeling | data quality | data security
+0.0625,data integration | data quality | data security
+0.07608695652173914,data architecture | data quality | data security
+0.08423913043478261,data governance | data quality | data warehousing
+0.07608695652173914,data modeling | data quality | data warehousing
+0.06521739130434782,data quality | data security | data warehousing
+0.057065217391304345,data integration | data quality | data warehousing
+0.06793478260869565,data architecture | data quality | data warehousing
+0.057065217391304345,communication | data governance | data quality
+0.05434782608695652,communication | data modeling | data quality
+0.10326086956521739,data architecture | data governance | data quality
+0.08967391304347826,data architecture | data modeling | data quality
+0.06793478260869565,data governance | data quality | sql
+0.06521739130434782,data architecture | data quality | sql
+0.0625,data modeling | data quality | sql
+0.057065217391304345,data integration | data quality | sql
+0.057065217391304345,data quality | data warehousing | sql
+0.10326086956521739,business intelligence | data governance
+0.09239130434782608,business intelligence | data warehousing
+0.08967391304347826,business intelligence | data modeling
+0.07880434782608696,business intelligence | data integration
+0.06793478260869565,business intelligence | data security
+0.09510869565217392,business intelligence | data architecture
+0.06521739130434782,business intelligence | data management
+0.05434782608695652,business intelligence | data architect
+0.07065217391304347,business intelligence | sql
+0.06521739130434782,business intelligence | data visualization
+0.06793478260869565,business intelligence | data governance | data warehousing
+0.059782608695652176,business intelligence | data architecture | data warehousing
+0.06793478260869565,business intelligence | data governance | data modeling
+0.06521739130434782,business intelligence | data modeling | data warehousing
+0.059782608695652176,business intelligence | data architecture | data modeling
+0.06521739130434782,business intelligence | data governance | data integration
+0.0625,business intelligence | data governance | data security
+0.057065217391304345,business intelligence | data security | data warehousing
+0.0625,business intelligence | data architecture | data governance
+0.09239130434782608,data analytics | data governance
+0.09239130434782608,data analytics | data modeling
+0.07336956521739131,data analytics | data warehousing
+0.06793478260869565,data analytics | data integration
+0.06521739130434782,data analytics | data security
+0.05434782608695652,communication | data analytics
+0.08967391304347826,data analytics | data architecture
+0.06793478260869565,data analytics | data management
+0.07065217391304347,data analytics | data governance | data modeling
+0.057065217391304345,data analytics | data modeling | data warehousing
+0.057065217391304345,data analytics | data governance | data integration
+0.057065217391304345,data analytics | data architecture | data governance
+0.05434782608695652,data analytics | data architecture | data modeling
+0.0625,analytical skills | communication
+0.05434782608695652,analytical skills | data modeling
+0.06521739130434782,analytical skills | data architecture
+0.059782608695652176,analytical skills | sql
+0.13858695652173914,data architecture | python
+0.09782608695652174,data modeling | python
+0.07336956521739131,data warehousing | python
+0.14402173913043478,python | sql
+0.0625,data governance | python
+0.05434782608695652,communication | python
+0.09239130434782608,data architecture | python | sql
+0.06521739130434782,data architecture | data modeling | python
+0.057065217391304345,data modeling | python | sql
+0.057065217391304345,data warehousing | python | sql
+0.057065217391304345,data architecture | hadoop
+0.07880434782608696,hadoop | spark
+0.059782608695652176,python | spark
+0.05434782608695652,data modeling | spark
+0.08967391304347826,java | python
+0.057065217391304345,data architecture | java
+0.05434782608695652,java | sql
+0.05434782608695652,data architecture | java | python
+0.057065217391304345,collaboration | sql
+0.07336956521739131,collaboration | communication
+0.059782608695652176,collaboration | data modeling
+0.05434782608695652,collaboration | data warehousing
+0.05434782608695652,collaboration | communication | sql
+0.05434782608695652,collaboration | communication | data modeling
+0.05434782608695652,collaboration | communication | data warehousing
+0.11684782608695653,data architecture | data management
+0.11141304347826086,data management | data modeling
+0.07608695652173914,data management | data security
+0.07608695652173914,data management | data warehousing
+0.059782608695652176,data architect | data management
+0.08967391304347826,data management | sql
+0.125,data governance | data management
+0.09510869565217392,data integration | data management
+0.07336956521739131,communication | data management
+0.059782608695652176,data management | data quality
+0.07065217391304347,data architecture | data governance | data management
+0.06793478260869565,data architecture | data management | data modeling
+0.08423913043478261,data governance | data management | data modeling
+0.057065217391304345,data management | data modeling | data warehousing
+0.0625,data governance | data management | sql
+0.05434782608695652,data management | data modeling | sql
+0.05434782608695652,data architecture | data management | sql
+0.07880434782608696,data governance | data integration | data management
+0.0625,data integration | data management | data modeling
+0.059782608695652176,data architecture | data integration | data management
+0.08695652173913043,data architecture | snowflake
+0.07880434782608696,data modeling | snowflake
+0.07065217391304347,data warehousing | snowflake
+0.0625,snowflake | sql
+0.20108695652173914,data architecture | sql
+0.18206521739130435,data modeling | sql
+0.09782608695652174,data architecture | data modeling | sql
+0.057065217391304345,computer science | sql
+0.059782608695652176,big data | data governance
+0.059782608695652176,big data | sql
+0.057065217391304345,big data | data modeling
+0.05434782608695652,cloud computing | data governance
+0.05434782608695652,cloud computing | data modeling
+0.05434782608695652,data architecture | data lakes
+0.059782608695652176,data privacy | data security
+0.05434782608695652,communication | problemsolving
+0.10869565217391304,data architecture | data visualization
+0.10054347826086957,data modeling | data visualization
+0.09782608695652174,data governance | data visualization
+0.07880434782608696,data integration | data visualization
+0.07880434782608696,data visualization | sql
+0.07608695652173914,data management | data visualization
+0.08152173913043478,data visualization | data warehousing
+0.07065217391304347,data security | data visualization
+0.07336956521739131,data architecture | data modeling | data visualization
+0.06521739130434782,data governance | data modeling | data visualization
+0.06521739130434782,data architecture | data governance | data visualization
+0.06521739130434782,data governance | data integration | data visualization
+0.06521739130434782,data architecture | data visualization | sql
+0.059782608695652176,data modeling | data visualization | sql
+0.059782608695652176,data governance | data management | data visualization
+0.06521739130434782,data modeling | data visualization | data warehousing
+0.06521739130434782,data architecture | data visualization | data warehousing
+0.059782608695652176,data governance | data security | data visualization
+0.05434782608695652,data architecture | data security | data visualization
+0.05434782608695652,data architecture | data mining
+0.125,data architecture | data engineering
+0.08152173913043478,data engineering | sql
+0.06521739130434782,aws | data engineering
+0.059782608695652176,data engineering | data quality
+0.10326086956521739,data engineering | data modeling
+0.08152173913043478,data engineering | python
+0.07608695652173914,data engineering | data warehousing
+0.07880434782608696,data engineering | data governance
+0.057065217391304345,data engineering | data security
+0.05434782608695652,communication | data engineering
+0.059782608695652176,data architecture | data engineering | sql
+0.07880434782608696,data architecture | data engineering | data modeling
+0.057065217391304345,data architecture | data engineering | python
+0.059782608695652176,data engineering | data modeling | data warehousing
+0.05434782608695652,data architecture | data engineering | data warehousing
+0.059782608695652176,data engineering | data governance | data modeling
+0.059782608695652176,data architecture | data engineering | data governance
+0.059782608695652176,artificial intelligence | data architecture
+0.07336956521739131,artificial intelligence | machine learning
+0.057065217391304345,artificial intelligence | data governance
+0.05434782608695652,artificial intelligence | data governance | machine learning
+0.07608695652173914,data modeling | machine learning
+0.0625,machine learning | python
+0.059782608695652176,machine learning | sql
+0.08423913043478261,data governance | machine learning
+0.08423913043478261,data architecture | machine learning
+0.0625,data security | machine learning
+0.059782608695652176,data visualization | machine learning
+0.057065217391304345,data warehousing | machine learning
+0.057065217391304345,data integration | machine learning
+0.057065217391304345,data governance | data modeling | machine learning
+0.0625,data architecture | data governance | machine learning
+0.05434782608695652,data governance | data security | machine learning
+0.0625,devops | sql
+0.07880434782608696,nosql | sql
+0.07336956521739131,data architecture | nosql
+0.059782608695652176,data modeling | nosql
+0.05434782608695652,nosql | python
+0.057065217391304345,data architecture | nosql | sql
+0.05434782608695652,data modeling | nosql | sql
+0.057065217391304345,communication | project management

@@ -1,0 +1,5050 @@
+[
+  {
+    "check": "Row map order",
+    "passed": true
+  },
+  {
+    "check": "Column map order",
+    "passed": true
+  },
+  {
+    "check": "Apriori and FP-Growth find identical bounded itemsets",
+    "passed": true
+  },
+  {
+    "check": "Apriori and FP-Growth supports agree",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1252",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1251",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1051",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1050",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1136",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1135",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1245",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1248",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1237",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1234",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1216",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1213",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1256",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1253",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 567",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1241",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1238",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 160",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 161",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1044",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1047",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1179",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1176",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1132",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1129",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1137",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1140",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1220",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1217",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1052",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1055",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1230",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1227",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1125",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1249",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1040",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1133",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1049",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 157",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 566",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1122",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1072",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1069",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1037",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1186",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1183",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1156",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1153",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1185",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1209",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1206",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1246",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 554",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1254",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1218",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1138",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1235",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1240",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1130",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1214",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1199",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1196",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1211",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1182",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 564",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 562",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1169",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1166",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1174",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1233",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1243",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 551",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1242",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1232",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 570",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1054",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1123",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1039",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1250",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1109",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1043",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1046",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1171",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1247",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 569",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1036",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1120",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1127",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 153",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 553",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1106",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 533",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1229",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 991",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1117",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 550",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1126",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 152",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1207",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 563",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 556",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 558",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1223",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1067",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1151",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 159",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1201",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1119",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1210",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1178",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1034",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1244",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1116",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1110",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1042",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1026",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 557",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1225",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1255",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1033",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 155",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 154",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1114",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1172",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1031",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 917",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1222",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1113",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1226",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1024",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1030",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1228",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 156",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1236",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1064",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1164",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 548",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 147",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 532",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1148",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 536",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 537",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 782",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 783",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1028",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1021",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 545",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 547",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1107",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 149",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 148",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 158",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1191",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1197",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 538",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 535",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1204",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 781",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 784",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1181",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1221",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1194",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1203",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 544",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1231",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1168",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1200",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1224",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1161",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 560",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1090",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1190",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1061",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1239",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 987",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1162",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1023",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1159",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1188",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1016",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1087",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 914",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 530",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1099",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1096",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1101",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 150",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 151",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 942",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1102",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1020",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1145",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 976",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1104",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 903",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 527",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 938",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1018",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1098",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1193",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 936",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 529",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1175",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 939",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 973",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 479",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1158",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 941",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1187",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 526",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 846",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1059",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 540",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 935",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 980",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1093",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1007",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 146",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 145",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1142",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 847",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 911",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 476",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1013",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1011",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1078",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 845",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1165",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 542",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 983",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1004",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 828",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 883",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 967",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 908",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 495",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1095",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1124",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 975",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 880",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 522",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1134",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1014",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1111",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1118",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1131",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1115",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 134",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 478",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 492",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1215",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1121",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 516",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 972",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1208",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 843",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 489",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 933",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 930",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1094",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 970",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1163",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 966",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 962",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1108",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 470",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1100",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1081",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 475",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1112",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1105",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1198",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 133",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1103",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1089",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1062",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1088",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1180",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1192",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 825",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1085",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1075",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1173",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1195",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1147",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 524",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 927",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 932",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1097",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1177",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1066",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1128",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1212",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1155",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 896",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 515",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1184",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1071",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1160",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1205",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1146",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1149",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1065",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1154",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1219",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1202",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 829",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 520",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1009",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 960",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1070",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1167",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1139",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1150",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1079",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1084",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 473",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1091",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 916",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 923",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1170",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1076",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1006",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 964",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1092",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 929",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 969",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 902",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 988",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 142",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 469",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1082",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1001",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1189",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 955",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1083",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 959",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 999",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 463",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1063",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 990",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 925",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 985",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1086",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 513",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 898",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 512",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 131",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 472",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1003",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 449",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 905",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 900",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 510",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1077",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 494",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1057",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 462",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 839",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 835",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1073",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 921",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 509",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 913",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1056",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 894",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 890",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 488",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 128",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 144",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 826",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 143",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 706",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 943",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 491",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 446",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1152",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 141",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 132",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 867",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 957",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1068",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1032",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 974",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1038",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 137",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 135",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1157",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1048",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 837",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1045",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 140",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1022",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1060",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1005",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 125",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 448",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1025",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 968",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 857",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 136",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1035",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1017",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 830",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 887",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1080",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 971",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 919",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 465",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 841",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1027",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 965",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1019",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1029",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1015",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 997",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 989",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 961",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 506",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 950",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 445",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 963",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 851",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1143",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 862",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 881",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 978",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 124",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 460",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1012",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 892",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 998",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1041",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 952",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1144",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1002",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1010",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 507",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 817",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 443",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 410",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 486",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 982",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 459",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1008",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1053",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 956",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1141",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 996",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 501",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 946",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 442",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 504",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 945",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 440",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 984",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 873",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 995",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 502",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 467",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 910",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 861",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 804",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1000",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 871",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 928",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 954",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 979",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 958",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 833",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 907",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 924",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 885",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 994",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 439",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 879",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 779",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 949",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1058",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 822",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 981",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 931",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 926",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 993",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 824",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 951",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 808",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 977",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 138",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 777",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1074",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 809",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 704",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 139",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 992",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 431",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 877",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 776",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 122",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 884",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 409",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 944",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 432",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 121",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 404",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 499",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 937",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 875",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 418",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 127",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 407",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 940",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 457",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 852",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 692",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 118",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 813",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 130",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 904",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 816",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 912",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 428",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 889",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 123",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 918",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 700",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 947",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 483",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 114",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 882",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 953",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 899",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 948",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 922",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 129",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 821",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 406",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 897",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 874",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 901",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 403",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 878",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 419",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 864",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 429",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 909",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 115",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 856",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 888",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 934",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 876",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 698",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 986",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 920",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 693",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 818",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 844",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 865",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 117",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 112",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 812",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 869",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 106",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 803",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 774",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 390",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 434",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 866",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 886",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 436",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 113",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 437",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 915",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 389",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 855",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 778",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 126",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 893",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 109",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 347",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 859",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 398",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 346",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 423",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 401",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 766",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 814",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 850",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 422",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 680",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 400",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 116",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 805",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 895",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 120",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 858",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 799",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 906",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 849",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 426",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 870",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 868",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 863",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 872",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 396",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 695",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 344",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 853",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 891",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 104",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 336",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 831",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 810",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 801",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 860",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 363",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 788",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 819",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 119",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 111",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 394",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 842",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 798",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 386",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 110",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 660",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 102",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 108",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 836",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 832",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 838",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 380",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 645",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 341",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 820",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 105",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 343",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 361",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 848",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 854",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 802",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 757",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 800",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 827",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 807",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 770",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 806",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 103",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 815",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 797",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 834",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 840",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 786",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 823",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 811",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 765",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 300",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 792",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 302",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 771",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 732",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 619",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 107",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 95",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 313",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 796",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 795",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 794",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 307",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 754",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 763",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 787",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 638",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 793",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 310",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 761",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 764",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 741",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 791",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 729",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 299",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 752",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 323",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 303",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 785",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 743",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 94",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 312",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 100",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 780",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 308",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 98",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 728",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 768",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 790",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 747",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 722",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 315",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 321",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 623",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 636",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 319",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 789",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 96",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 97",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 101",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 723",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 629",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 626",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 99",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 749",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 772",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 290",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 769",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 180",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 767",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 93",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 773",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 775",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 762",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 274",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 292",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 283",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 750",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 733",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 725",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 736",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 734",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 748",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 738",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 580",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 724",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 735",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 720",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 259",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 745",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 377",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 405",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 52",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 561",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 447",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 477",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 565",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 552",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 531",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 399",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 503",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 514",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 731",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 480",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 408",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 755",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 713",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 92",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 508",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 546",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 505",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 485",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 471",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 511",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 709",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 275",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 523",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 521",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 604",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 528",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 484",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 712",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 760",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 433",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 387",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 493",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 373",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 759",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 727",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 737",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 287",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 672",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 441",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 541",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 452",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 559",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 395",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 490",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 415",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 497",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 539",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 435",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 382",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 420",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 525",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 543",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 466",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 333",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 464",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 178",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 397",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 402",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 730",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 438",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 281",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 368",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 474",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 444",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 549",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 234",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 378",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 305",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 468",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 568",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 375",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 578",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 277",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 49",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 257",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 582",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 384",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 360",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 718",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 339",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 51",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 458",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 742",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 285",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 753",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 379",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 79",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 48",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 327",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 370",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 746",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 317",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 340",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 392",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 670",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 320",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 50",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 8",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 583",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 500",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 91",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 261",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 588",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 517",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 331",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 487",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 329",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 214",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 296",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 498",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 416",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 267",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 482",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 740",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 454",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 393",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 411",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 519",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 255",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 381",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 383",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 518",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 427",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 719",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 453",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 450",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 297",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 350",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 585",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 298",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 338",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 388",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 237",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 243",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 756",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 262",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 751",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 342",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 194",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 385",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 425",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 294",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 43",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 481",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 656",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 270",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 424",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 430",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 673",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 715",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 376",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 590",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 421",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 739",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 356",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 456",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 758",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 352",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 664",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 358",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 247",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 175",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 44",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 461",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 47",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 717",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 369",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 22",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 391",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 212",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 187",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 14",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 716",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 311",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 413",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 417",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 625",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 496",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 711",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 337",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 534",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 325",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 201",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 10",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 78",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 608",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 166",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 374",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 455",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 258",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 744",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 286",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 25",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 32",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 293",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 28",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 218",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 168",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 451",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 354",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 592",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 665",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 622",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 208",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 663",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 83",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 224",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 9",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 45",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 256",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 671",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 229",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 171",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 272",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 176",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 185",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 611",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 21",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 594",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 657",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 655",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 278",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 616",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 295",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 628",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 326",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 332",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 640",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 227",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 85",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 179",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 662",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 659",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 84",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 191",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 12",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 82",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 575",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 230",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 345",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 291",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 202",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 555",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 609",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 89",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 334",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 708",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 87",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 245",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 55",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 328",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 225",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 199",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 46",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 182",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 330",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 239",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 355",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 306",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 661",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 236",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 635",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 232",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 282",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 359",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 81",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 33",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 172",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 633",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 20",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 54",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 726",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 170",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 39",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 193",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 189",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 574",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 241",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 667",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 637",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 414",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 596",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 721",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 658",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 165",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 674",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 184",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 31",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 600",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 617",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 639",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 219",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 280",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 335",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 668",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 666",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 304",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 271",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 632",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 90",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 29",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 233",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 353",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 210",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 689",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 260",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 683",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 682",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 269",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 348",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 66",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 276",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 289",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 220",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 273",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 606",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 197",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 652",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 76",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 2",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 221",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 264",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 681",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 367",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 621",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 412",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 250",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 696",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 702",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 75",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 372",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 309",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 601",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 714",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 284",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 597",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 36",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 80",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 86",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 613",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 288",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 615",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 4",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 630",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 688",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 37",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 710",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 572",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 371",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 581",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 631",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 687",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 242",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 624",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 173",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 627",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 584",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 316",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 577",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 249",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 591",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 209",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 646",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 19",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 685",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 62",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 174",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 34",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 357",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 167",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 684",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 647",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 610",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 163",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 63",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 634",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 586",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 65",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 13",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 678",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 217",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 254",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 324",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 18",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 177",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 602",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 314",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 279",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 57",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 620",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 675",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 60",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 351",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 263",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 571",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 53",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 576",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 612",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 587",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 88",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 266",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 7",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 366",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 653",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 579",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 244",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 206",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 618",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 24",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 651",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 222",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 686",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 644",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 211",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 650",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 691",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 648",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 589",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 595",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 73",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 679",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 190",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 16",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 11",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 195",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 192",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 669",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 238",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 38",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 654",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 204",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 58",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 642",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 251",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 301",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 216",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 205",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 186",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 240",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 77",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 69",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 593",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 40",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 64",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 362",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 701",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 318",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 26",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 265",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 614",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 699",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 649",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 213",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 59",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 17",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 705",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 196",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 6",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 1",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 0",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 228",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 268",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 677",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 56",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 641",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 365",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 603",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 35",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 598",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 23",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 71",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 703",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 207",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 68",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 349",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 676",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 61",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 697",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 707",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 215",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 162",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 203",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 74",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 72",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 605",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 248",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 5",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 27",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 253",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 231",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 690",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 573",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 42",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 67",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 599",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 252",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 643",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 181",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 322",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 694",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 183",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 70",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 246",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 607",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 188",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 164",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 169",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 223",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 364",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 41",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 15",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 235",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 200",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 30",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 198",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 3",
+    "passed": true
+  },
+  {
+    "check": "Direct rule recount 226",
+    "passed": true
+  },
+  {
+    "check": "All accessed Part01/02 input files unchanged",
+    "passed": true
+  }
+]

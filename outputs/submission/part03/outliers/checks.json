@@ -1,0 +1,22 @@
+[
+  {
+    "check": "Row map order",
+    "passed": true
+  },
+  {
+    "check": "Column map order",
+    "passed": true
+  },
+  {
+    "check": "Finite LOF scores",
+    "passed": true
+  },
+  {
+    "check": "LOF preserves zero-vector mappings",
+    "passed": true
+  },
+  {
+    "check": "All accessed Part01/02 input files unchanged",
+    "passed": true
+  }
+]

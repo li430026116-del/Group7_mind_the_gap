@@ -1,0 +1,31 @@
+{
+  "eligible_jobs": 5582,
+  "train_jobs": 4466,
+  "test_jobs": 1116,
+  "train_groups": 3378,
+  "test_groups": 789,
+  "feature_count": 293,
+  "train_zero_vectors": 30,
+  "test_zero_vectors": 5,
+  "selected_by_cv": "KNN",
+  "parameters": {
+    "DecisionTree": {
+      "max_depth": 10,
+      "min_samples_leaf": 5
+    },
+    "MultinomialNB": {
+      "alpha": 0.1
+    },
+    "KNN": {
+      "n_neighbors": 5,
+      "weights": "distance"
+    }
+  },
+  "majority_reference": {
+    "category": "Data Analyst",
+    "accuracy": 0.33691756272401435,
+    "macro_f1": 0.10080428954423593
+  },
+  "labels_are": "Heuristic title-derived proxies, not validated occupational ground truth",
+  "split_method": "First fold of fixed-seed five-fold StratifiedGroupKFold; approximately 80/20. Inner 3-fold grouped CV; training-only vocabulary >=50 jobs and IDF refit in every fold."
+}

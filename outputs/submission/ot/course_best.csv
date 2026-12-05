@@ -1,0 +1,3 @@
+case,combinations,groups,mean_before,mean_after,reduction_percent
+baseline,2925,spark|etl_pipelines|big_data,0.41101167405582884,0.3495352750030408,14.957336478096606
+spark_required,2925,sql|etl_pipelines|big_data,0.38851213799424655,0.3346988720156629,13.851115760862164

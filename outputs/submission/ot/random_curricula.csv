@@ -1,0 +1,16 @@
+scenario,job_category,supply_units,observed,trials,better_than_random_percent
+no_foundation,Data Analyst,14,0.38786174526299855,2000,26.450000000000003
+no_foundation,Data Scientist,14,0.17907548172906287,2000,99.15
+no_foundation,Data Engineer,14,0.3522964769313348,2000,39.6
+no_foundation,ML Engineer,14,0.25656659467883064,2000,95.15
+no_foundation,Data Architect,14,0.39656581987243567,2000,24.8
+with_foundation,Data Analyst,22,0.3912532353153278,2000,11.75
+with_foundation,Data Scientist,22,0.2555006623555432,2000,47.75
+with_foundation,Data Engineer,22,0.4947450203892664,2000,0.5
+with_foundation,ML Engineer,22,0.3938443833261298,2000,31.4
+with_foundation,Data Architect,22,0.5197150688928769,2000,0.05
+restricted_random,Data Analyst,14,0.38786174526299855,2000,34.75
+restricted_random,Data Scientist,14,0.17907548172906287,2000,99.45
+restricted_random,Data Engineer,14,0.3522964769313348,2000,25.55
+restricted_random,ML Engineer,14,0.25656659467883064,2000,94.45
+restricted_random,Data Architect,14,0.39656581987243567,2000,13.200000000000001

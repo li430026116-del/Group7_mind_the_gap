@@ -1,0 +1,75 @@
+{
+  "source": "Git index export without local ignored files",
+  "python": "3.11.9",
+  "sklearn": "1.8.0",
+  "pytest": "40 passed",
+  "command": "python scripts/reproduce.py",
+  "all_stages_passed": true,
+  "checks": [
+    {
+      "comparison": "overall_itemsets",
+      "rows": 1382,
+      "match": true
+    },
+    {
+      "comparison": "overall_rules",
+      "rows": 1257,
+      "match": true
+    },
+    {
+      "comparison": "subgroup_rules",
+      "rows": 70723,
+      "match": true
+    },
+    {
+      "comparison": "test_predictions",
+      "rows": 1116,
+      "match": true
+    },
+    {
+      "comparison": "split_manifest",
+      "rows": 12217,
+      "match": true
+    },
+    {
+      "comparison": "test_metrics",
+      "rows": 3,
+      "match": true
+    },
+    {
+      "comparison": "k_summary",
+      "rows": 5,
+      "match": true
+    },
+    {
+      "comparison": "cluster_assignments",
+      "rows": 12217,
+      "match": true
+    },
+    {
+      "comparison": "survey main",
+      "match": true,
+      "p": 0.0015998400159984002
+    },
+    {
+      "comparison": "survey all_nonzero",
+      "match": true,
+      "p": 0.0007999200079992001
+    },
+    {
+      "comparison": "survey binary",
+      "match": true,
+      "p": 0.00019998000199980003
+    },
+    {
+      "comparison": "survey full_demand",
+      "match": true,
+      "p": 0.0010998900109989002
+    },
+    {
+      "comparison": "original data exact bytes",
+      "files": 18,
+      "match": true
+    }
+  ]
+}

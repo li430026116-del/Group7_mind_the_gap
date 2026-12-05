@@ -1,0 +1,30 @@
+[
+  {
+    "check": "Row map order",
+    "passed": true
+  },
+  {
+    "check": "Column map order",
+    "passed": true
+  },
+  {
+    "check": "Co-occurrence uses int64 without uint8 overflow",
+    "passed": true
+  },
+  {
+    "check": "Symmetric co-occurrence graph",
+    "passed": true
+  },
+  {
+    "check": "PageRank probability sums to one",
+    "passed": true
+  },
+  {
+    "check": "Symmetric HITS hub/authority equivalence",
+    "passed": true
+  },
+  {
+    "check": "All accessed Part01/02 input files unchanged",
+    "passed": true
+  }
+]

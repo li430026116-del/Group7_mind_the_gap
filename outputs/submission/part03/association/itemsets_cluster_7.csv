@@ -1,0 +1,271 @@
+support,itemsets
+0.1507981755986317,project management
+0.05330672748004561,risk management
+0.049600912200684154,machine learning
+0.04161915621436716,compliance
+0.04161915621436716,cybersecurity
+0.033922462941847205,cism
+0.0701254275940707,jira
+0.0661345496009122,computer science
+0.023660205245153935,data loss prevention (dlp)
+0.11858608893956671,sql
+0.04789053591790194,excel
+0.04789053591790194,database administration
+0.042759407069555305,problemsolving
+0.07155074116305588,python
+0.0419042189281642,linux
+0.0379133409350057,aws
+0.03620296465222349,sql server
+0.02708095781071836,power bi
+0.0612884834663626,data management
+0.026510832383124287,mentoring
+0.02594070695553022,software engineering
+0.22035347776510833,communication
+0.0652793614595211,collaboration
+0.06071835803876853,leadership
+0.05188141391106044,engineering
+0.03876852907639681,data analytics
+0.023090079817559863,presentation skills
+0.022519954389965794,master's degree
+0.02080957810718358,design
+0.11174458380843785,troubleshooting
+0.03620296465222349,data protection
+0.033637400228050174,cissp
+0.02936145952109464,cisa
+0.026795895096921322,security+
+0.026225769669327253,ccsp
+0.024230330672748004,giac
+0.023375142531356898,aws cloud practitioner
+0.022234891676168756,information technology
+0.02194982896237172,equal opportunity employer
+0.021664766248574687,saas
+0.021094640820980615,aws solution architect professional
+0.02080957810718358,aws solution architect associate
+0.020524515393386546,aws security specialty
+0.020524515393386546,aws developer associate
+0.09179019384264538,bachelor's degree
+0.05701254275940707,problem solving
+0.03078677309007982,data science
+0.03819840364880274,change management
+0.027366020524515394,automation
+0.020524515393386546,confluence
+0.03534777651083238,chemistry
+0.027366020524515394,ascp certification
+0.02565564424173318,microbiology
+0.023660205245153935,hematology
+0.02280501710376283,medical laboratory science
+0.049600912200684154,analytical skills
+0.03477765108323831,medical technologist
+0.028221208665906498,medical laboratory technician
+0.024800456100342077,maintenance
+0.02508551881413911,vendor management
+0.031071835803876853,technical writing
+0.025370581527936146,scripting
+0.026510832383124287,electrical engineering
+0.022234891676168756,construction management
+0.02023945267958951,mechanical engineering
+0.040193842645381984,agile
+0.03848346636259977,cloud computing
+0.027936145952109463,databases
+0.023375142531356898,virtualization
+0.022519954389965794,operating systems
+0.026225769669327253,data center operations
+0.02594070695553022,scheduling
+0.06984036488027366,quality control
+0.02508551881413911,ascp
+0.021094640820980615,clinical laboratory science
+0.024800456100342077,data collection
+0.04161915621436716,interpersonal skills
+0.03420752565564424,written communication
+0.029646522234891677,verbal communication
+0.020524515393386546,diversity
+0.1257126567844926,data analysis
+0.042759407069555305,medical technology
+0.027936145952109463,microsoft office suite
+0.043044469783352336,reporting
+0.02879133409350057,security
+0.02451539338654504,database management
+0.024230330672748004,performance tuning
+0.02080957810718358,travel
+0.02194982896237172,teamwork
+0.0330672748004561,testing
+0.033637400228050174,customer service
+0.029076396807297605,training
+0.02936145952109464,database design
+0.039908779931584946,software development
+0.023090079817559863,team leadership
+0.05501710376282782,documentation
+0.02194982896237172,disaster recovery
+0.02765108323831243,microsoft office
+0.027936145952109463,stakeholder management
+0.023375142531356898,data security
+0.022234891676168756,research
+0.022519954389965794,problemsolving skills
+0.020524515393386546,safety
+0.03819840364880274,quality assurance
+0.021094640820980615,data modeling
+0.030216647662485746,networking
+0.042759407069555305,oracle
+0.021094640820980615,critical thinking
+0.055587229190421895,communication | project management
+0.02508551881413911,project management | risk management
+0.020524515393386546,communication | risk management
+0.021094640820980615,cybersecurity | jira
+0.023375142531356898,cism | cybersecurity
+0.024230330672748004,cism | jira
+0.02194982896237172,data loss prevention (dlp) | jira
+0.02451539338654504,data analysis | sql
+0.029646522234891677,communication | sql
+0.023090079817559863,communication | problemsolving
+0.03164196123147092,collaboration | communication
+0.03192702394526796,communication | leadership
+0.02280501710376283,leadership | project management
+0.02080957810718358,communication | engineering
+0.03734321550741163,communication | troubleshooting
+0.021664766248574687,data protection | jira
+0.028221208665906498,cism | cissp
+0.026795895096921322,cissp | jira
+0.024230330672748004,cism | cissp | jira
+0.028221208665906498,cisa | cissp
+0.027366020524515394,cisa | cism
+0.023660205245153935,cisa | jira
+0.027366020524515394,cisa | cism | cissp
+0.023660205245153935,cisa | cissp | jira
+0.023660205245153935,cisa | cism | jira
+0.02594070695553022,cissp | security+
+0.025370581527936146,cism | security+
+0.024800456100342077,cisa | security+
+0.02451539338654504,jira | security+
+0.025370581527936146,cism | cissp | security+
+0.024800456100342077,cisa | cism | security+
+0.024800456100342077,cisa | cissp | security+
+0.02451539338654504,cissp | jira | security+
+0.024230330672748004,cism | jira | security+
+0.023660205245153935,cisa | jira | security+
+0.02565564424173318,ccsp | cissp
+0.02508551881413911,ccsp | security+
+0.02508551881413911,ccsp | cisa
+0.02508551881413911,ccsp | cism
+0.024230330672748004,ccsp | jira
+0.02508551881413911,ccsp | cissp | security+
+0.02508551881413911,ccsp | cisa | cissp
+0.02451539338654504,ccsp | cisa | security+
+0.02508551881413911,ccsp | cism | security+
+0.02508551881413911,ccsp | cism | cissp
+0.02451539338654504,ccsp | cisa | cism
+0.024230330672748004,ccsp | cism | jira
+0.024230330672748004,ccsp | jira | security+
+0.024230330672748004,ccsp | cissp | jira
+0.023660205245153935,ccsp | cisa | jira
+0.024230330672748004,ccsp | giac
+0.024230330672748004,giac | security+
+0.024230330672748004,cissp | giac
+0.024230330672748004,cism | giac
+0.02394526795895097,cisa | giac
+0.023375142531356898,giac | jira
+0.024230330672748004,ccsp | giac | security+
+0.024230330672748004,cissp | giac | security+
+0.024230330672748004,ccsp | cissp | giac
+0.024230330672748004,cism | cissp | giac
+0.024230330672748004,cism | giac | security+
+0.024230330672748004,ccsp | cism | giac
+0.02394526795895097,cisa | cism | giac
+0.02394526795895097,cisa | cissp | giac
+0.02394526795895097,cisa | giac | security+
+0.02394526795895097,ccsp | cisa | giac
+0.023375142531356898,cism | giac | jira
+0.023375142531356898,cissp | giac | jira
+0.023375142531356898,giac | jira | security+
+0.023375142531356898,ccsp | giac | jira
+0.023090079817559863,cisa | giac | jira
+0.02280501710376283,aws cloud practitioner | cissp
+0.022519954389965794,aws cloud practitioner | ccsp
+0.022519954389965794,aws cloud practitioner | security+
+0.022519954389965794,aws cloud practitioner | cism
+0.022519954389965794,aws cloud practitioner | jira
+0.022234891676168756,aws cloud practitioner | cisa
+0.02194982896237172,aws cloud practitioner | giac
+0.022519954389965794,aws cloud practitioner | ccsp | cissp
+0.022519954389965794,aws cloud practitioner | ccsp | security+
+0.022519954389965794,aws cloud practitioner | cissp | security+
+0.022519954389965794,aws cloud practitioner | cism | security+
+0.022519954389965794,aws cloud practitioner | ccsp | cism
+0.022519954389965794,aws cloud practitioner | cism | cissp
+0.02194982896237172,aws cloud practitioner | cissp | jira
+0.021664766248574687,aws cloud practitioner | cism | jira
+0.021664766248574687,aws cloud practitioner | jira | security+
+0.021664766248574687,aws cloud practitioner | ccsp | jira
+0.022234891676168756,aws cloud practitioner | cisa | cism
+0.022234891676168756,aws cloud practitioner | cisa | security+
+0.022234891676168756,aws cloud practitioner | ccsp | cisa
+0.022234891676168756,aws cloud practitioner | cisa | cissp
+0.021379703534777653,aws cloud practitioner | cisa | jira
+0.02194982896237172,aws cloud practitioner | cism | giac
+0.02194982896237172,aws cloud practitioner | giac | security+
+0.02194982896237172,aws cloud practitioner | ccsp | giac
+0.02194982896237172,aws cloud practitioner | cissp | giac
+0.021664766248574687,aws cloud practitioner | cisa | giac
+0.021094640820980615,aws cloud practitioner | giac | jira
+0.02080957810718358,aws cloud practitioner | aws solution architect professional
+0.020524515393386546,aws solution architect professional | ccsp
+0.020524515393386546,aws solution architect professional | security+
+0.020524515393386546,aws solution architect professional | cissp
+0.020524515393386546,aws solution architect professional | cism
+0.02023945267958951,aws solution architect professional | cisa
+0.02023945267958951,aws solution architect professional | jira
+0.02023945267958951,aws cloud practitioner | aws solution architect professional | ccsp
+0.020524515393386546,aws solution architect professional | ccsp | security+
+0.02023945267958951,aws cloud practitioner | aws solution architect professional | security+
+0.020524515393386546,aws solution architect professional | cissp | security+
+0.020524515393386546,aws solution architect professional | ccsp | cissp
+0.02023945267958951,aws cloud practitioner | aws solution architect professional | cissp
+0.020524515393386546,aws solution architect professional | cism | cissp
+0.020524515393386546,aws solution architect professional | cism | security+
+0.020524515393386546,aws solution architect professional | ccsp | cism
+0.02023945267958951,aws cloud practitioner | aws solution architect professional | cism
+0.02023945267958951,aws solution architect professional | cisa | cism
+0.02023945267958951,aws solution architect professional | cisa | cissp
+0.02023945267958951,aws solution architect professional | cisa | security+
+0.02023945267958951,aws solution architect professional | ccsp | cisa
+0.02080957810718358,aws solution architect associate | aws solution architect professional
+0.020524515393386546,aws cloud practitioner | aws solution architect associate
+0.02023945267958951,aws solution architect associate | ccsp
+0.02023945267958951,aws solution architect associate | security+
+0.02023945267958951,aws solution architect associate | cissp
+0.02023945267958951,aws solution architect associate | cism
+0.020524515393386546,aws cloud practitioner | aws solution architect associate | aws solution architect professional
+0.02023945267958951,aws solution architect associate | aws solution architect professional | ccsp
+0.02023945267958951,aws solution architect associate | ccsp | security+
+0.02023945267958951,aws solution architect associate | aws solution architect professional | security+
+0.02023945267958951,aws solution architect associate | cissp | security+
+0.02023945267958951,aws solution architect associate | ccsp | cissp
+0.02023945267958951,aws solution architect associate | aws solution architect professional | cissp
+0.02023945267958951,aws solution architect associate | cism | cissp
+0.02023945267958951,aws solution architect associate | cism | security+
+0.02023945267958951,aws solution architect associate | ccsp | cism
+0.02023945267958951,aws solution architect associate | aws solution architect professional | cism
+0.020524515393386546,aws security specialty | aws solution architect associate
+0.020524515393386546,aws security specialty | aws solution architect professional
+0.02023945267958951,aws cloud practitioner | aws security specialty
+0.020524515393386546,aws security specialty | aws solution architect associate | aws solution architect professional
+0.02023945267958951,aws cloud practitioner | aws security specialty | aws solution architect associate
+0.02023945267958951,aws cloud practitioner | aws security specialty | aws solution architect professional
+0.020524515393386546,aws developer associate | aws security specialty
+0.020524515393386546,aws developer associate | aws solution architect associate
+0.020524515393386546,aws developer associate | aws solution architect professional
+0.02023945267958951,aws cloud practitioner | aws developer associate
+0.020524515393386546,aws developer associate | aws security specialty | aws solution architect associate
+0.020524515393386546,aws developer associate | aws security specialty | aws solution architect professional
+0.02023945267958951,aws cloud practitioner | aws developer associate | aws security specialty
+0.020524515393386546,aws developer associate | aws solution architect associate | aws solution architect professional
+0.02023945267958951,aws cloud practitioner | aws developer associate | aws solution architect associate
+0.02023945267958951,aws cloud practitioner | aws developer associate | aws solution architect professional
+0.024800456100342077,bachelor's degree | communication
+0.027936145952109463,communication | problem solving
+0.02023945267958951,change management | project management
+0.025370581527936146,analytical skills | communication
+0.023090079817559863,cloud computing | jira
+0.020524515393386546,communication | quality control
+0.02594070695553022,verbal communication | written communication
+0.023090079817559863,data analysis | project management
+0.02594070695553022,communication | data analysis

@@ -1,0 +1,977 @@
+support,itemsets
+0.7321826280623608,communication
+0.4064587973273942,attention to detail
+0.3747216035634744,teamwork
+0.1870824053452116,problemsolving
+0.13864142538975502,sql
+0.1252783964365256,excel
+0.08964365256124722,microsoft office
+0.07126948775055679,accuracy
+0.066815144766147,python
+0.04732739420935412,tableau
+0.02505567928730512,oracle
+0.13808463251670378,interpersonal skills
+0.05512249443207127,data integrity
+0.030623608017817373,data security
+0.3880846325167038,data analysis
+0.24276169265033407,time management
+0.1475501113585746,leadership
+0.11581291759465479,reporting
+0.045657015590200446,training
+0.042316258351893093,decision making
+0.021714922048997772,team work
+0.29175946547884185,problem solving
+0.22271714922049,analytical skills
+0.111358574610245,data visualization
+0.09020044543429843,critical thinking
+0.07182628062360802,prioritization
+0.07182628062360802,power bi
+0.06180400890868597,presentation skills
+0.04120267260579064,business intelligence
+0.035634743875278395,initiative
+0.034521158129175944,documentation
+0.04120267260579064,quality assurance
+0.030066815144766147,compliance
+0.0200445434298441,motivation
+0.12694877505567928,multitasking
+0.1447661469933185,organizational skills
+0.03285077951002227,database management
+0.23775055679287305,project management
+0.08463251670378619,problemsolving skills
+0.044543429844097995,quality control
+0.021714922048997772,scheduling
+0.13251670378619154,customer service
+0.08741648106904232,bachelor's degree
+0.0467706013363029,research
+0.02338530066815145,sales
+0.18819599109131402,data management
+0.12026726057906459,microsoft office suite
+0.03841870824053452,selfmotivation
+0.021714922048997772,detailoriented
+0.06792873051224944,data analytics
+0.03396436525612472,independent work
+0.0334075723830735,data modeling
+0.03841870824053452,risk management
+0.034521158129175944,regulatory compliance
+0.02783964365256125,innovation
+0.037305122494432075,data governance
+0.08073496659242761,troubleshooting
+0.0467706013363029,analytical thinking
+0.04398663697104677,data interpretation
+0.15701559020044542,data entry
+0.030066815144766147,high school diploma
+0.05178173719376392,confidentiality
+0.13808463251670378,collaboration
+0.07461024498886415,flexibility
+0.05790645879732739,organization
+0.04287305122494432,data validation
+0.02783964365256125,data integration
+0.026726057906458798,data extraction
+0.022271714922048998,data cleansing
+0.021158129175946547,automation
+0.09855233853006681,adaptability
+0.04287305122494432,data quality
+0.04287305122494432,process improvement
+0.02839643652561247,business analysis
+0.027282850779510023,change management
+0.07182628062360802,written communication
+0.053452115812917596,verbal communication
+0.025612472160356347,financial analysis
+0.022271714922048998,budgeting
+0.09131403118040089,microsoft excel
+0.05902004454342984,data collection
+0.045657015590200446,data reporting
+0.0400890868596882,microsoft word
+0.03229398663697105,data mining
+0.02783964365256125,data warehousing
+0.022828507795100223,decisionmaking
+0.034521158129175944,machine learning
+0.044543429844097995,powerpoint
+0.028953229398663696,word
+0.02783964365256125,sap
+0.0200445434298441,sharepoint
+0.03953229398663697,statistical analysis
+0.022828507795100223,team leadership
+0.02338530066815145,medical terminology
+0.021714922048997772,engineering
+0.031180400890868598,data processing
+0.02783964365256125,report writing
+0.021714922048997772,planning
+0.021158129175946547,relationship building
+0.022828507795100223,databases
+0.031180400890868598,computer science
+0.021714922048997772,ability to work independently
+0.022828507795100223,accounting
+0.021158129175946547,ability to meet deadlines
+0.025612472160356347,statistics
+0.02338530066815145,data science
+0.02951002227171492,technical writing
+0.026169265033407572,data accuracy
+0.022828507795100223,negotiation
+0.02060133630289532,conflict resolution
+0.021714922048997772,mentoring
+0.2856347438752784,attention to detail | communication
+0.3134743875278396,communication | teamwork
+0.16870824053452116,attention to detail | teamwork
+0.15478841870824053,data analysis | teamwork
+0.13975501113585745,attention to detail | communication | teamwork
+0.13307349665924276,communication | data analysis | teamwork
+0.07739420935412027,attention to detail | data analysis | teamwork
+0.15868596881959912,communication | problemsolving
+0.10022271714922049,problemsolving | teamwork
+0.08574610244988864,attention to detail | problemsolving
+0.07461024498886415,data analysis | problemsolving
+0.04955456570155902,problemsolving | project management
+0.05679287305122494,problemsolving | time management
+0.04287305122494432,analytical skills | problemsolving
+0.0334075723830735,data management | problemsolving
+0.09075723830734966,communication | problemsolving | teamwork
+0.07238307349665925,attention to detail | communication | problemsolving
+0.0467706013363029,attention to detail | problemsolving | teamwork
+0.06347438752783964,communication | data analysis | problemsolving
+0.04064587973273942,attention to detail | data analysis | problemsolving
+0.04120267260579064,data analysis | problemsolving | teamwork
+0.04175946547884187,communication | problemsolving | project management
+0.026169265033407572,attention to detail | problemsolving | project management
+0.022271714922048998,data analysis | problemsolving | project management
+0.024498886414253896,problemsolving | project management | teamwork
+0.0467706013363029,communication | problemsolving | time management
+0.03173719376391982,problemsolving | teamwork | time management
+0.024498886414253896,data analysis | problemsolving | time management
+0.028953229398663696,attention to detail | problemsolving | time management
+0.03507795100222717,analytical skills | communication | problemsolving
+0.02060133630289532,analytical skills | problemsolving | teamwork
+0.022271714922048998,analytical skills | attention to detail | problemsolving
+0.03229398663697105,communication | data management | problemsolving
+0.02338530066815145,data analysis | data management | problemsolving
+0.12193763919821826,communication | sql
+0.06848552338530067,attention to detail | sql
+0.06792873051224944,sql | teamwork
+0.030623608017817373,problemsolving | sql
+0.08073496659242761,data analysis | sql
+0.03396436525612472,sql | time management
+0.0200445434298441,leadership | sql
+0.0556792873051225,problem solving | sql
+0.0467706013363029,analytical skills | sql
+0.0200445434298441,organizational skills | sql
+0.045657015590200446,project management | sql
+0.030066815144766147,data management | sql
+0.061247216035634745,attention to detail | communication | sql
+0.037305122494432075,attention to detail | data analysis | sql
+0.06514476614699331,communication | sql | teamwork
+0.0378619153674833,attention to detail | sql | teamwork
+0.04175946547884187,data analysis | sql | teamwork
+0.02783964365256125,communication | problemsolving | sql
+0.0200445434298441,problemsolving | sql | teamwork
+0.0200445434298441,attention to detail | problemsolving | sql
+0.07182628062360802,communication | data analysis | sql
+0.030066815144766147,communication | sql | time management
+0.02060133630289532,data analysis | sql | time management
+0.05178173719376392,communication | problem solving | sql
+0.02951002227171492,problem solving | sql | teamwork
+0.03507795100222717,data analysis | problem solving | sql
+0.026726057906458798,attention to detail | problem solving | sql
+0.04175946547884187,analytical skills | communication | sql
+0.026726057906458798,analytical skills | data analysis | sql
+0.026169265033407572,analytical skills | attention to detail | sql
+0.04064587973273942,communication | project management | sql
+0.026169265033407572,data analysis | project management | sql
+0.022828507795100223,attention to detail | project management | sql
+0.02060133630289532,problem solving | project management | sql
+0.02338530066815145,project management | sql | teamwork
+0.025612472160356347,communication | data management | sql
+0.0200445434298441,data analysis | data management | sql
+0.08964365256124722,communication | excel
+0.05066815144766147,attention to detail | excel
+0.04732739420935412,excel | teamwork
+0.030623608017817373,excel | sql
+0.0200445434298441,excel | problemsolving
+0.06904231625835189,data analysis | excel
+0.031180400890868598,excel | time management
+0.036191536748329624,excel | problem solving
+0.0334075723830735,analytical skills | excel
+0.034521158129175944,excel | project management
+0.023942093541202674,data management | excel
+0.022271714922048998,excel | multitasking
+0.03507795100222717,attention to detail | communication | excel
+0.02505567928730512,attention to detail | data analysis | excel
+0.036748329621380846,communication | excel | teamwork
+0.02505567928730512,attention to detail | excel | teamwork
+0.02783964365256125,data analysis | excel | teamwork
+0.02783964365256125,communication | excel | sql
+0.02338530066815145,data analysis | excel | sql
+0.05623608017817372,communication | data analysis | excel
+0.02505567928730512,communication | excel | time management
+0.03285077951002227,communication | excel | problem solving
+0.022271714922048998,data analysis | excel | problem solving
+0.026169265033407572,analytical skills | communication | excel
+0.02783964365256125,communication | excel | project management
+0.023942093541202674,data analysis | excel | project management
+0.05957683741648107,communication | microsoft office
+0.036748329621380846,attention to detail | microsoft office
+0.03229398663697105,microsoft office | teamwork
+0.0200445434298441,excel | microsoft office
+0.02783964365256125,microsoft office | time management
+0.022828507795100223,microsoft office | project management
+0.02505567928730512,microsoft office | problem solving
+0.0400890868596882,data analysis | microsoft office
+0.026169265033407572,attention to detail | communication | microsoft office
+0.026726057906458798,communication | microsoft office | teamwork
+0.0200445434298441,communication | microsoft office | time management
+0.03229398663697105,communication | data analysis | microsoft office
+0.06291759465478843,accuracy | attention to detail
+0.0556792873051225,accuracy | communication
+0.0334075723830735,accuracy | teamwork
+0.021714922048997772,accuracy | problemsolving
+0.022271714922048998,accuracy | time management
+0.02839643652561247,accuracy | data analysis
+0.04899777282850779,accuracy | attention to detail | communication
+0.030623608017817373,accuracy | communication | teamwork
+0.030066815144766147,accuracy | attention to detail | teamwork
+0.0200445434298441,accuracy | attention to detail | time management
+0.0200445434298441,accuracy | communication | time management
+0.026169265033407572,accuracy | communication | data analysis
+0.025612472160356347,accuracy | attention to detail | data analysis
+0.05957683741648107,communication | python
+0.04064587973273942,python | sql
+0.03897550111358575,python | teamwork
+0.036191536748329624,attention to detail | python
+0.027282850779510023,problem solving | python
+0.0200445434298441,python | time management
+0.03285077951002227,data analysis | python
+0.036748329621380846,communication | python | sql
+0.03507795100222717,communication | python | teamwork
+0.025612472160356347,python | sql | teamwork
+0.034521158129175944,attention to detail | communication | python
+0.02505567928730512,attention to detail | python | sql
+0.02338530066815145,attention to detail | python | teamwork
+0.02505567928730512,communication | problem solving | python
+0.02839643652561247,communication | data analysis | python
+0.022271714922048998,data analysis | python | sql
+0.022271714922048998,data analysis | python | teamwork
+0.0400890868596882,communication | tableau
+0.022828507795100223,sql | tableau
+0.022828507795100223,attention to detail | tableau
+0.022271714922048998,tableau | teamwork
+0.03396436525612472,data analysis | tableau
+0.0200445434298441,project management | tableau
+0.022271714922048998,communication | sql | tableau
+0.028953229398663696,communication | data analysis | tableau
+0.021158129175946547,communication | oracle
+0.10356347438752785,communication | interpersonal skills
+0.05512249443207127,attention to detail | interpersonal skills
+0.02951002227171492,interpersonal skills | problemsolving
+0.042316258351893093,analytical skills | interpersonal skills
+0.04175946547884187,interpersonal skills | teamwork
+0.036191536748329624,interpersonal skills | time management
+0.03229398663697105,interpersonal skills | problem solving
+0.03507795100222717,interpersonal skills | project management
+0.028953229398663696,data management | interpersonal skills
+0.027282850779510023,interpersonal skills | organizational skills
+0.05178173719376392,data analysis | interpersonal skills
+0.0200445434298441,interpersonal skills | leadership
+0.03841870824053452,attention to detail | communication | interpersonal skills
+0.02338530066815145,communication | interpersonal skills | problemsolving
+0.028953229398663696,analytical skills | communication | interpersonal skills
+0.03507795100222717,communication | interpersonal skills | teamwork
+0.026169265033407572,communication | interpersonal skills | time management
+0.026726057906458798,communication | interpersonal skills | problem solving
+0.02951002227171492,communication | interpersonal skills | project management
+0.025612472160356347,communication | data management | interpersonal skills
+0.03953229398663697,communication | data analysis | interpersonal skills
+0.021714922048997772,attention to detail | data analysis | interpersonal skills
+0.042316258351893093,communication | data integrity
+0.02505567928730512,attention to detail | data integrity
+0.0200445434298441,data integrity | teamwork
+0.034521158129175944,data analysis | data integrity
+0.027282850779510023,communication | data analysis | data integrity
+0.02505567928730512,communication | data security
+0.3034521158129176,communication | data analysis
+0.1603563474387528,attention to detail | data analysis
+0.12806236080178174,attention to detail | communication | data analysis
+0.1876391982182628,communication | time management
+0.10077951002227171,data analysis | time management
+0.10356347438752785,teamwork | time management
+0.08741648106904232,problem solving | time management
+0.11414253897550111,attention to detail | time management
+0.0801781737193764,communication | data analysis | time management
+0.0467706013363029,data analysis | teamwork | time management
+0.05734966592427617,attention to detail | data analysis | time management
+0.08574610244988864,communication | teamwork | time management
+0.05957683741648107,attention to detail | teamwork | time management
+0.07628062360801782,communication | problem solving | time management
+0.0400890868596882,problem solving | teamwork | time management
+0.037305122494432075,data analysis | problem solving | time management
+0.04287305122494432,attention to detail | problem solving | time management
+0.08797327394209355,attention to detail | communication | time management
+0.1297327394209354,communication | leadership
+0.05456570155902005,data analysis | leadership
+0.04120267260579064,leadership | time management
+0.08129175946547884,leadership | teamwork
+0.06514476614699331,leadership | project management
+0.05846325167037862,attention to detail | leadership
+0.06625835189309577,leadership | problem solving
+0.026169265033407572,data management | leadership
+0.04287305122494432,leadership | problemsolving
+0.0378619153674833,analytical skills | leadership
+0.04899777282850779,communication | data analysis | leadership
+0.028953229398663696,data analysis | leadership | teamwork
+0.025612472160356347,data analysis | leadership | problem solving
+0.023942093541202674,attention to detail | data analysis | leadership
+0.027282850779510023,data analysis | leadership | project management
+0.0378619153674833,communication | leadership | time management
+0.021158129175946547,data analysis | leadership | time management
+0.02505567928730512,attention to detail | leadership | time management
+0.024498886414253896,leadership | teamwork | time management
+0.02338530066815145,leadership | project management | time management
+0.022271714922048998,leadership | problem solving | time management
+0.07238307349665925,communication | leadership | teamwork
+0.05679287305122494,communication | leadership | project management
+0.030623608017817373,leadership | project management | teamwork
+0.031180400890868598,leadership | problem solving | project management
+0.04899777282850779,attention to detail | communication | leadership
+0.036748329621380846,attention to detail | leadership | teamwork
+0.031180400890868598,attention to detail | leadership | project management
+0.030623608017817373,attention to detail | leadership | problem solving
+0.05957683741648107,communication | leadership | problem solving
+0.0378619153674833,leadership | problem solving | teamwork
+0.022828507795100223,communication | data management | leadership
+0.0400890868596882,communication | leadership | problemsolving
+0.028953229398663696,leadership | problemsolving | teamwork
+0.03285077951002227,analytical skills | communication | leadership
+0.02060133630289532,analytical skills | leadership | teamwork
+0.02060133630289532,analytical skills | leadership | project management
+0.0200445434298441,analytical skills | attention to detail | leadership
+0.09187082405345212,communication | reporting
+0.07739420935412027,data analysis | reporting
+0.02951002227171492,reporting | time management
+0.02338530066815145,reporting | sql
+0.021714922048997772,excel | reporting
+0.053452115812917596,attention to detail | reporting
+0.037305122494432075,project management | reporting
+0.023942093541202674,problemsolving | reporting
+0.0400890868596882,reporting | teamwork
+0.04064587973273942,problem solving | reporting
+0.036191536748329624,data management | reporting
+0.02505567928730512,analytical skills | reporting
+0.0200445434298441,collaboration | reporting
+0.06291759465478843,communication | data analysis | reporting
+0.02505567928730512,communication | reporting | time management
+0.021158129175946547,data analysis | reporting | time management
+0.021714922048997772,communication | reporting | sql
+0.0200445434298441,communication | excel | reporting
+0.04120267260579064,attention to detail | communication | reporting
+0.036191536748329624,attention to detail | data analysis | reporting
+0.03173719376391982,communication | project management | reporting
+0.026169265033407572,data analysis | project management | reporting
+0.02060133630289532,communication | problemsolving | reporting
+0.02839643652561247,data analysis | reporting | teamwork
+0.036191536748329624,communication | reporting | teamwork
+0.02338530066815145,attention to detail | reporting | teamwork
+0.03841870824053452,communication | problem solving | reporting
+0.02951002227171492,data analysis | problem solving | reporting
+0.02839643652561247,data analysis | data management | reporting
+0.026726057906458798,communication | data management | reporting
+0.0378619153674833,communication | training
+0.02338530066815145,attention to detail | training
+0.02060133630289532,teamwork | training
+0.035634743875278395,communication | decision making
+0.031180400890868598,decision making | problem solving
+0.02783964365256125,communication | decision making | problem solving
+0.2505567928730512,communication | problem solving
+0.13418708240534521,problem solving | teamwork
+0.13028953229398663,data analysis | problem solving
+0.11915367483296214,attention to detail | problem solving
+0.11804008908685969,communication | problem solving | teamwork
+0.11636971046770601,communication | data analysis | problem solving
+0.05846325167037862,data analysis | problem solving | teamwork
+0.10634743875278396,attention to detail | communication | problem solving
+0.06347438752783964,attention to detail | problem solving | teamwork
+0.05512249443207127,attention to detail | data analysis | problem solving
+0.17260579064587972,analytical skills | communication
+0.07516703786191536,analytical skills | teamwork
+0.06904231625835189,analytical skills | problem solving
+0.053452115812917596,analytical skills | time management
+0.062360801781737196,analytical skills | project management
+0.10801781737193764,analytical skills | attention to detail
+0.08797327394209355,analytical skills | data analysis
+0.06180400890868597,analytical skills | communication | teamwork
+0.031180400890868598,analytical skills | data analysis | teamwork
+0.045657015590200446,analytical skills | attention to detail | teamwork
+0.060133630289532294,analytical skills | communication | problem solving
+0.02783964365256125,analytical skills | problem solving | teamwork
+0.03507795100222717,analytical skills | attention to detail | problem solving
+0.03396436525612472,analytical skills | data analysis | problem solving
+0.043429844097995544,analytical skills | communication | time management
+0.024498886414253896,analytical skills | teamwork | time management
+0.02338530066815145,analytical skills | problem solving | time management
+0.0200445434298441,analytical skills | project management | time management
+0.030066815144766147,analytical skills | attention to detail | time management
+0.02338530066815145,analytical skills | data analysis | time management
+0.05178173719376392,analytical skills | communication | project management
+0.03396436525612472,analytical skills | attention to detail | project management
+0.023942093541202674,analytical skills | data analysis | project management
+0.025612472160356347,analytical skills | project management | teamwork
+0.022271714922048998,analytical skills | problem solving | project management
+0.08240534521158129,analytical skills | attention to detail | communication
+0.07071269487750557,analytical skills | communication | data analysis
+0.03841870824053452,analytical skills | attention to detail | data analysis
+0.09632516703786191,communication | data visualization
+0.05178173719376392,data visualization | teamwork
+0.04510022271714922,data visualization | problem solving
+0.0334075723830735,data visualization | sql
+0.03285077951002227,data visualization | time management
+0.031180400890868598,analytical skills | data visualization
+0.021714922048997772,data visualization | excel
+0.08240534521158129,data analysis | data visualization
+0.061247216035634745,attention to detail | data visualization
+0.0378619153674833,data visualization | project management
+0.02783964365256125,data visualization | problemsolving
+0.023942093541202674,data visualization | reporting
+0.02783964365256125,collaboration | data visualization
+0.0400890868596882,data management | data visualization
+0.04732739420935412,communication | data visualization | teamwork
+0.03841870824053452,data analysis | data visualization | teamwork
+0.030623608017817373,attention to detail | data visualization | teamwork
+0.042316258351893093,communication | data visualization | problem solving
+0.022828507795100223,data visualization | problem solving | teamwork
+0.035634743875278395,data analysis | data visualization | problem solving
+0.023942093541202674,attention to detail | data visualization | problem solving
+0.03173719376391982,communication | data visualization | sql
+0.022828507795100223,data visualization | sql | teamwork
+0.026169265033407572,data analysis | data visualization | sql
+0.025612472160356347,attention to detail | data visualization | sql
+0.030623608017817373,communication | data visualization | time management
+0.02505567928730512,attention to detail | data visualization | time management
+0.023942093541202674,data analysis | data visualization | time management
+0.028953229398663696,analytical skills | communication | data visualization
+0.023942093541202674,analytical skills | data analysis | data visualization
+0.0200445434298441,analytical skills | attention to detail | data visualization
+0.07238307349665925,communication | data analysis | data visualization
+0.05400890868596882,attention to detail | communication | data visualization
+0.04398663697104677,attention to detail | data analysis | data visualization
+0.03396436525612472,communication | data visualization | project management
+0.027282850779510023,data analysis | data visualization | project management
+0.023942093541202674,attention to detail | data visualization | project management
+0.024498886414253896,communication | data visualization | problemsolving
+0.0200445434298441,data analysis | data visualization | problemsolving
+0.02338530066815145,communication | data visualization | reporting
+0.025612472160356347,collaboration | communication | data visualization
+0.03173719376391982,data analysis | data management | data visualization
+0.036748329621380846,communication | data management | data visualization
+0.07293986636971046,communication | critical thinking
+0.045657015590200446,critical thinking | teamwork
+0.04175946547884187,critical thinking | problem solving
+0.037305122494432075,critical thinking | time management
+0.023942093541202674,critical thinking | data visualization
+0.0200445434298441,analytical skills | critical thinking
+0.04844097995545657,attention to detail | critical thinking
+0.04732739420935412,critical thinking | data analysis
+0.026169265033407572,critical thinking | leadership
+0.022828507795100223,critical thinking | data management
+0.03173719376391982,critical thinking | problemsolving
+0.030623608017817373,critical thinking | project management
+0.024498886414253896,collaboration | critical thinking
+0.02060133630289532,adaptability | critical thinking
+0.03841870824053452,communication | critical thinking | teamwork
+0.026726057906458798,attention to detail | critical thinking | teamwork
+0.02505567928730512,critical thinking | data analysis | teamwork
+0.036748329621380846,communication | critical thinking | problem solving
+0.024498886414253896,critical thinking | problem solving | teamwork
+0.022828507795100223,critical thinking | data analysis | problem solving
+0.021158129175946547,attention to detail | critical thinking | problem solving
+0.02951002227171492,communication | critical thinking | time management
+0.022271714922048998,critical thinking | teamwork | time management
+0.025612472160356347,attention to detail | critical thinking | time management
+0.021714922048997772,communication | critical thinking | data visualization
+0.03953229398663697,attention to detail | communication | critical thinking
+0.03953229398663697,communication | critical thinking | data analysis
+0.026726057906458798,attention to detail | critical thinking | data analysis
+0.024498886414253896,communication | critical thinking | leadership
+0.02060133630289532,communication | critical thinking | data management
+0.025612472160356347,communication | critical thinking | problemsolving
+0.023942093541202674,communication | critical thinking | project management
+0.02338530066815145,collaboration | communication | critical thinking
+0.0200445434298441,adaptability | communication | critical thinking
+0.05400890868596882,communication | prioritization
+0.036748329621380846,prioritization | time management
+0.031180400890868598,prioritization | teamwork
+0.02338530066815145,prioritization | problem solving
+0.03507795100222717,data analysis | prioritization
+0.03229398663697105,attention to detail | prioritization
+0.026169265033407572,multitasking | prioritization
+0.026169265033407572,communication | prioritization | time management
+0.022828507795100223,communication | prioritization | teamwork
+0.021158129175946547,communication | prioritization | problem solving
+0.026726057906458798,communication | data analysis | prioritization
+0.021714922048997772,attention to detail | communication | prioritization
+0.02060133630289532,communication | multitasking | prioritization
+0.052338530066815145,communication | power bi
+0.03396436525612472,power bi | teamwork
+0.027282850779510023,analytical skills | power bi
+0.026726057906458798,power bi | sql
+0.02338530066815145,excel | power bi
+0.022271714922048998,data visualization | power bi
+0.022271714922048998,power bi | problem solving
+0.043429844097995544,data analysis | power bi
+0.035634743875278395,attention to detail | power bi
+0.02505567928730512,power bi | project management
+0.026169265033407572,communication | power bi | teamwork
+0.021158129175946547,data analysis | power bi | teamwork
+0.021158129175946547,analytical skills | communication | power bi
+0.022828507795100223,communication | power bi | sql
+0.035634743875278395,communication | data analysis | power bi
+0.024498886414253896,attention to detail | communication | power bi
+0.021158129175946547,attention to detail | data analysis | power bi
+0.02060133630289532,communication | power bi | project management
+0.052338530066815145,communication | presentation skills
+0.028953229398663696,analytical skills | presentation skills
+0.025612472160356347,presentation skills | teamwork
+0.021158129175946547,presentation skills | project management
+0.03229398663697105,data analysis | presentation skills
+0.02839643652561247,attention to detail | presentation skills
+0.023942093541202674,analytical skills | communication | presentation skills
+0.02060133630289532,communication | presentation skills | teamwork
+0.027282850779510023,communication | data analysis | presentation skills
+0.02505567928730512,attention to detail | communication | presentation skills
+0.03897550111358575,business intelligence | communication
+0.02338530066815145,business intelligence | data visualization
+0.022271714922048998,business intelligence | teamwork
+0.0200445434298441,business intelligence | problem solving
+0.031180400890868598,business intelligence | data analysis
+0.0200445434298441,attention to detail | business intelligence
+0.022271714922048998,business intelligence | communication | data visualization
+0.021158129175946547,business intelligence | communication | teamwork
+0.030066815144766147,business intelligence | communication | data analysis
+0.02783964365256125,communication | initiative
+0.022271714922048998,attention to detail | initiative
+0.030066815144766147,communication | documentation
+0.03507795100222717,communication | quality assurance
+0.025612472160356347,quality assurance | teamwork
+0.022271714922048998,attention to detail | quality assurance
+0.02338530066815145,communication | quality assurance | teamwork
+0.027282850779510023,communication | compliance
+0.09020044543429843,communication | multitasking
+0.0467706013363029,multitasking | teamwork
+0.05846325167037862,attention to detail | multitasking
+0.02839643652561247,multitasking | organizational skills
+0.053452115812917596,data analysis | multitasking
+0.03507795100222717,multitasking | problem solving
+0.03229398663697105,analytical skills | multitasking
+0.025612472160356347,multitasking | sql
+0.02060133630289532,customer service | multitasking
+0.051224944320712694,multitasking | time management
+0.021158129175946547,collaboration | multitasking
+0.0200445434298441,data management | multitasking
+0.027282850779510023,multitasking | project management
+0.021158129175946547,multitasking | problemsolving
+0.02060133630289532,interpersonal skills | multitasking
+0.036748329621380846,communication | multitasking | teamwork
+0.027282850779510023,attention to detail | multitasking | teamwork
+0.02060133630289532,data analysis | multitasking | teamwork
+0.036748329621380846,attention to detail | communication | multitasking
+0.024498886414253896,attention to detail | data analysis | multitasking
+0.03841870824053452,communication | data analysis | multitasking
+0.028953229398663696,communication | multitasking | problem solving
+0.022271714922048998,analytical skills | communication | multitasking
+0.021714922048997772,communication | multitasking | sql
+0.02505567928730512,attention to detail | multitasking | time management
+0.022271714922048998,data analysis | multitasking | time management
+0.036748329621380846,communication | multitasking | time management
+0.021158129175946547,communication | multitasking | project management
+0.07850779510022271,attention to detail | organizational skills
+0.04510022271714922,organizational skills | teamwork
+0.09242761692650334,communication | organizational skills
+0.04064587973273942,organizational skills | project management
+0.02951002227171492,data management | organizational skills
+0.04287305122494432,analytical skills | organizational skills
+0.02783964365256125,organizational skills | problem solving
+0.0467706013363029,organizational skills | time management
+0.05456570155902005,data analysis | organizational skills
+0.02338530066815145,organizational skills | problemsolving
+0.051224944320712694,attention to detail | communication | organizational skills
+0.034521158129175944,attention to detail | organizational skills | teamwork
+0.03173719376391982,communication | organizational skills | teamwork
+0.02060133630289532,organizational skills | teamwork | time management
+0.0200445434298441,data analysis | organizational skills | teamwork
+0.02783964365256125,communication | organizational skills | project management
+0.024498886414253896,attention to detail | organizational skills | project management
+0.021714922048997772,communication | data management | organizational skills
+0.03173719376391982,analytical skills | communication | organizational skills
+0.021714922048997772,analytical skills | attention to detail | organizational skills
+0.021158129175946547,communication | organizational skills | problem solving
+0.02839643652561247,communication | organizational skills | time management
+0.02783964365256125,attention to detail | organizational skills | time management
+0.021158129175946547,data analysis | organizational skills | time management
+0.03285077951002227,communication | data analysis | organizational skills
+0.02951002227171492,attention to detail | data analysis | organizational skills
+0.022271714922048998,communication | database management
+0.19265033407572382,communication | project management
+0.10077951002227171,attention to detail | project management
+0.09910913140311804,project management | teamwork
+0.10801781737193764,data analysis | project management
+0.07182628062360802,project management | time management
+0.08853006681514476,problem solving | project management
+0.08073496659242761,attention to detail | communication | project management
+0.04788418708240535,attention to detail | data analysis | project management
+0.08351893095768374,communication | project management | teamwork
+0.051224944320712694,attention to detail | project management | teamwork
+0.04732739420935412,data analysis | project management | teamwork
+0.08908685968819599,communication | data analysis | project management
+0.05679287305122494,communication | project management | time management
+0.031180400890868598,data analysis | project management | time management
+0.030066815144766147,project management | teamwork | time management
+0.03897550111358575,attention to detail | project management | time management
+0.031180400890868598,problem solving | project management | time management
+0.0757238307349666,communication | problem solving | project management
+0.04064587973273942,attention to detail | problem solving | project management
+0.044543429844097995,data analysis | problem solving | project management
+0.042316258351893093,problem solving | project management | teamwork
+0.06792873051224944,communication | problemsolving skills
+0.04844097995545657,attention to detail | problemsolving skills
+0.02505567928730512,problemsolving skills | teamwork
+0.02060133630289532,problemsolving skills | project management
+0.030623608017817373,data analysis | problemsolving skills
+0.05679287305122494,analytical skills | problemsolving skills
+0.035634743875278395,attention to detail | communication | problemsolving skills
+0.03229398663697105,analytical skills | attention to detail | problemsolving skills
+0.026169265033407572,communication | data analysis | problemsolving skills
+0.044543429844097995,analytical skills | communication | problemsolving skills
+0.036748329621380846,communication | quality control
+0.02951002227171492,attention to detail | quality control
+0.026169265033407572,quality control | teamwork
+0.026169265033407572,attention to detail | communication | quality control
+0.024498886414253896,communication | quality control | teamwork
+0.08853006681514476,communication | customer service
+0.053452115812917596,customer service | teamwork
+0.04175946547884187,customer service | problem solving
+0.036748329621380846,customer service | data analysis
+0.02505567928730512,customer service | leadership
+0.024498886414253896,customer service | problemsolving
+0.021158129175946547,customer service | project management
+0.052338530066815145,attention to detail | customer service
+0.04287305122494432,customer service | time management
+0.030623608017817373,customer service | data entry
+0.0200445434298441,customer service | organizational skills
+0.0200445434298441,analytical skills | customer service
+0.043429844097995544,communication | customer service | teamwork
+0.03229398663697105,communication | customer service | problem solving
+0.02839643652561247,communication | customer service | data analysis
+0.0200445434298441,communication | customer service | leadership
+0.02060133630289532,communication | customer service | problemsolving
+0.0334075723830735,attention to detail | communication | customer service
+0.024498886414253896,attention to detail | customer service | teamwork
+0.03229398663697105,communication | customer service | time management
+0.0200445434298441,customer service | teamwork | time management
+0.07293986636971046,bachelor's degree | communication
+0.04844097995545657,bachelor's degree | data analysis
+0.03285077951002227,bachelor's degree | teamwork
+0.02951002227171492,bachelor's degree | problem solving
+0.022271714922048998,bachelor's degree | data management
+0.02839643652561247,bachelor's degree | project management
+0.024498886414253896,bachelor's degree | time management
+0.030623608017817373,attention to detail | bachelor's degree
+0.023942093541202674,analytical skills | bachelor's degree
+0.04175946547884187,bachelor's degree | communication | data analysis
+0.02839643652561247,bachelor's degree | communication | teamwork
+0.026169265033407572,bachelor's degree | communication | problem solving
+0.024498886414253896,bachelor's degree | communication | project management
+0.021158129175946547,bachelor's degree | communication | time management
+0.02505567928730512,attention to detail | bachelor's degree | communication
+0.035634743875278395,communication | research
+0.028953229398663696,data analysis | research
+0.02060133630289532,research | teamwork
+0.022828507795100223,communication | data analysis | research
+0.022271714922048998,communication | sales
+0.13975501113585745,communication | data management
+0.0645879732739421,data management | teamwork
+0.053452115812917596,data management | project management
+0.12026726057906459,data analysis | data management
+0.07962138084632517,attention to detail | data management
+0.0556792873051225,data management | problem solving
+0.0378619153674833,analytical skills | data management
+0.04732739420935412,data management | time management
+0.0556792873051225,communication | data management | teamwork
+0.0467706013363029,data analysis | data management | teamwork
+0.03396436525612472,attention to detail | data management | teamwork
+0.04287305122494432,communication | data management | project management
+0.03285077951002227,data analysis | data management | project management
+0.02060133630289532,data management | problem solving | project management
+0.021714922048997772,attention to detail | data management | project management
+0.09187082405345212,communication | data analysis | data management
+0.06180400890868597,attention to detail | communication | data management
+0.051224944320712694,attention to detail | data analysis | data management
+0.05178173719376392,communication | data management | problem solving
+0.035634743875278395,data analysis | data management | problem solving
+0.026726057906458798,data management | problem solving | teamwork
+0.02505567928730512,attention to detail | data management | problem solving
+0.02505567928730512,analytical skills | data analysis | data management
+0.030623608017817373,analytical skills | communication | data management
+0.0378619153674833,communication | data management | time management
+0.03285077951002227,data analysis | data management | time management
+0.03173719376391982,attention to detail | data management | time management
+0.021158129175946547,data management | teamwork | time management
+0.05790645879732739,data analysis | microsoft office suite
+0.04175946547884187,microsoft office suite | problem solving
+0.04064587973273942,microsoft office suite | teamwork
+0.09465478841870824,communication | microsoft office suite
+0.052338530066815145,attention to detail | microsoft office suite
+0.027282850779510023,data management | microsoft office suite
+0.03507795100222717,microsoft office suite | time management
+0.03841870824053452,microsoft office suite | project management
+0.027282850779510023,analytical skills | microsoft office suite
+0.04788418708240535,communication | data analysis | microsoft office suite
+0.021158129175946547,data analysis | microsoft office suite | problem solving
+0.02060133630289532,attention to detail | microsoft office suite | problem solving
+0.036748329621380846,communication | microsoft office suite | problem solving
+0.02338530066815145,data analysis | microsoft office suite | teamwork
+0.0334075723830735,communication | microsoft office suite | teamwork
+0.022828507795100223,attention to detail | microsoft office suite | teamwork
+0.04064587973273942,attention to detail | communication | microsoft office suite
+0.022828507795100223,attention to detail | data analysis | microsoft office suite
+0.0200445434298441,communication | data management | microsoft office suite
+0.02839643652561247,communication | microsoft office suite | time management
+0.0334075723830735,communication | microsoft office suite | project management
+0.02060133630289532,data analysis | microsoft office suite | project management
+0.022828507795100223,analytical skills | communication | microsoft office suite
+0.02060133630289532,selfmotivation | teamwork
+0.03173719376391982,communication | selfmotivation
+0.023942093541202674,attention to detail | selfmotivation
+0.05178173719376392,communication | data analytics
+0.025612472160356347,data analytics | problem solving
+0.02951002227171492,data analytics | teamwork
+0.03285077951002227,attention to detail | data analytics
+0.026169265033407572,data analytics | project management
+0.022828507795100223,data analytics | time management
+0.024498886414253896,communication | data analytics | problem solving
+0.022828507795100223,communication | data analytics | teamwork
+0.02338530066815145,attention to detail | communication | data analytics
+0.0200445434298441,communication | independent work
+0.030066815144766147,communication | data modeling
+0.03507795100222717,communication | risk management
+0.0200445434298441,risk management | teamwork
+0.0200445434298441,project management | risk management
+0.02951002227171492,communication | regulatory compliance
+0.025612472160356347,communication | innovation
+0.02060133630289532,innovation | teamwork
+0.021158129175946547,attention to detail | data governance
+0.03507795100222717,communication | data governance
+0.022828507795100223,data analysis | data governance
+0.0200445434298441,attention to detail | communication | data governance
+0.021714922048997772,communication | data analysis | data governance
+0.07071269487750557,communication | troubleshooting
+0.03507795100222717,attention to detail | troubleshooting
+0.02783964365256125,problemsolving | troubleshooting
+0.022271714922048998,project management | troubleshooting
+0.021714922048997772,data analysis | troubleshooting
+0.044543429844097995,teamwork | troubleshooting
+0.027282850779510023,problem solving | troubleshooting
+0.024498886414253896,time management | troubleshooting
+0.030066815144766147,attention to detail | communication | troubleshooting
+0.024498886414253896,communication | problemsolving | troubleshooting
+0.0200445434298441,communication | data analysis | troubleshooting
+0.04064587973273942,communication | teamwork | troubleshooting
+0.02505567928730512,communication | problem solving | troubleshooting
+0.021158129175946547,communication | time management | troubleshooting
+0.0400890868596882,analytical thinking | communication
+0.02951002227171492,analytical thinking | data analysis
+0.026726057906458798,analytical thinking | attention to detail
+0.023942093541202674,analytical thinking | teamwork
+0.022271714922048998,analytical thinking | problem solving
+0.02505567928730512,analytical thinking | communication | data analysis
+0.022828507795100223,analytical thinking | attention to detail | communication
+0.022828507795100223,analytical thinking | communication | teamwork
+0.021158129175946547,analytical thinking | communication | problem solving
+0.03285077951002227,data analysis | data interpretation
+0.03229398663697105,communication | data interpretation
+0.023942093541202674,attention to detail | data interpretation
+0.023942093541202674,communication | data analysis | data interpretation
+0.0200445434298441,attention to detail | communication | data interpretation
+0.06792873051224944,communication | data entry
+0.06180400890868597,attention to detail | data entry
+0.02783964365256125,data entry | time management
+0.03953229398663697,data analysis | data entry
+0.03173719376391982,data entry | data management
+0.034521158129175944,data entry | teamwork
+0.021714922048997772,data entry | problem solving
+0.028953229398663696,attention to detail | communication | data entry
+0.02505567928730512,communication | data analysis | data entry
+0.02839643652561247,communication | data entry | teamwork
+0.031180400890868598,attention to detail | confidentiality
+0.031180400890868598,communication | confidentiality
+0.11859688195991092,collaboration | communication
+0.04175946547884187,collaboration | time management
+0.036191536748329624,collaboration | problemsolving
+0.031180400890868598,analytical skills | collaboration
+0.060690423162583516,attention to detail | collaboration
+0.05734966592427617,collaboration | problem solving
+0.0467706013363029,collaboration | project management
+0.060690423162583516,collaboration | teamwork
+0.0334075723830735,collaboration | leadership
+0.06347438752783964,collaboration | data analysis
+0.034521158129175944,collaboration | data management
+0.024498886414253896,collaboration | sql
+0.035634743875278395,collaboration | communication | time management
+0.02505567928730512,attention to detail | collaboration | time management
+0.022271714922048998,collaboration | teamwork | time management
+0.0334075723830735,collaboration | communication | problemsolving
+0.021158129175946547,attention to detail | collaboration | problemsolving
+0.024498886414253896,analytical skills | collaboration | communication
+0.05066815144766147,attention to detail | collaboration | communication
+0.0334075723830735,attention to detail | collaboration | data analysis
+0.02951002227171492,attention to detail | collaboration | teamwork
+0.05400890868596882,collaboration | communication | problem solving
+0.021714922048997772,attention to detail | collaboration | problem solving
+0.025612472160356347,collaboration | problem solving | teamwork
+0.026726057906458798,collaboration | data analysis | problem solving
+0.03897550111358575,collaboration | communication | project management
+0.021714922048997772,attention to detail | collaboration | project management
+0.02060133630289532,collaboration | problem solving | project management
+0.021714922048997772,collaboration | data analysis | project management
+0.0200445434298441,collaboration | project management | teamwork
+0.052338530066815145,collaboration | communication | teamwork
+0.02839643652561247,collaboration | data analysis | teamwork
+0.031180400890868598,collaboration | communication | leadership
+0.021158129175946547,collaboration | leadership | teamwork
+0.05623608017817372,collaboration | communication | data analysis
+0.027282850779510023,collaboration | communication | data management
+0.022271714922048998,collaboration | data analysis | data management
+0.021714922048997772,collaboration | communication | sql
+0.06403118040089087,communication | flexibility
+0.028953229398663696,flexibility | time management
+0.02060133630289532,flexibility | problemsolving
+0.04398663697104677,flexibility | teamwork
+0.042316258351893093,attention to detail | flexibility
+0.036191536748329624,adaptability | flexibility
+0.024498886414253896,flexibility | problem solving
+0.03229398663697105,data analysis | flexibility
+0.021158129175946547,flexibility | project management
+0.025612472160356347,communication | flexibility | time management
+0.04120267260579064,communication | flexibility | teamwork
+0.03507795100222717,attention to detail | communication | flexibility
+0.026169265033407572,attention to detail | flexibility | teamwork
+0.03173719376391982,adaptability | communication | flexibility
+0.02338530066815145,adaptability | attention to detail | flexibility
+0.021714922048997772,adaptability | flexibility | teamwork
+0.022271714922048998,communication | flexibility | problem solving
+0.02839643652561247,communication | data analysis | flexibility
+0.023942093541202674,attention to detail | data analysis | flexibility
+0.022271714922048998,data analysis | flexibility | teamwork
+0.04398663697104677,communication | organization
+0.028953229398663696,organization | time management
+0.024498886414253896,data analysis | organization
+0.021158129175946547,organization | problem solving
+0.02839643652561247,attention to detail | organization
+0.02505567928730512,organization | teamwork
+0.022828507795100223,communication | organization | time management
+0.021158129175946547,communication | data analysis | organization
+0.021714922048997772,communication | organization | teamwork
+0.031180400890868598,communication | data validation
+0.025612472160356347,data analysis | data validation
+0.0200445434298441,attention to detail | data validation
+0.024498886414253896,communication | data integration
+0.021158129175946547,communication | data extraction
+0.08741648106904232,adaptability | communication
+0.05512249443207127,adaptability | teamwork
+0.052338530066815145,adaptability | attention to detail
+0.04120267260579064,adaptability | problem solving
+0.028953229398663696,adaptability | leadership
+0.035634743875278395,adaptability | data analysis
+0.027282850779510023,adaptability | problemsolving
+0.0378619153674833,adaptability | time management
+0.028953229398663696,adaptability | project management
+0.022271714922048998,adaptability | data management
+0.021714922048997772,adaptability | collaboration
+0.026726057906458798,adaptability | analytical skills
+0.05178173719376392,adaptability | communication | teamwork
+0.0467706013363029,adaptability | attention to detail | communication
+0.030066815144766147,adaptability | attention to detail | teamwork
+0.0378619153674833,adaptability | communication | problem solving
+0.025612472160356347,adaptability | attention to detail | problem solving
+0.022271714922048998,adaptability | problem solving | teamwork
+0.02783964365256125,adaptability | communication | leadership
+0.02060133630289532,adaptability | leadership | teamwork
+0.03285077951002227,adaptability | communication | data analysis
+0.024498886414253896,adaptability | attention to detail | data analysis
+0.022828507795100223,adaptability | data analysis | teamwork
+0.026726057906458798,adaptability | communication | problemsolving
+0.0200445434298441,adaptability | problemsolving | teamwork
+0.034521158129175944,adaptability | communication | time management
+0.024498886414253896,adaptability | teamwork | time management
+0.02338530066815145,adaptability | attention to detail | time management
+0.027282850779510023,adaptability | communication | project management
+0.02060133630289532,adaptability | communication | data management
+0.02338530066815145,adaptability | analytical skills | communication
+0.035634743875278395,communication | data quality
+0.028953229398663696,data analysis | data quality
+0.024498886414253896,communication | data analysis | data quality
+0.035634743875278395,communication | process improvement
+0.0200445434298441,process improvement | project management
+0.022828507795100223,data analysis | process improvement
+0.02060133630289532,communication | data analysis | process improvement
+0.02338530066815145,business analysis | communication
+0.021714922048997772,change management | communication
+0.030066815144766147,attention to detail | written communication
+0.0200445434298441,time management | written communication
+0.03285077951002227,data analysis | written communication
+0.022828507795100223,project management | written communication
+0.02338530066815145,teamwork | written communication
+0.022271714922048998,analytical skills | written communication
+0.02060133630289532,organizational skills | written communication
+0.04955456570155902,verbal communication | written communication
+0.02338530066815145,attention to detail | verbal communication
+0.02505567928730512,data analysis | verbal communication
+0.021714922048997772,attention to detail | verbal communication | written communication
+0.023942093541202674,data analysis | verbal communication | written communication
+0.05623608017817372,communication | microsoft excel
+0.04287305122494432,data analysis | microsoft excel
+0.036191536748329624,attention to detail | microsoft excel
+0.022271714922048998,data entry | microsoft excel
+0.026726057906458798,microsoft excel | time management
+0.023942093541202674,analytical skills | microsoft excel
+0.024498886414253896,data management | microsoft excel
+0.027282850779510023,microsoft excel | teamwork
+0.021714922048997772,microsoft excel | problem solving
+0.03173719376391982,communication | data analysis | microsoft excel
+0.02338530066815145,attention to detail | communication | microsoft excel
+0.022271714922048998,communication | microsoft excel | teamwork
+0.04621380846325167,data analysis | data collection
+0.04175946547884187,communication | data collection
+0.02060133630289532,attention to detail | data collection
+0.022828507795100223,data collection | data management
+0.034521158129175944,communication | data analysis | data collection
+0.0378619153674833,data analysis | data reporting
+0.0334075723830735,communication | data reporting
+0.0200445434298441,data reporting | data visualization
+0.0200445434298441,data management | data reporting
+0.027282850779510023,communication | data analysis | data reporting
+0.03396436525612472,microsoft excel | microsoft word
+0.023942093541202674,communication | microsoft word
+0.02060133630289532,communication | microsoft excel | microsoft word
+0.023942093541202674,data analysis | data mining
+0.02839643652561247,communication | data mining
+0.021158129175946547,communication | data analysis | data mining
+0.025612472160356347,communication | data warehousing
+0.03229398663697105,communication | machine learning
+0.036191536748329624,excel | powerpoint
+0.030623608017817373,communication | powerpoint
+0.02338530066815145,data analysis | powerpoint
+0.022828507795100223,attention to detail | powerpoint
+0.023942093541202674,communication | excel | powerpoint
+0.0200445434298441,communication | data analysis | powerpoint
+0.02505567928730512,excel | word
+0.021158129175946547,communication | word
+0.02338530066815145,communication | sap
+0.025612472160356347,data analysis | statistical analysis
+0.0200445434298441,attention to detail | statistical analysis
+0.03285077951002227,communication | statistical analysis
+0.022271714922048998,communication | data analysis | statistical analysis
+0.02060133630289532,communication | team leadership
+0.022828507795100223,communication | data processing
+0.0200445434298441,data analysis | report writing
+0.021158129175946547,communication | report writing
+0.02505567928730512,communication | computer science
+0.021158129175946547,communication | statistics
+0.024498886414253896,communication | technical writing
+0.0200445434298441,communication | data accuracy
+0.021714922048997772,communication | negotiation

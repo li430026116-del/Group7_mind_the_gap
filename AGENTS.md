@@ -5,8 +5,8 @@ STAT 4073 Data Mining Project 2：数据岗位技能挖掘与课表覆盖度。
 
 ## 环境
 
-- 本机：Windows，Python 3.12.7，项目根目录下的 `.venv`。
-- 基础依赖：`requirements.txt`；Bonus 额外依赖：`requirements-bonus.txt`。
+- CPU 提交流程：Python 3.11，独立环境 `.venv-reproduce`，命令见根目录 README。
+- 基础依赖：`requirements.txt` 与 `requirements-lock.txt`；可选原 GPU 环境：`requirements-embedding.txt`。
 - 云端沙箱可能无法下载 Hugging Face 模型。测试必须能离线运行，不得依赖网络。
 
 ## 目录约定
@@ -52,7 +52,7 @@ STAT 4073 Data Mining Project 2：数据岗位技能挖掘与课表覆盖度。
 - 每个模块能从命令行运行：`python -m part04_bonus.<模块名>.run`，路径和参数用 argparse 传入。
 - 用 `pathlib` 基于仓库根目录拼路径，不写绝对路径。
 - 关键步骤写中文注释，函数写 docstring。
-- 不提交模型权重、缓存和 API 密钥。密钥从环境变量或 `.env` 读取。
+- 不提交模型权重和 API 密钥。用户明确要求的离线结果/嵌入缓存只发布到 `cache/qwen/`，必须有 SHA256 清单；其他临时缓存不提交。密钥从环境变量或 `.env` 读取。
 - 每个输出 CSV 配一份简短的 markdown 报告，写清分母和口径。
 - 测试命令：`python -m pytest -q`，必须离线、两分钟内跑完，用真实数据的小子集。
 

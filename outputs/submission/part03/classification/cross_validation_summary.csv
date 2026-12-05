@@ -1,0 +1,10 @@
+model,params,mean,std
+DecisionTree,"{""max_depth"": 10, ""min_samples_leaf"": 5}",0.6236030135263505,0.023294902621800624
+DecisionTree,"{""max_depth"": 20, ""min_samples_leaf"": 5}",0.6113777718155817,0.01652859319505233
+DecisionTree,"{""max_depth"": null, ""min_samples_leaf"": 5}",0.6129538825838595,0.013253239468933052
+KNN,"{""n_neighbors"": 15, ""weights"": ""distance""}",0.6898908156421952,0.030346092347475137
+KNN,"{""n_neighbors"": 31, ""weights"": ""distance""}",0.674735677025546,0.03194592599448887
+KNN,"{""n_neighbors"": 5, ""weights"": ""distance""}",0.6938725371889255,0.014558890199720844
+MultinomialNB,"{""alpha"": 0.1}",0.6770602615289018,0.026824847349356848
+MultinomialNB,"{""alpha"": 10}",0.549421518860698,0.01107830845927062
+MultinomialNB,"{""alpha"": 1}",0.6530353108925001,0.025333464354613273

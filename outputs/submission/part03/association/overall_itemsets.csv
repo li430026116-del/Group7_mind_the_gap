@@ -1,0 +1,1383 @@
+support,itemsets
+0.38937111038322963,python
+0.37012774320340647,sql
+0.3418768424500491,communication
+0.2642482803799541,data analysis
+0.215525712414019,machine learning
+0.18563707828365542,data visualization
+0.14043563707828366,project management
+0.14035375040943335,aws
+0.13904356370782836,data engineering
+0.13683262364886997,tableau
+0.1356043236161153,data science
+0.12512283000327545,r
+0.12266622993776613,data modeling
+0.11930887651490338,data management
+0.11611529642974124,java
+0.11488699639698657,power bi
+0.11423190304618408,problem solving
+0.11308548968227973,data analytics
+0.11275794300687848,data warehousing
+0.11226662299377661,spark
+0.10014739600393056,teamwork
+0.09867343596462495,analytical skills
+0.09523419587291189,data governance
+0.09097608909269571,cloud computing
+0.08811005568293481,attention to detail
+0.08778250900753358,collaboration
+0.08761873566983296,computer science
+0.0858172289551261,hadoop
+0.08524402227317393,snowflake
+0.08450704225352113,scala
+0.08221421552571241,business intelligence
+0.08098591549295775,problemsolving
+0.08082214215525713,data mining
+0.0806583688175565,statistics
+0.0777104487389453,agile
+0.0755813953488372,bachelor's degree
+0.07492630199803473,data quality
+0.07377988863413036,azure
+0.07271536193907632,leadership
+0.07050442188011792,data integration
+0.07001310186701605,etl
+0.06649197510645267,reporting
+0.0623157549950868,excel
+0.06223386832623649,data pipelines
+0.05977726826072716,nosql
+0.05961349492302653,data architecture
+0.05854896822797249,kafka
+0.05854896822797249,troubleshooting
+0.05510972813625942,tensorflow
+0.05478218146085817,data security
+0.05379954143465444,artificial intelligence
+0.05322633475270226,software development
+0.05298067474615133,time management
+0.051342941369145106,big data
+0.050360301342941366,hive
+0.049459547985587944,deep learning
+0.049459547985587944,natural language processing
+0.04905011464133639,pytorch
+0.04896822797248608,engineering
+0.048640681297084834,statistical analysis
+0.04602030789387488,kubernetes
+0.04536521454307239,interpersonal skills
+0.043236161152964296,linux
+0.042826727808712745,mysql
+0.04258106780216181,redshift
+0.04258106780216181,software engineering
+0.041925974451359316,critical thinking
+0.04135276776940714,docker
+0.040697674418604654,databricks
+0.039796921061251225,organizational skills
+0.03971503439240092,jira
+0.03914182771044874,devops
+0.037667867671143135,oracle
+0.037340320995741895,problemsolving skills
+0.03619390763183754,presentation skills
+0.03496560759908287,analytics
+0.03496560759908287,gcp
+0.034801834261382246,data integrity
+0.03455617425483131,git
+0.03422862757943007,agile development
+0.033901080904028824,data transformation
+0.03381919423517851,airflow
+0.0337373075663282,microsoft office suite
+0.03365542089747789,sql server
+0.03357353422862758,customer service
+0.033409760890926954,data collection
+0.03324598755322634,sas
+0.033082214215525714,documentation
+0.03283655420897478,mathematics
+0.03283655420897478,mentoring
+0.03283655420897478,written communication
+0.031362594169669175,data manipulation
+0.030953160825417624,automation
+0.030461840812315753,risk management
+0.029970520799213887,data processing
+0.02988863413036358,cassandra
+0.029806747461513267,emr
+0.029151654110710776,multitasking
+0.028987880773010153,data interpretation
+0.028824107435309533,databases
+0.028250900753357355,pyspark
+0.02808712741565673,data extraction
+0.027595807402554864,quality control
+0.02743203406485424,research
+0.02718637405830331,microsoft office
+0.027104487389452998,statistical modeling
+0.026940714051752374,adaptability
+0.026940714051752374,data reporting
+0.026858827382902063,a/b testing
+0.026858827382902063,flexibility
+0.026695054045201443,c++
+0.026695054045201443,data entry
+0.026285620700949884,business analysis
+0.02587618735669833,microsoft excel
+0.02530298067474615,relational databases
+0.02513920733704553,data cleansing
+0.02505732066819522,apache spark
+0.024975433999344907,unix/linux
+0.024811660661644284,verbal communication
+0.02464788732394366,scrum
+0.023992793973141174,data privacy
+0.023992793973141174,mongodb
+0.023910907304290862,master's degree
+0.023583360628889615,mapreduce
+0.023501473960039307,data validation
+0.023501473960039307,pandas
+0.023419587291188995,microsoft azure
+0.02317392728463806,ci/cd
+0.02309204061578775,data migration
+0.022764493940386505,database design
+0.022764493940386505,prioritization
+0.02243694726498526,s3
+0.02235506059613495,compliance
+0.022273173927284638,google cloud
+0.022273173927284638,scikitlearn
+0.022191287258434327,stakeholder management
+0.021863740583033083,change management
+0.02169996724533246,programming
+0.02169996724533246,team leadership
+0.021618080576482148,data structures
+0.021536193907631836,monitoring
+0.02112676056338028,gurobi
+0.02104487389452997,database administration
+0.020962987225679658,data warehouse
+0.02088110055682935,distributed systems
+0.020799213887979038,quality assurance
+0.020635440550278415,shell scripting
+0.02022600720602686,training
+0.020144120537176548,analytical thinking
+0.020144120537176548,testing
+0.2469701932525385,python | sql
+0.12643301670488044,communication | python
+0.11308548968227973,data analysis | python
+0.16614805109728137,machine learning | python
+0.11243039633147724,data visualization | python
+0.04331804782181461,project management | python
+0.10620700949885359,aws | python
+0.09032099574189321,data engineering | python
+0.09130363576809696,python | tableau
+0.0967900425810678,data science | python
+0.11767114313789714,python | r
+0.06329839502129053,data modeling | python
+0.041598427775958076,data management | python
+0.10072060268588273,java | python
+0.06338028169014084,power bi | python
+0.04053390108090403,problem solving | python
+0.056256141500163774,data analytics | python
+0.06632820176875205,data warehousing | python
+0.09981984932852932,python | spark
+0.03463806092368162,python | teamwork
+0.03643956763838847,analytical skills | python
+0.0395512610547003,data governance | python
+0.06313462168358991,cloud computing | python
+0.02235506059613495,attention to detail | python
+0.03807730101539469,collaboration | python
+0.0454471012119227,computer science | python
+0.07214215525712414,hadoop | python
+0.06264330167048804,python | snowflake
+0.07590894202423845,python | scala
+0.043973141172617095,business intelligence | python
+0.032263347527022604,problemsolving | python
+0.0498689813298395,data mining | python
+0.05609236816246315,python | statistics
+0.05199803471994759,agile | python
+0.026858827382902063,bachelor's degree | python
+0.03242712086472322,data quality | python
+0.053717654765804125,azure | python
+0.024729773992793972,leadership | python
+0.030871274156567312,data integration | python
+0.03987880773010154,etl | python
+0.021618080576482148,python | reporting
+0.04642974123812643,data pipelines | python
+0.04855879462823452,nosql | python
+0.026121847363249264,data architecture | python
+0.05019652800524075,kafka | python
+0.04962332132328857,python | tensorflow
+0.023255813953488372,data security | python
+0.035538814281035044,artificial intelligence | python
+0.026695054045201443,python | software development
+0.03635768096953816,big data | python
+0.044464461185718965,hive | python
+0.033491647559777266,deep learning | python
+0.03209957418932198,natural language processing | python
+0.043154274484113984,python | pytorch
+0.02047166721257779,engineering | python
+0.02735014739600393,python | statistical analysis
+0.03627579430068785,kubernetes | python
+0.026285620700949884,linux | python
+0.03422862757943007,mysql | python
+0.03750409433344252,python | redshift
+0.02530298067474615,python | software engineering
+0.0337373075663282,docker | python
+0.03013429413691451,databricks | python
+0.02587618735669833,devops | python
+0.02661316737635113,gcp | python
+0.026121847363249264,git | python
+0.023665247297739927,agile development | python
+0.02743203406485424,airflow | python
+0.02260072060268588,python | sas
+0.020389780543727483,mathematics | python
+0.02022600720602686,data manipulation | python
+0.02735014739600393,cassandra | python
+0.026940714051752374,emr | python
+0.02448411398624304,pyspark | python
+0.02235506059613495,python | statistical modeling
+0.024074680641991485,c++ | python
+0.023665247297739927,python | unix/linux
+0.02251883393383557,mapreduce | python
+0.022109400589584015,pandas | python
+0.021208647232230593,python | scikitlearn
+0.02104487389452997,gurobi | python
+0.1356862102849656,communication | sql
+0.13675073698001966,data analysis | sql
+0.10792662954471012,machine learning | sql
+0.12667867671143138,data visualization | sql
+0.05314444808385195,project management | sql
+0.07328856862102849,aws | sql
+0.07902063544055028,data engineering | sql
+0.1056338028169014,sql | tableau
+0.07762856207009498,data science | sql
+0.09834588928922372,r | sql
+0.07730101539469375,data modeling | sql
+0.049541434654438256,data management | sql
+0.0667376351130036,java | sql
+0.07902063544055028,power bi | sql
+0.049459547985587944,problem solving | sql
+0.06460858172289552,data analytics | sql
+0.07377988863413036,data warehousing | sql
+0.07165083524402227,spark | sql
+0.038159187684245005,sql | teamwork
+0.04716672125777923,analytical skills | sql
+0.05486406812970848,data governance | sql
+0.047084834588928925,cloud computing | sql
+0.029233540779561088,attention to detail | sql
+0.0359482476252866,collaboration | sql
+0.04012446773665247,computer science | sql
+0.05887651490337373,hadoop | sql
+0.053390108090402885,snowflake | sql
+0.05052407468064199,scala | sql
+0.05813953488372093,business intelligence | sql
+0.03218146085817229,problemsolving | sql
+0.05666557484441533,data mining | sql
+0.052079921388797905,sql | statistics
+0.04536521454307239,agile | sql
+0.023992793973141174,bachelor's degree | sql
+0.042826727808712745,data quality | sql
+0.038978054372748115,azure | sql
+0.02505732066819522,leadership | sql
+0.04135276776940714,data integration | sql
+0.04896822797248608,etl | sql
+0.031198820831968555,reporting | sql
+0.03144448083851949,excel | sql
+0.03414674091057976,data pipelines | sql
+0.04430068784801834,nosql | sql
+0.033082214215525714,data architecture | sql
+0.03586636095643629,kafka | sql
+0.030953160825417624,data security | sql
+0.02800524074680642,artificial intelligence | sql
+0.03218146085817229,big data | sql
+0.032672780871274155,hive | sql
+0.026367507369800196,sql | statistical analysis
+0.022846380609236817,linux | sql
+0.024811660661644284,mysql | sql
+0.025630527350147397,redshift | sql
+0.02088110055682935,critical thinking | sql
+0.02260072060268588,databricks | sql
+0.02104487389452997,devops | sql
+0.02235506059613495,oracle | sql
+0.021945627251883395,analytics | sql
+0.020635440550278415,git | sql
+0.021208647232230593,agile development | sql
+0.02243694726498526,data transformation | sql
+0.020962987225679658,airflow | sql
+0.024156567310841794,sas | sql
+0.020717327219128726,pyspark | sql
+0.12659679004258106,communication | data analysis
+0.07287913527677695,communication | machine learning
+0.08729118899443171,communication | data visualization
+0.08426138224697019,communication | project management
+0.037340320995741895,aws | communication
+0.039469374385849985,communication | data engineering
+0.05723878152636751,communication | tableau
+0.052489354733049456,communication | data science
+0.05445463478545693,communication | r
+0.04716672125777923,communication | data modeling
+0.0535538814281035,communication | data management
+0.02382902063544055,communication | java
+0.048231247952833275,communication | power bi
+0.08909269570913855,communication | problem solving
+0.04225352112676056,communication | data analytics
+0.04118899443170652,communication | data warehousing
+0.024074680641991485,communication | spark
+0.08344251555846709,communication | teamwork
+0.06591876842450049,analytical skills | communication
+0.03987880773010154,communication | data governance
+0.02988863413036358,cloud computing | communication
+0.06313462168358991,attention to detail | communication
+0.06477235506059613,collaboration | communication
+0.02947920078611202,communication | computer science
+0.038159187684245005,business intelligence | communication
+0.06190632165083525,communication | problemsolving
+0.03250900753357353,communication | data mining
+0.03537504094333443,communication | statistics
+0.02104487389452997,agile | communication
+0.03242712086472322,bachelor's degree | communication
+0.030953160825417624,communication | data quality
+0.02440222731739273,azure | communication
+0.053717654765804125,communication | leadership
+0.02956108745496233,communication | data integration
+0.02088110055682935,communication | etl
+0.03455617425483131,communication | reporting
+0.029397314117261708,communication | excel
+0.020635440550278415,communication | data pipelines
+0.02874222076645922,communication | troubleshooting
+0.022027513920733703,communication | data security
+0.02047166721257779,communication | software development
+0.039387487716999674,communication | time management
+0.021945627251883395,communication | statistical analysis
+0.030298067474615133,communication | interpersonal skills
+0.030543727481166065,communication | critical thinking
+0.024975433999344907,communication | organizational skills
+0.02726826072715362,communication | problemsolving skills
+0.02505732066819522,communication | presentation skills
+0.022191287258434327,adaptability | communication
+0.060022928267278085,data analysis | machine learning
+0.1099737962659679,data analysis | data visualization
+0.052079921388797905,data analysis | project management
+0.02317392728463806,aws | data analysis
+0.025548640681297086,data analysis | data engineering
+0.07075008188666886,data analysis | tableau
+0.04634785456927612,data analysis | data science
+0.06469046839174582,data analysis | r
+0.044464461185718965,data analysis | data modeling
+0.0608417949557812,data analysis | data management
+0.05822142155257124,data analysis | power bi
+0.047903701277432036,data analysis | problem solving
+0.022273173927284638,data analysis | data analytics
+0.03709466098919096,data analysis | data warehousing
+0.04086144775630527,data analysis | teamwork
+0.03922371437929905,analytical skills | data analysis
+0.034801834261382246,data analysis | data governance
+0.036030134294136915,attention to detail | data analysis
+0.03250900753357353,collaboration | data analysis
+0.024320340648542417,computer science | data analysis
+0.04208974778905994,business intelligence | data analysis
+0.029151654110710776,data analysis | problemsolving
+0.04634785456927612,data analysis | data mining
+0.04274484113986243,data analysis | statistics
+0.024566000655093352,bachelor's degree | data analysis
+0.033164100884376026,data analysis | data quality
+0.021863740583033083,data analysis | leadership
+0.028578447428758598,data analysis | data integration
+0.03774975433999345,data analysis | reporting
+0.0337373075663282,data analysis | excel
+0.020062233868326236,data analysis | data security
+0.02587618735669833,data analysis | statistical analysis
+0.02022600720602686,critical thinking | data analysis
+0.02243694726498526,data analysis | data collection
+0.022682607271536193,data analysis | data interpretation
+0.0667376351130036,data visualization | machine learning
+0.02505732066819522,machine learning | project management
+0.05609236816246315,aws | machine learning
+0.04749426793318048,data engineering | machine learning
+0.040779561087454966,machine learning | tableau
+0.07811988208319685,data science | machine learning
+0.05723878152636751,machine learning | r
+0.03291844087782509,data modeling | machine learning
+0.05298067474615133,java | machine learning
+0.025712414018997706,machine learning | power bi
+0.025548640681297086,machine learning | problem solving
+0.037340320995741895,data analytics | machine learning
+0.037340320995741895,data warehousing | machine learning
+0.053308221421552573,machine learning | spark
+0.024729773992793972,data governance | machine learning
+0.04716672125777923,cloud computing | machine learning
+0.02251883393383557,collaboration | machine learning
+0.027923354077956108,computer science | machine learning
+0.04118899443170652,hadoop | machine learning
+0.026695054045201443,machine learning | snowflake
+0.039387487716999674,machine learning | scala
+0.02808712741565673,business intelligence | machine learning
+0.04307238781526367,data mining | machine learning
+0.041516541107107764,machine learning | statistics
+0.02800524074680642,agile | machine learning
+0.030298067474615133,azure | machine learning
+0.02382902063544055,data pipelines | machine learning
+0.024975433999344907,machine learning | nosql
+0.02178185391418277,kafka | machine learning
+0.044464461185718965,machine learning | tensorflow
+0.0498689813298395,artificial intelligence | machine learning
+0.023255813953488372,machine learning | software development
+0.02726826072715362,big data | machine learning
+0.02309204061578775,hive | machine learning
+0.03635768096953816,deep learning | machine learning
+0.036112020962987226,machine learning | natural language processing
+0.03840484769079594,machine learning | pytorch
+0.03783164100884376,data visualization | project management
+0.022764493940386505,aws | data visualization
+0.027841467409105796,data engineering | data visualization
+0.08221421552571241,data visualization | tableau
+0.05117916803144448,data science | data visualization
+0.07091385522436948,data visualization | r
+0.04053390108090403,data modeling | data visualization
+0.043236161152964296,data management | data visualization
+0.05985915492957746,data visualization | power bi
+0.03381919423517851,data visualization | problem solving
+0.04831313462168359,data analytics | data visualization
+0.03832296102194563,data visualization | data warehousing
+0.023665247297739927,data visualization | spark
+0.025548640681297086,data visualization | teamwork
+0.03021618080576482,analytical skills | data visualization
+0.034474287585981,data governance | data visualization
+0.024975433999344907,cloud computing | data visualization
+0.02235506059613495,attention to detail | data visualization
+0.024729773992793972,collaboration | data visualization
+0.02047166721257779,data visualization | hadoop
+0.04806747461513266,business intelligence | data visualization
+0.02022600720602686,data visualization | problemsolving
+0.05527350147396004,data mining | data visualization
+0.03676711431378971,data visualization | statistics
+0.027022600720602686,data quality | data visualization
+0.027677694071405176,data integration | data visualization
+0.025548640681297086,data visualization | reporting
+0.022027513920733703,data visualization | excel
+0.021208647232230593,data security | data visualization
+0.021863740583033083,artificial intelligence | data visualization
+0.03013429413691451,data visualization | statistical analysis
+0.022846380609236817,project management | tableau
+0.025548640681297086,project management | r
+0.024566000655093352,data management | project management
+0.028824107435309533,problem solving | project management
+0.02235506059613495,data analytics | project management
+0.024811660661644284,project management | teamwork
+0.024074680641991485,analytical skills | project management
+0.02243694726498526,attention to detail | project management
+0.024320340648542417,leadership | project management
+0.04094333442515558,aws | data engineering
+0.02178185391418277,aws | tableau
+0.02178185391418277,aws | data science
+0.023337700622338683,aws | data modeling
+0.04806747461513266,aws | java
+0.03357353422862758,aws | data warehousing
+0.051261054700294795,aws | spark
+0.045283327874222075,aws | cloud computing
+0.038650507697346875,aws | hadoop
+0.03930560104814936,aws | snowflake
+0.041844087782509004,aws | scala
+0.033409760890926954,agile | aws
+0.05257124140189977,aws | azure
+0.021372420569931216,aws | data pipelines
+0.03250900753357353,aws | nosql
+0.0315263675073698,aws | kafka
+0.025712414018997706,aws | hive
+0.024975433999344907,aws | mysql
+0.027923354077956108,aws | redshift
+0.02735014739600393,aws | gcp
+0.020389780543727483,aws | emr
+0.020717327219128726,aws | google cloud
+0.03242712086472322,data engineering | data science
+0.033164100884376026,data engineering | data modeling
+0.034801834261382246,data engineering | java
+0.025630527350147397,data analytics | data engineering
+0.038978054372748115,data engineering | data warehousing
+0.04307238781526367,data engineering | spark
+0.024156567310841794,data engineering | data governance
+0.029642974123812643,cloud computing | data engineering
+0.028332787422207666,data engineering | hadoop
+0.03193580085162136,data engineering | snowflake
+0.034801834261382246,data engineering | scala
+0.02022600720602686,agile | data engineering
+0.022191287258434327,azure | data engineering
+0.025548640681297086,data engineering | etl
+0.031853914182771045,data engineering | data pipelines
+0.020717327219128726,data engineering | nosql
+0.02317392728463806,data architecture | data engineering
+0.024320340648542417,data engineering | kafka
+0.035211267605633804,data science | tableau
+0.05813953488372093,r | tableau
+0.02530298067474615,data modeling | tableau
+0.026695054045201443,data management | tableau
+0.06911234850966262,power bi | tableau
+0.02047166721257779,problem solving | tableau
+0.034719947592531934,data analytics | tableau
+0.02743203406485424,data warehousing | tableau
+0.02169996724533246,data governance | tableau
+0.03324598755322634,business intelligence | tableau
+0.032590894202423844,data mining | tableau
+0.027104487389452998,statistics | tableau
+0.022191287258434327,excel | tableau
+0.04683917458237799,data science | r
+0.02030789387487717,data modeling | data science
+0.02235506059613495,data science | java
+0.020553553881428103,data science | power bi
+0.02988863413036358,data analytics | data science
+0.02735014739600393,data science | spark
+0.025384867343596462,computer science | data science
+0.023501473960039307,business intelligence | data science
+0.028250900753357355,data mining | data science
+0.03996069439895185,data science | statistics
+0.022109400589584015,artificial intelligence | data science
+0.022273173927284638,data modeling | r
+0.02374713396659024,data management | r
+0.038159187684245005,power bi | r
+0.024566000655093352,data analytics | r
+0.020144120537176548,r | spark
+0.023337700622338683,business intelligence | r
+0.03242712086472322,data mining | r
+0.03496560759908287,r | statistics
+0.02088110055682935,r | statistical analysis
+0.02104487389452997,r | sas
+0.02178185391418277,data management | data modeling
+0.02587618735669833,data modeling | power bi
+0.025548640681297086,data analytics | data modeling
+0.04487389452997052,data modeling | data warehousing
+0.035293154274484116,data governance | data modeling
+0.024893547330494595,business intelligence | data modeling
+0.02243694726498526,data mining | data modeling
+0.026449394038650507,data modeling | data quality
+0.031853914182771045,data integration | data modeling
+0.023583360628889615,data modeling | etl
+0.024975433999344907,data architecture | data modeling
+0.020799213887979038,data modeling | data security
+0.02448411398624304,data management | power bi
+0.02382902063544055,data analytics | data management
+0.021372420569931216,data management | data warehousing
+0.033164100884376026,data governance | data management
+0.02104487389452997,business intelligence | data management
+0.02530298067474615,data management | data quality
+0.021372420569931216,data integration | data management
+0.0293154274484114,data warehousing | java
+0.0586308548968228,java | spark
+0.03357353422862758,cloud computing | java
+0.047412381264330165,hadoop | java
+0.03218146085817229,java | snowflake
+0.06059613494923027,java | scala
+0.026121847363249264,agile | java
+0.02022600720602686,azure | java
+0.030625614150016377,java | nosql
+0.03324598755322634,java | kafka
+0.030298067474615133,hive | java
+0.025384867343596462,java | mysql
+0.026367507369800196,java | redshift
+0.02317392728463806,cassandra | java
+0.022109400589584015,emr | java
+0.020717327219128726,java | unix/linux
+0.028169014084507043,data analytics | power bi
+0.027022600720602686,data warehousing | power bi
+0.02301015394693744,data governance | power bi
+0.02735014739600393,business intelligence | power bi
+0.02317392728463806,data mining | power bi
+0.03676711431378971,problem solving | teamwork
+0.021536193907631836,analytical skills | problem solving
+0.027022600720602686,attention to detail | problem solving
+0.025630527350147397,collaboration | problem solving
+0.023583360628889615,leadership | problem solving
+0.026285620700949884,data analytics | data warehousing
+0.026858827382902063,data analytics | data governance
+0.025794300687848017,business intelligence | data analytics
+0.023419587291188995,data analytics | data mining
+0.032590894202423844,data warehousing | spark
+0.032590894202423844,data governance | data warehousing
+0.03193580085162136,cloud computing | data warehousing
+0.030379954143465445,data warehousing | hadoop
+0.03070750081886669,data warehousing | snowflake
+0.026449394038650507,data warehousing | scala
+0.029397314117261708,business intelligence | data warehousing
+0.02718637405830331,data mining | data warehousing
+0.02317392728463806,data quality | data warehousing
+0.028169014084507043,data integration | data warehousing
+0.02374713396659024,data warehousing | etl
+0.022846380609236817,data warehousing | nosql
+0.020962987225679658,data warehousing | kafka
+0.021290533901080905,data security | data warehousing
+0.03422862757943007,cloud computing | spark
+0.06681952178185391,hadoop | spark
+0.03791352767769407,snowflake | spark
+0.05674746151326564,scala | spark
+0.028496560759908286,agile | spark
+0.02178185391418277,azure | spark
+0.021290533901080905,data pipelines | spark
+0.034392400917130694,nosql | spark
+0.04389125450376679,kafka | spark
+0.020799213887979038,big data | spark
+0.041025221094005894,hive | spark
+0.025794300687848017,mysql | spark
+0.02800524074680642,redshift | spark
+0.024893547330494595,cassandra | spark
+0.02505732066819522,emr | spark
+0.020144120537176548,spark | unix/linux
+0.022027513920733703,mapreduce | spark
+0.02047166721257779,gurobi | spark
+0.032590894202423844,attention to detail | teamwork
+0.02653128070750082,problemsolving | teamwork
+0.022191287258434327,leadership | teamwork
+0.024566000655093352,analytical skills | attention to detail
+0.02309204061578775,analytical skills | problemsolving skills
+0.026203734032099576,business intelligence | data governance
+0.02104487389452997,data governance | data mining
+0.036521454307238785,data governance | data quality
+0.031035047494267932,data governance | data integration
+0.025466754012446774,data architecture | data governance
+0.031198820831968555,data governance | data security
+0.026285620700949884,cloud computing | hadoop
+0.02317392728463806,cloud computing | snowflake
+0.025548640681297086,cloud computing | scala
+0.02309204061578775,agile | cloud computing
+0.021618080576482148,azure | cloud computing
+0.02301015394693744,cloud computing | nosql
+0.02112676056338028,big data | cloud computing
+0.02030789387487717,attention to detail | time management
+0.02661316737635113,computer science | statistics
+0.02251883393383557,computer science | engineering
+0.03128070750081886,hadoop | snowflake
+0.04675728791352768,hadoop | scala
+0.022273173927284638,agile | hadoop
+0.03365542089747789,hadoop | nosql
+0.036930887651490336,hadoop | kafka
+0.040206354405502784,hadoop | hive
+0.02595807402554864,hadoop | mysql
+0.026449394038650507,hadoop | redshift
+0.024893547330494595,cassandra | hadoop
+0.022846380609236817,emr | hadoop
+0.022191287258434327,hadoop | mapreduce
+0.02047166721257779,gurobi | hadoop
+0.03128070750081886,scala | snowflake
+0.020962987225679658,agile | snowflake
+0.02292826727808713,nosql | snowflake
+0.03283655420897478,kafka | snowflake
+0.02530298067474615,hive | snowflake
+0.024238453979692105,mysql | snowflake
+0.031853914182771045,redshift | snowflake
+0.021863740583033083,cassandra | snowflake
+0.02243694726498526,emr | snowflake
+0.023665247297739927,agile | scala
+0.026449394038650507,nosql | scala
+0.03357353422862758,kafka | scala
+0.032263347527022604,hive | scala
+0.023419587291188995,mysql | scala
+0.027022600720602686,redshift | scala
+0.022027513920733703,cassandra | scala
+0.02251883393383557,emr | scala
+0.021454307238781525,scala | unix/linux
+0.02718637405830331,business intelligence | data mining
+0.024156567310841794,mathematics | statistics
+0.023501473960039307,data integration | data quality
+0.023992793973141174,azure | gcp
+0.023255813953488372,kafka | nosql
+0.02309204061578775,hive | nosql
+0.02956108745496233,hive | kafka
+0.023583360628889615,kafka | mysql
+0.024238453979692105,kafka | redshift
+0.022191287258434327,cassandra | kafka
+0.02251883393383557,emr | kafka
+0.020144120537176548,gurobi | kafka
+0.021290533901080905,deep learning | tensorflow
+0.04307238781526367,pytorch | tensorflow
+0.023665247297739927,hive | mysql
+0.02382902063544055,hive | redshift
+0.022109400589584015,cassandra | hive
+0.022027513920733703,emr | hive
+0.022027513920733703,hive | mapreduce
+0.02022600720602686,gurobi | hive
+0.024320340648542417,deep learning | natural language processing
+0.03283655420897478,docker | kubernetes
+0.022846380609236817,mysql | redshift
+0.02112676056338028,emr | mysql
+0.02047166721257779,gurobi | mysql
+0.02022600720602686,cassandra | redshift
+0.02292826727808713,emr | redshift
+0.02243694726498526,verbal communication | written communication
+0.088683262364887,communication | python | sql
+0.08614477563052735,data analysis | python | sql
+0.09572551588601376,machine learning | python | sql
+0.09376023583360629,data visualization | python | sql
+0.033409760890926954,project management | python | sql
+0.06313462168358991,aws | python | sql
+0.0644448083851949,data engineering | python | sql
+0.0784474287585981,python | sql | tableau
+0.06681952178185391,data science | python | sql
+0.0945791025221094,python | r | sql
+0.04962332132328857,data modeling | python | sql
+0.03160825417622011,data management | python | sql
+0.05740255486406813,java | python | sql
+0.054127088110055684,power bi | python | sql
+0.031198820831968555,problem solving | python | sql
+0.044955781198820835,data analytics | python | sql
+0.05109728136259417,data warehousing | python | sql
+0.06575499508679987,python | spark | sql
+0.025466754012446774,python | sql | teamwork
+0.028578447428758598,analytical skills | python | sql
+0.033491647559777266,data governance | python | sql
+0.03922371437929905,cloud computing | python | sql
+0.024811660661644284,collaboration | python | sql
+0.028496560759908286,computer science | python | sql
+0.051261054700294795,hadoop | python | sql
+0.04200786112020963,python | snowflake | sql
+0.0454471012119227,python | scala | sql
+0.03905994104159843,business intelligence | python | sql
+0.02104487389452997,problemsolving | python | sql
+0.041598427775958076,data mining | python | sql
+0.04135276776940714,python | sql | statistics
+0.03496560759908287,agile | python | sql
+0.02677694071405175,data quality | python | sql
+0.03218146085817229,azure | python | sql
+0.024893547330494595,data integration | python | sql
+0.032672780871274155,etl | python | sql
+0.028578447428758598,data pipelines | python | sql
+0.03635768096953816,nosql | python | sql
+0.020389780543727483,data architecture | python | sql
+0.0330003275466754,kafka | python | sql
+0.02309204061578775,artificial intelligence | python | sql
+0.02595807402554864,big data | python | sql
+0.030052407468064198,hive | python | sql
+0.020553553881428103,mysql | python | sql
+0.02317392728463806,python | redshift | sql
+0.05306256141500164,communication | data analysis | python
+0.05453652145430724,communication | machine learning | python
+0.05068784801834261,communication | data visualization | python
+0.029151654110710776,communication | project management | python
+0.025630527350147397,aws | communication | python
+0.025384867343596462,communication | data engineering | python
+0.03709466098919096,communication | python | tableau
+0.03848673435964625,communication | data science | python
+0.05052407468064199,communication | python | r
+0.024238453979692105,communication | data modeling | python
+0.020635440550278415,communication | java | python
+0.026367507369800196,communication | power bi | python
+0.033982967572879136,communication | problem solving | python
+0.020389780543727483,communication | data warehousing | python
+0.021290533901080905,communication | python | spark
+0.030625614150016377,communication | python | teamwork
+0.02513920733704553,analytical skills | communication | python
+0.031362594169669175,collaboration | communication | python
+0.026039960694398952,communication | problemsolving | python
+0.025466754012446774,communication | python | statistics
+0.0461840812315755,data analysis | machine learning | python
+0.06460858172289552,data analysis | data visualization | python
+0.020635440550278415,data analysis | project management | python
+0.047821814608581724,data analysis | python | tableau
+0.033082214215525714,data analysis | data science | python
+0.06035047494267933,data analysis | python | r
+0.021536193907631836,data analysis | data modeling | python
+0.022846380609236817,data analysis | data management | python
+0.033982967572879136,data analysis | power bi | python
+0.02169996724533246,business intelligence | data analysis | python
+0.027104487389452998,data analysis | data mining | python
+0.028496560759908286,data analysis | python | statistics
+0.05232558139534884,data visualization | machine learning | python
+0.051261054700294795,aws | machine learning | python
+0.03750409433344252,data engineering | machine learning | python
+0.03512938093678349,machine learning | python | tableau
+0.060514248280379955,data science | machine learning | python
+0.05617425483131346,machine learning | python | r
+0.025548640681297086,data modeling | machine learning | python
+0.0506059613494923,java | machine learning | python
+0.021945627251883395,machine learning | power bi | python
+0.027022600720602686,data analytics | machine learning | python
+0.029642974123812643,data warehousing | machine learning | python
+0.05117916803144448,machine learning | python | spark
+0.038568621028496564,cloud computing | machine learning | python
+0.021290533901080905,computer science | machine learning | python
+0.03914182771044874,hadoop | machine learning | python
+0.023583360628889615,machine learning | python | snowflake
+0.03824107435309532,machine learning | python | scala
+0.021290533901080905,business intelligence | machine learning | python
+0.033409760890926954,data mining | machine learning | python
+0.03463806092368162,machine learning | python | statistics
+0.02464788732394366,agile | machine learning | python
+0.027759580740255488,azure | machine learning | python
+0.02030789387487717,data pipelines | machine learning | python
+0.023337700622338683,machine learning | nosql | python
+0.020144120537176548,kafka | machine learning | python
+0.041025221094005894,machine learning | python | tensorflow
+0.03422862757943007,artificial intelligence | machine learning | python
+0.021536193907631836,big data | machine learning | python
+0.022109400589584015,hive | machine learning | python
+0.02988863413036358,deep learning | machine learning | python
+0.027595807402554864,machine learning | natural language processing | python
+0.034474287585981,machine learning | python | pytorch
+0.02112676056338028,data visualization | project management | python
+0.05961349492302653,data visualization | python | tableau
+0.03832296102194563,data science | data visualization | python
+0.06698329511955453,data visualization | python | r
+0.023583360628889615,data modeling | data visualization | python
+0.02309204061578775,data management | data visualization | python
+0.04053390108090403,data visualization | power bi | python
+0.02743203406485424,data analytics | data visualization | python
+0.02235506059613495,data visualization | data warehousing | python
+0.022273173927284638,data visualization | python | spark
+0.028578447428758598,business intelligence | data visualization | python
+0.03545692761218474,data mining | data visualization | python
+0.026940714051752374,data visualization | python | statistics
+0.022764493940386505,project management | python | r
+0.034801834261382246,aws | data engineering | python
+0.04552898788077301,aws | java | python
+0.027759580740255488,aws | data warehousing | python
+0.047903701277432036,aws | python | spark
+0.037340320995741895,aws | cloud computing | python
+0.03619390763183754,aws | hadoop | python
+0.033409760890926954,aws | python | snowflake
+0.040288241074353096,aws | python | scala
+0.027759580740255488,agile | aws | python
+0.04168031444480839,aws | azure | python
+0.028987880773010153,aws | nosql | python
+0.029069767441860465,aws | kafka | python
+0.02448411398624304,aws | hive | python
+0.023583360628889615,aws | mysql | python
+0.025630527350147397,aws | python | redshift
+0.022846380609236817,aws | gcp | python
+0.02530298067474615,data engineering | data science | python
+0.021863740583033083,data engineering | data modeling | python
+0.03218146085817229,data engineering | java | python
+0.02808712741565673,data engineering | data warehousing | python
+0.03905994104159843,data engineering | python | spark
+0.023337700622338683,cloud computing | data engineering | python
+0.024811660661644284,data engineering | hadoop | python
+0.026285620700949884,data engineering | python | snowflake
+0.03160825417622011,data engineering | python | scala
+0.023583360628889615,data engineering | data pipelines | python
+0.022027513920733703,data engineering | kafka | python
+0.02874222076645922,data science | python | tableau
+0.055437274811660664,python | r | tableau
+0.0469210612512283,power bi | python | tableau
+0.021618080576482148,data analytics | python | tableau
+0.022027513920733703,business intelligence | python | tableau
+0.023255813953488372,data mining | python | tableau
+0.020799213887979038,python | statistics | tableau
+0.044955781198820835,data science | python | r
+0.020144120537176548,data science | java | python
+0.02587618735669833,data science | python | spark
+0.021290533901080905,data mining | data science | python
+0.030543727481166065,data science | python | statistics
+0.02169996724533246,data modeling | python | r
+0.02104487389452997,data management | python | r
+0.036521454307238785,power bi | python | r
+0.02235506059613495,data analytics | python | r
+0.020144120537176548,python | r | spark
+0.02235506059613495,business intelligence | python | r
+0.030789387487717,data mining | python | r
+0.03242712086472322,python | r | statistics
+0.023255813953488372,data modeling | data warehousing | python
+0.028250900753357355,data warehousing | java | python
+0.05437274811660662,java | python | spark
+0.03201768752047167,cloud computing | java | python
+0.04348182115951523,hadoop | java | python
+0.031362594169669175,java | python | snowflake
+0.055764821487061904,java | python | scala
+0.023501473960039307,agile | java | python
+0.02890599410415984,java | nosql | python
+0.030953160825417624,java | kafka | python
+0.0293154274484114,hive | java | python
+0.02440222731739273,java | mysql | python
+0.026203734032099576,java | python | redshift
+0.022273173927284638,cassandra | java | python
+0.022027513920733703,emr | java | python
+0.020553553881428103,java | python | unix/linux
+0.030298067474615133,data warehousing | python | spark
+0.02448411398624304,cloud computing | data warehousing | python
+0.02726826072715362,data warehousing | hadoop | python
+0.024729773992793972,data warehousing | python | snowflake
+0.025548640681297086,data warehousing | python | scala
+0.03193580085162136,cloud computing | python | spark
+0.059695381591876845,hadoop | python | spark
+0.036521454307238785,python | snowflake | spark
+0.051588601375696035,python | scala | spark
+0.026039960694398952,agile | python | spark
+0.0315263675073698,nosql | python | spark
+0.04061578774975434,kafka | python | spark
+0.03742220766459221,hive | python | spark
+0.02513920733704553,mysql | python | spark
+0.027022600720602686,python | redshift | spark
+0.023910907304290862,cassandra | python | spark
+0.024320340648542417,emr | python | spark
+0.02112676056338028,mapreduce | python | spark
+0.020389780543727483,gurobi | python | spark
+0.024320340648542417,cloud computing | hadoop | python
+0.02030789387487717,cloud computing | python | snowflake
+0.024729773992793972,cloud computing | python | scala
+0.021290533901080905,cloud computing | nosql | python
+0.029151654110710776,hadoop | python | snowflake
+0.04143465443825745,hadoop | python | scala
+0.030543727481166065,hadoop | nosql | python
+0.03512938093678349,hadoop | kafka | python
+0.03627579430068785,hadoop | hive | python
+0.024975433999344907,hadoop | mysql | python
+0.025466754012446774,hadoop | python | redshift
+0.02382902063544055,cassandra | hadoop | python
+0.02243694726498526,emr | hadoop | python
+0.021290533901080905,hadoop | mapreduce | python
+0.020389780543727483,gurobi | hadoop | python
+0.031035047494267932,python | scala | snowflake
+0.020962987225679658,nosql | python | snowflake
+0.030625614150016377,kafka | python | snowflake
+0.024729773992793972,hive | python | snowflake
+0.02382902063544055,mysql | python | snowflake
+0.029806747461513267,python | redshift | snowflake
+0.02112676056338028,cassandra | python | snowflake
+0.021863740583033083,emr | python | snowflake
+0.02112676056338028,agile | python | scala
+0.025548640681297086,nosql | python | scala
+0.031362594169669175,kafka | python | scala
+0.030298067474615133,hive | python | scala
+0.023255813953488372,mysql | python | scala
+0.02661316737635113,python | redshift | scala
+0.02169996724533246,cassandra | python | scala
+0.022109400589584015,emr | python | scala
+0.021290533901080905,python | scala | unix/linux
+0.02178185391418277,kafka | nosql | python
+0.021372420569931216,hive | nosql | python
+0.02743203406485424,hive | kafka | python
+0.02309204061578775,kafka | mysql | python
+0.02374713396659024,kafka | python | redshift
+0.021372420569931216,cassandra | kafka | python
+0.022027513920733703,emr | kafka | python
+0.020062233868326236,gurobi | kafka | python
+0.03840484769079594,python | pytorch | tensorflow
+0.022846380609236817,hive | mysql | python
+0.02309204061578775,hive | python | redshift
+0.021290533901080905,cassandra | hive | python
+0.02169996724533246,emr | hive | python
+0.02112676056338028,hive | mapreduce | python
+0.020144120537176548,gurobi | hive | python
+0.02735014739600393,docker | kubernetes | python
+0.022109400589584015,mysql | python | redshift
+0.02104487389452997,emr | mysql | python
+0.020389780543727483,gurobi | mysql | python
+0.021945627251883395,emr | python | redshift
+0.06559122174909925,communication | data analysis | sql
+0.041025221094005894,communication | machine learning | sql
+0.05961349492302653,communication | data visualization | sql
+0.035211267605633804,communication | project management | sql
+0.024238453979692105,communication | data engineering | sql
+0.044055027841467406,communication | sql | tableau
+0.030379954143465445,communication | data science | sql
+0.04348182115951523,communication | r | sql
+0.03218146085817229,communication | data modeling | sql
+0.022764493940386505,communication | data management | sql
+0.03431051424828038,communication | power bi | sql
+0.041516541107107764,communication | problem solving | sql
+0.02301015394693744,communication | data analytics | sql
+0.027841467409105796,communication | data warehousing | sql
+0.03381919423517851,communication | sql | teamwork
+0.031198820831968555,analytical skills | communication | sql
+0.022846380609236817,communication | data governance | sql
+0.02448411398624304,attention to detail | communication | sql
+0.029642974123812643,collaboration | communication | sql
+0.02718637405830331,business intelligence | communication | sql
+0.026121847363249264,communication | problemsolving | sql
+0.022764493940386505,communication | data mining | sql
+0.024074680641991485,communication | sql | statistics
+0.020635440550278415,communication | leadership | sql
+0.039796921061251225,data analysis | machine learning | sql
+0.07820176875204717,data analysis | data visualization | sql
+0.027923354077956108,data analysis | project management | sql
+0.05887651490337373,data analysis | sql | tableau
+0.030052407468064198,data analysis | data science | sql
+0.05257124140189977,data analysis | r | sql
+0.02947920078611202,data analysis | data modeling | sql
+0.028414674091057975,data analysis | data management | sql
+0.044546347854569276,data analysis | power bi | sql
+0.025794300687848017,data analysis | problem solving | sql
+0.026858827382902063,data analysis | data warehousing | sql
+0.02464788732394366,analytical skills | data analysis | sql
+0.021290533901080905,data analysis | data governance | sql
+0.031853914182771045,business intelligence | data analysis | sql
+0.03365542089747789,data analysis | data mining | sql
+0.02947920078611202,data analysis | sql | statistics
+0.02088110055682935,data analysis | data quality | sql
+0.02088110055682935,data analysis | excel | sql
+0.049132001310186704,data visualization | machine learning | sql
+0.02956108745496233,aws | machine learning | sql
+0.028496560759908286,data engineering | machine learning | sql
+0.034392400917130694,machine learning | sql | tableau
+0.04479200786112021,data science | machine learning | sql
+0.045283327874222075,machine learning | r | sql
+0.02309204061578775,data modeling | machine learning | sql
+0.0293154274484114,java | machine learning | sql
+0.020962987225679658,machine learning | power bi | sql
+0.025466754012446774,data analytics | machine learning | sql
+0.026940714051752374,data warehousing | machine learning | sql
+0.03422862757943007,machine learning | spark | sql
+0.026695054045201443,cloud computing | machine learning | sql
+0.029642974123812643,hadoop | machine learning | sql
+0.02251883393383557,machine learning | scala | sql
+0.022764493940386505,business intelligence | machine learning | sql
+0.032590894202423844,data mining | machine learning | sql
+0.02800524074680642,machine learning | sql | statistics
+0.02677694071405175,artificial intelligence | machine learning | sql
+0.02595807402554864,data visualization | project management | sql
+0.02030789387487717,data engineering | data visualization | sql
+0.06829348182115952,data visualization | sql | tableau
+0.036521454307238785,data science | data visualization | sql
+0.06018670160497871,data visualization | r | sql
+0.02890599410415984,data modeling | data visualization | sql
+0.025794300687848017,data management | data visualization | sql
+0.0483950212905339,data visualization | power bi | sql
+0.024320340648542417,data visualization | problem solving | sql
+0.03455617425483131,data analytics | data visualization | sql
+0.02874222076645922,data visualization | data warehousing | sql
+0.023337700622338683,analytical skills | data visualization | sql
+0.024156567310841794,data governance | data visualization | sql
+0.03750409433344252,business intelligence | data visualization | sql
+0.042335407795610874,data mining | data visualization | sql
+0.027759580740255488,data visualization | sql | statistics
+0.020635440550278415,project management | r | sql
+0.025794300687848017,aws | data engineering | sql
+0.025630527350147397,aws | java | sql
+0.021945627251883395,aws | data warehousing | sql
+0.03128070750081886,aws | spark | sql
+0.02243694726498526,aws | cloud computing | sql
+0.02595807402554864,aws | hadoop | sql
+0.022764493940386505,aws | snowflake | sql
+0.024156567310841794,aws | scala | sql
+0.026858827382902063,aws | azure | sql
+0.02309204061578775,aws | nosql | sql
+0.022764493940386505,data engineering | data science | sql
+0.022027513920733703,data engineering | data modeling | sql
+0.022273173927284638,data engineering | java | sql
+0.026039960694398952,data engineering | data warehousing | sql
+0.028987880773010153,data engineering | spark | sql
+0.020799213887979038,data engineering | hadoop | sql
+0.021618080576482148,data engineering | snowflake | sql
+0.022846380609236817,data engineering | scala | sql
+0.028578447428758598,data science | sql | tableau
+0.05052407468064199,r | sql | tableau
+0.020553553881428103,data modeling | sql | tableau
+0.020389780543727483,data management | sql | tableau
+0.055437274811660664,power bi | sql | tableau
+0.027104487389452998,data analytics | sql | tableau
+0.022027513920733703,data warehousing | sql | tableau
+0.027513920733704553,business intelligence | sql | tableau
+0.02808712741565673,data mining | sql | tableau
+0.02251883393383557,sql | statistics | tableau
+0.035211267605633804,data science | r | sql
+0.020962987225679658,data science | spark | sql
+0.021290533901080905,data mining | data science | sql
+0.026285620700949884,data science | sql | statistics
+0.03422862757943007,power bi | r | sql
+0.020144120537176548,data analytics | r | sql
+0.021536193907631836,business intelligence | r | sql
+0.02808712741565673,data mining | r | sql
+0.02661316737635113,r | sql | statistics
+0.030789387487717,data modeling | data warehousing | sql
+0.022109400589584015,data governance | data modeling | sql
+0.020144120537176548,data integration | data modeling | sql
+0.02047166721257779,data warehousing | java | sql
+0.03431051424828038,java | spark | sql
+0.031362594169669175,hadoop | java | sql
+0.03537504094333443,java | scala | sql
+0.02235506059613495,java | nosql | sql
+0.020144120537176548,data warehousing | power bi | sql
+0.020389780543727483,business intelligence | power bi | sql
+0.02292826727808713,data warehousing | spark | sql
+0.02309204061578775,data governance | data warehousing | sql
+0.021454307238781525,cloud computing | data warehousing | sql
+0.02169996724533246,data warehousing | hadoop | sql
+0.02112676056338028,business intelligence | data warehousing | sql
+0.02030789387487717,data mining | data warehousing | sql
+0.02104487389452997,cloud computing | spark | sql
+0.04462823452341959,hadoop | spark | sql
+0.02301015394693744,snowflake | spark | sql
+0.03218146085817229,scala | spark | sql
+0.02505732066819522,nosql | spark | sql
+0.02743203406485424,kafka | spark | sql
+0.026285620700949884,hive | spark | sql
+0.020717327219128726,data governance | data quality | sql
+0.03013429413691451,hadoop | scala | sql
+0.02448411398624304,hadoop | nosql | sql
+0.02317392728463806,hadoop | kafka | sql
+0.025548640681297086,hadoop | hive | sql
+0.02047166721257779,kafka | snowflake | sql
+0.021454307238781525,business intelligence | data mining | sql
+0.027759580740255488,communication | data analysis | machine learning
+0.05813953488372093,communication | data analysis | data visualization
+0.03455617425483131,communication | data analysis | project management
+0.03463806092368162,communication | data analysis | tableau
+0.02112676056338028,communication | data analysis | data science
+0.03242712086472322,communication | data analysis | r
+0.02104487389452997,communication | data analysis | data modeling
+0.03193580085162136,communication | data analysis | data management
+0.028414674091057975,communication | data analysis | power bi
+0.041107107762856206,communication | data analysis | problem solving
+0.035538814281035044,communication | data analysis | teamwork
+0.026285620700949884,analytical skills | communication | data analysis
+0.028824107435309533,attention to detail | communication | data analysis
+0.025630527350147397,collaboration | communication | data analysis
+0.023337700622338683,business intelligence | communication | data analysis
+0.02440222731739273,communication | data analysis | problemsolving
+0.02088110055682935,communication | data analysis | statistics
+0.02169996724533246,communication | data analysis | reporting
+0.028987880773010153,communication | data visualization | machine learning
+0.03128070750081886,communication | data science | machine learning
+0.023665247297739927,communication | machine learning | r
+0.02260072060268588,communication | machine learning | problem solving
+0.026695054045201443,communication | data visualization | project management
+0.03758598100229283,communication | data visualization | tableau
+0.02309204061578775,communication | data science | data visualization
+0.03365542089747789,communication | data visualization | r
+0.020389780543727483,communication | data modeling | data visualization
+0.02235506059613495,communication | data management | data visualization
+0.027759580740255488,communication | data visualization | power bi
+0.029970520799213887,communication | data visualization | problem solving
+0.02317392728463806,communication | data visualization | teamwork
+0.021536193907631836,analytical skills | communication | data visualization
+0.02112676056338028,collaboration | communication | data visualization
+0.025630527350147397,business intelligence | communication | data visualization
+0.023419587291188995,communication | data mining | data visualization
+0.024320340648542417,communication | problem solving | project management
+0.021618080576482148,communication | project management | teamwork
+0.02677694071405175,communication | r | tableau
+0.0293154274484114,communication | power bi | tableau
+0.020553553881428103,communication | data science | r
+0.033409760890926954,communication | problem solving | teamwork
+0.024238453979692105,attention to detail | communication | problem solving
+0.022682607271536193,collaboration | communication | problem solving
+0.021208647232230593,communication | leadership | problem solving
+0.027841467409105796,attention to detail | communication | teamwork
+0.023665247297739927,communication | problemsolving | teamwork
+0.03431051424828038,data analysis | data visualization | machine learning
+0.026203734032099576,data analysis | data science | machine learning
+0.02522109400589584,data analysis | machine learning | r
+0.02260072060268588,data analysis | data mining | machine learning
+0.023337700622338683,data analysis | data visualization | project management
+0.05199803471994759,data analysis | data visualization | tableau
+0.027104487389452998,data analysis | data science | data visualization
+0.045774647887323945,data analysis | data visualization | r
+0.024320340648542417,data analysis | data modeling | data visualization
+0.029397314117261708,data analysis | data management | data visualization
+0.03840484769079594,data analysis | data visualization | power bi
+0.023337700622338683,data analysis | data visualization | problem solving
+0.022273173927284638,data analysis | data visualization | data warehousing
+0.02178185391418277,analytical skills | data analysis | data visualization
+0.029970520799213887,business intelligence | data analysis | data visualization
+0.035620700949885356,data analysis | data mining | data visualization
+0.024729773992793972,data analysis | data visualization | statistics
+0.03627579430068785,data analysis | r | tableau
+0.03807730101539469,data analysis | power bi | tableau
+0.02047166721257779,business intelligence | data analysis | tableau
+0.021536193907631836,data analysis | data mining | tableau
+0.02530298067474615,data analysis | power bi | r
+0.03013429413691451,data visualization | machine learning | tableau
+0.032263347527022604,data science | data visualization | machine learning
+0.03291844087782509,data visualization | machine learning | r
+0.020062233868326236,data analytics | data visualization | machine learning
+0.021290533901080905,business intelligence | data visualization | machine learning
+0.03169014084507042,data mining | data visualization | machine learning
+0.021290533901080905,artificial intelligence | data visualization | machine learning
+0.024566000655093352,aws | java | machine learning
+0.02677694071405175,aws | machine learning | spark
+0.02309204061578775,aws | cloud computing | machine learning
+0.02030789387487717,aws | hadoop | machine learning
+0.021208647232230593,aws | machine learning | scala
+0.02595807402554864,aws | azure | machine learning
+0.023501473960039307,machine learning | r | tableau
+0.030625614150016377,data science | machine learning | r
+0.022027513920733703,data mining | data science | machine learning
+0.02661316737635113,data science | machine learning | statistics
+0.021290533901080905,artificial intelligence | data science | machine learning
+0.022109400589584015,data mining | machine learning | r
+0.02047166721257779,machine learning | r | statistics
+0.029233540779561088,java | machine learning | spark
+0.021290533901080905,cloud computing | java | machine learning
+0.023992793973141174,hadoop | java | machine learning
+0.03013429413691451,java | machine learning | scala
+0.02169996724533246,cloud computing | machine learning | spark
+0.03463806092368162,hadoop | machine learning | spark
+0.027841467409105796,machine learning | scala | spark
+0.020144120537176548,hive | machine learning | spark
+0.021454307238781525,hadoop | machine learning | scala
+0.03414674091057976,machine learning | pytorch | tensorflow
+0.024975433999344907,data science | data visualization | tableau
+0.043973141172617095,data visualization | r | tableau
+0.04413691451031772,data visualization | power bi | tableau
+0.02317392728463806,data analytics | data visualization | tableau
+0.02440222731739273,business intelligence | data visualization | tableau
+0.027104487389452998,data mining | data visualization | tableau
+0.026367507369800196,data science | data visualization | r
+0.02104487389452997,data mining | data science | data visualization
+0.029724860792662955,data visualization | power bi | r
+0.02530298067474615,data mining | data visualization | r
+0.02030789387487717,data visualization | r | statistics
+0.021290533901080905,data mining | data visualization | data warehousing
+0.02309204061578775,business intelligence | data mining | data visualization
+0.03144448083851949,aws | java | spark
+0.02251883393383557,aws | cloud computing | java
+0.02448411398624304,aws | hadoop | java
+0.02169996724533246,aws | java | snowflake
+0.03201768752047167,aws | java | scala
+0.021863740583033083,aws | java | kafka
+0.022846380609236817,aws | cloud computing | spark
+0.033164100884376026,aws | hadoop | spark
+0.024074680641991485,aws | snowflake | spark
+0.031362594169669175,aws | scala | spark
+0.022191287258434327,aws | nosql | spark
+0.025548640681297086,aws | kafka | spark
+0.023665247297739927,aws | hive | spark
+0.02112676056338028,aws | redshift | spark
+0.021536193907631836,aws | hadoop | snowflake
+0.02530298067474615,aws | hadoop | scala
+0.021372420569931216,aws | hadoop | nosql
+0.024729773992793972,aws | hadoop | kafka
+0.023255813953488372,aws | hadoop | hive
+0.02047166721257779,aws | hadoop | redshift
+0.022027513920733703,aws | scala | snowflake
+0.02104487389452997,aws | kafka | snowflake
+0.02251883393383557,aws | redshift | snowflake
+0.023337700622338683,aws | kafka | scala
+0.020635440550278415,aws | hive | scala
+0.020062233868326236,aws | redshift | scala
+0.02260072060268588,aws | azure | gcp
+0.020062233868326236,aws | hive | kafka
+0.02260072060268588,data engineering | java | spark
+0.024566000655093352,data engineering | java | scala
+0.02317392728463806,data engineering | hadoop | spark
+0.022027513920733703,data engineering | scala | spark
+0.021290533901080905,data science | r | tableau
+0.0330003275466754,power bi | r | tableau
+0.02030789387487717,data science | r | statistics
+0.021290533901080905,data warehousing | java | scala
+0.02317392728463806,cloud computing | java | spark
+0.04200786112020963,hadoop | java | spark
+0.02513920733704553,java | snowflake | spark
+0.04421880117916803,java | scala | spark
+0.02292826727808713,java | nosql | spark
+0.029397314117261708,java | kafka | spark
+0.02718637405830331,hive | java | spark
+0.02104487389452997,java | mysql | spark
+0.022191287258434327,java | redshift | spark
+0.02022600720602686,cassandra | java | spark
+0.020717327219128726,emr | java | spark
+0.022191287258434327,cloud computing | java | scala
+0.023583360628889615,hadoop | java | snowflake
+0.03742220766459221,hadoop | java | scala
+0.02178185391418277,hadoop | java | nosql
+0.026695054045201443,hadoop | java | kafka
+0.027759580740255488,hadoop | hive | java
+0.021208647232230593,hadoop | java | mysql
+0.021863740583033083,hadoop | java | redshift
+0.02030789387487717,cassandra | hadoop | java
+0.026285620700949884,java | scala | snowflake
+0.022191287258434327,java | kafka | snowflake
+0.020389780543727483,hive | java | snowflake
+0.02030789387487717,java | mysql | snowflake
+0.023419587291188995,java | redshift | snowflake
+0.022027513920733703,java | nosql | scala
+0.026449394038650507,java | kafka | scala
+0.02661316737635113,hive | java | scala
+0.021290533901080905,java | mysql | scala
+0.024074680641991485,java | redshift | scala
+0.020144120537176548,cassandra | java | scala
+0.020144120537176548,emr | java | scala
+0.023501473960039307,hive | java | kafka
+0.02022600720602686,java | kafka | mysql
+0.020635440550278415,java | kafka | redshift
+0.025466754012446774,data warehousing | hadoop | spark
+0.023665247297739927,cloud computing | hadoop | spark
+0.020553553881428103,cloud computing | scala | spark
+0.02726826072715362,hadoop | snowflake | spark
+0.040206354405502784,hadoop | scala | spark
+0.029724860792662955,hadoop | nosql | spark
+0.03357353422862758,hadoop | kafka | spark
+0.03537504094333443,hadoop | hive | spark
+0.02448411398624304,hadoop | mysql | spark
+0.024811660661644284,hadoop | redshift | spark
+0.023665247297739927,cassandra | hadoop | spark
+0.022109400589584015,emr | hadoop | spark
+0.021208647232230593,hadoop | mapreduce | spark
+0.02030789387487717,gurobi | hadoop | spark
+0.026695054045201443,scala | snowflake | spark
+0.02890599410415984,kafka | snowflake | spark
+0.02317392728463806,hive | snowflake | spark
+0.02178185391418277,mysql | snowflake | spark
+0.024320340648542417,redshift | snowflake | spark
+0.021208647232230593,emr | snowflake | spark
+0.022273173927284638,nosql | scala | spark
+0.029397314117261708,kafka | scala | spark
+0.029233540779561088,hive | scala | spark
+0.02178185391418277,mysql | scala | spark
+0.023910907304290862,redshift | scala | spark
+0.020389780543727483,cassandra | scala | spark
+0.021863740583033083,emr | scala | spark
+0.021208647232230593,kafka | nosql | spark
+0.021372420569931216,hive | nosql | spark
+0.027595807402554864,hive | kafka | spark
+0.02235506059613495,kafka | mysql | spark
+0.023255813953488372,kafka | redshift | spark
+0.02104487389452997,cassandra | kafka | spark
+0.021945627251883395,emr | kafka | spark
+0.02292826727808713,hive | mysql | spark
+0.022682607271536193,hive | redshift | spark
+0.020962987225679658,cassandra | hive | spark
+0.021863740583033083,emr | hive | spark
+0.021208647232230593,hive | mapreduce | spark
+0.020062233868326236,gurobi | hive | spark
+0.021208647232230593,mysql | redshift | spark
+0.020717327219128726,emr | mysql | spark
+0.020144120537176548,gurobi | mysql | spark
+0.02088110055682935,emr | redshift | spark
+0.02513920733704553,hadoop | scala | snowflake
+0.02440222731739273,hadoop | kafka | snowflake
+0.02374713396659024,hadoop | hive | snowflake
+0.022027513920733703,hadoop | mysql | snowflake
+0.024238453979692105,hadoop | redshift | snowflake
+0.02047166721257779,emr | hadoop | snowflake
+0.021454307238781525,hadoop | nosql | scala
+0.029806747461513267,hadoop | kafka | scala
+0.028987880773010153,hadoop | hive | scala
+0.022191287258434327,hadoop | mysql | scala
+0.023337700622338683,hadoop | redshift | scala
+0.020635440550278415,cassandra | hadoop | scala
+0.02112676056338028,emr | hadoop | scala
+0.020553553881428103,hadoop | kafka | nosql
+0.022027513920733703,hadoop | hive | nosql
+0.02735014739600393,hadoop | hive | kafka
+0.02235506059613495,hadoop | kafka | mysql
+0.022764493940386505,hadoop | kafka | redshift
+0.020962987225679658,cassandra | hadoop | kafka
+0.021372420569931216,emr | hadoop | kafka
+0.023255813953488372,hadoop | hive | mysql
+0.02251883393383557,hadoop | hive | redshift
+0.021454307238781525,cassandra | hadoop | hive
+0.021454307238781525,emr | hadoop | hive
+0.021290533901080905,hadoop | hive | mapreduce
+0.020144120537176548,gurobi | hadoop | hive
+0.02104487389452997,hadoop | mysql | redshift
+0.020553553881428103,emr | hadoop | mysql
+0.02022600720602686,gurobi | hadoop | mysql
+0.020635440550278415,emr | hadoop | redshift
+0.02317392728463806,kafka | scala | snowflake
+0.022682607271536193,hive | scala | snowflake
+0.02169996724533246,mysql | scala | snowflake
+0.024156567310841794,redshift | scala | snowflake
+0.02030789387487717,emr | scala | snowflake
+0.022109400589584015,hive | kafka | snowflake
+0.021372420569931216,kafka | mysql | snowflake
+0.02292826727808713,kafka | redshift | snowflake
+0.020144120537176548,emr | kafka | snowflake
+0.02088110055682935,hive | mysql | snowflake
+0.022109400589584015,hive | redshift | snowflake
+0.02022600720602686,emr | hive | snowflake
+0.021290533901080905,mysql | redshift | snowflake
+0.020799213887979038,emr | redshift | snowflake
+0.02522109400589584,hive | kafka | scala
+0.02178185391418277,kafka | mysql | scala
+0.022273173927284638,kafka | redshift | scala
+0.02088110055682935,emr | kafka | scala
+0.02112676056338028,hive | mysql | scala
+0.021372420569931216,hive | redshift | scala
+0.02088110055682935,emr | hive | scala
+0.020717327219128726,mysql | redshift | scala
+0.020144120537176548,emr | mysql | scala
+0.02047166721257779,emr | redshift | scala
+0.021618080576482148,hive | kafka | mysql
+0.021208647232230593,hive | kafka | redshift
+0.021372420569931216,emr | hive | kafka
+0.020553553881428103,kafka | mysql | redshift
+0.020389780543727483,emr | kafka | mysql
+0.02022600720602686,emr | kafka | redshift
+0.020553553881428103,hive | mysql | redshift
+0.02047166721257779,emr | hive | mysql
+0.020062233868326236,gurobi | hive | mysql
+0.020062233868326236,emr | hive | redshift

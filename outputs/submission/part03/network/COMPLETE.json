@@ -1,0 +1,7 @@
+{
+  "stage": "network",
+  "status": "PASS",
+  "seconds": 8.526847000000998,
+  "checks": 7,
+  "script_sha256": "2b6f1691c5928afb3ad35aa7fe7cfa44c6e21ca515c359c1b5ecfa7eeac03312"
+}

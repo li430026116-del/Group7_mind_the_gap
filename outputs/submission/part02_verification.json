@@ -1,0 +1,62 @@
+[
+  {
+    "file": "data/processed/cleaned_jobs.csv",
+    "semantic_match": true
+  },
+  {
+    "file": "data/processed/cleaned_skill_transactions.csv",
+    "semantic_match": true
+  },
+  {
+    "file": "data/processed/integrated_jobs.csv",
+    "semantic_match": true
+  },
+  {
+    "file": "data/processed/job_category_labels.csv",
+    "semantic_match": true
+  },
+  {
+    "file": "data/processed/job_skill_binary_matrix.npz",
+    "semantic_match": true
+  },
+  {
+    "file": "data/processed/job_skill_matrix_columns.csv",
+    "semantic_match": true
+  },
+  {
+    "file": "data/processed/job_skill_matrix_rows.csv",
+    "semantic_match": true
+  },
+  {
+    "file": "data/processed/job_skill_tfidf_matrix.npz",
+    "semantic_match": true
+  },
+  {
+    "file": "data/processed/job_skills_long.csv",
+    "semantic_match": true
+  },
+  {
+    "file": "data/processed/modeling_features.csv",
+    "semantic_match": true
+  },
+  {
+    "file": "data/processed/selected_skill_frequency.csv",
+    "semantic_match": true
+  },
+  {
+    "file": "data/processed/skill_exclusion_log.csv",
+    "semantic_match": true
+  },
+  {
+    "file": "data/processed/skill_frequency.csv",
+    "semantic_match": true
+  },
+  {
+    "file": "data/processed/skill_normalization_map.csv",
+    "semantic_match": true
+  },
+  {
+    "file": "data/processed/skill_similarity_candidates.csv",
+    "semantic_match": true
+  }
+]

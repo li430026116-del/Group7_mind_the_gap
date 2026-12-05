@@ -488,9 +488,9 @@ def association():
 
     B, X, r, c, l = load()
     keep = ~r.skills_missing.to_numpy()
-    frame = pd.DataFrame.sparse.from_spmatrix(
-        B[keep].astype(bool), columns=c.canonical_skill
-    )
+    # Only ~8.8 MB as dense bool. mlxtend's sparse FP-tree adapter is much
+    # slower on this fixed matrix; values and itemset definitions are identical.
+    frame = pd.DataFrame(B[keep].toarray().astype(bool), columns=c.canonical_skill)
     timings = []
     items = {}
     for name, fn in [("Apriori", apriori), ("FP-Growth", fpgrowth)]:
@@ -571,9 +571,7 @@ def association():
         mask = mask & keep
         N = int(mask.sum())
         threshold = max(0.02, 20 / N)
-        d = pd.DataFrame.sparse.from_spmatrix(
-            B[mask].astype(bool), columns=c.canonical_skill
-        )
+        d = pd.DataFrame(B[mask].toarray().astype(bool), columns=c.canonical_skill)
         its = fpgrowth(d, min_support=threshold, use_colnames=True, max_len=3)
         rr = rules(its, N)
         rr["group_type"] = kind
@@ -581,11 +579,18 @@ def association():
         rr["n_jobs"] = N
         rr["minimum_support_used"] = threshold
         out = keep & ~mask
+        outside = B[out].toarray().astype(bool)
+        presence = {}
+        def has_all(columns):
+            key = tuple(sorted(columns))
+            if key not in presence:
+                presence[key] = outside[:, key].all(axis=1)
+            return presence[key]
         for idx, row in rr.iterrows():
             ac = [colindex[s] for s in row.antecedents]
             bc = [colindex[s] for s in row.consequents]
-            hasA = np.asarray(B[out][:, ac].sum(axis=1)).ravel() == len(ac)
-            hasB = np.asarray(B[out][:, bc].sum(axis=1)).ravel() == len(bc)
+            hasA = has_all(ac)
+            hasB = has_all(bc)
             conf = (hasA & hasB).sum() / hasA.sum() if hasA.any() else np.nan
             rr.loc[idx, "outside_antecedent_count"] = hasA.sum()
             rr.loc[idx, "outside_confidence"] = conf

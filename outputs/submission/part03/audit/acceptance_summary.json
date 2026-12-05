@@ -1,0 +1,14 @@
+{
+  "technical_checks": 1780,
+  "passed": 1780,
+  "failed": 0,
+  "protected_input_files": 12,
+  "status": "Technical PASS; interpretive caveats remain",
+  "human_peer_review": "Not performed by another group member; AI-assisted verification is not independent human review",
+  "limitations": [
+    "Original TF-IDF binary bytes unavailable; reconstructed equivalent mathematical representation used.",
+    "Inherited vocabulary contains flagged non-skill terms; no semantic freeze or relabeling claimed.",
+    "Single grouped holdout has a large ML Engineer template component; model differences are not significance claims.",
+    "Cluster C2 is one repeated summary, not evidence of a distinct occupation."
+  ]
+}

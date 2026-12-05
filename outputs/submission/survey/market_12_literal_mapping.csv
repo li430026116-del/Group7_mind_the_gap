@@ -1,0 +1,13 @@
+canonical_skill,distinct_job_count,percent_all_jobs,rank
+python,4755,38.921175,1
+sql,4520,36.997626,2
+r,1528,12.507162,8
+excel,761,6.229025,10
+tableau,1671,13.677662,7
+aws,1714,14.029631,6
+spark,1371,11.222068,9
+machine learning,2632,21.543751,4
+deep learning,604,4.943931,11
+statistical analysis,594,4.862077,12
+communication,4175,34.173692,3
+project management,1715,14.037816,5

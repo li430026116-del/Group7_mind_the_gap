@@ -1,0 +1,23 @@
+{
+  "data/curriculum/curriculum_map_evidence.csv": "69fcc3609ff01ec8b46117d06b0d09c3785e93d36f3ad88449c4ae9b804aa758",
+  "data/curriculum/curriculum_map_final.csv": "4e16f8c99d3f269b67b266ead1ac8e698a66b09a1dfb6aa88093ae4e7ad3a08f",
+  "data/curriculum/skill_groups.csv": "4329f3d48144933e9e1b67ec91bfaf20bbe36ff49bd4929a6a21894baf723095",
+  "data/processed/cleaned_jobs.csv": "59e74b0b647a4252b6176951392ff2a63e3ce0709e726643764d22f33343b94d",
+  "data/processed/cleaned_skill_transactions.csv": "2587c8a60e3c35be791b7d223b56022cc3782ed09494731add79a8598a9790c7",
+  "data/processed/integrated_jobs.csv": "ac0f07ed341af9ef2216fd0c4607a3e6d413a812d3d535041c83c59a6eacf0e7",
+  "data/processed/job_category_labels.csv": "a6f634b0fa9e39179343cd60b38f0e394ef28048668f2578d91ee899fd257c3f",
+  "data/processed/job_skills_long.csv": "f49206f08d07c050f71ac7d6b629a38b37ae62106a507bbcc4de1f18b2d65f35",
+  "data/processed/job_skill_binary_matrix.npz": "6df6236a8619cab5696a1e5fa61e2718a4f6bcd29cb62e8deb7d8a340f3f1a69",
+  "data/processed/job_skill_matrix_columns.csv": "e74b17b8261e88b327ea918188d6f2cebfe4503e24514178092f9d36c93436e8",
+  "data/processed/job_skill_matrix_rows.csv": "8c8539e2cddd5fd853b87b99233107147f3c4d6eb64daa6366bdcce723789c98",
+  "data/processed/job_skill_tfidf_matrix.npz": "2111dd6b4f099111691f12a0779c63e8d1267a6cc1e006e7c110ad270a8951dc",
+  "data/processed/modeling_features.csv": "684dfbbba6fbe87178b6fc488a06d19c032dd8755fbd724cebff6ccda8b041c0",
+  "data/processed/selected_skill_frequency.csv": "fb0cf09d64c24b4578f1d3b6442f9f4abd608f7dc170d408b8423300a5c6b8a1",
+  "data/processed/skill_exclusion_log.csv": "09d20027596f7543f25c7a52f9b04b4adb5d0b218285fec00023ad8098427445",
+  "data/processed/skill_frequency.csv": "ae5a30d1eeea2f7eb0671fa64b9292558c4bba67a22d006ac491a54a4524162a",
+  "data/processed/skill_normalization_map.csv": "f6f93f785cd03286a0be8bdb457221be18a90478b74a37768bb21189db12f425",
+  "data/processed/skill_similarity_candidates.csv": "2f972d77be0a5de3b1bb184c77217350207de9e72bef4251080876f3bb1ed156",
+  "data/raw/job_postings.csv": "11146785a447cb571d0082b14d4151db7b8d2fe7369a8968fe1bb8500803bc3c",
+  "data/raw/job_skills.csv": "916c1eb6a807ba8e2b48590c7089493e21586edf17e60b4326a1af017ac99b49",
+  "data/raw/job_summary.csv": "7527ef82064aa355370a8820dc6d08b94881df1531f32be1e7c0a5096f925ba0"
+}

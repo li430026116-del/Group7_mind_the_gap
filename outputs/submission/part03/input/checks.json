@@ -1,0 +1,74 @@
+[
+  {
+    "check": "Row map order",
+    "passed": true
+  },
+  {
+    "check": "Column map order",
+    "passed": true
+  },
+  {
+    "check": "Expected matrix shape",
+    "passed": true
+  },
+  {
+    "check": "Expected nonzero entries",
+    "passed": true
+  },
+  {
+    "check": "Binary entries",
+    "passed": true
+  },
+  {
+    "check": "Nonzero jobs 12069",
+    "passed": true
+  },
+  {
+    "check": "Zero vectors 148",
+    "passed": true
+  },
+  {
+    "check": "Missing source five",
+    "passed": true
+  },
+  {
+    "check": "Selected counts match rows",
+    "passed": true
+  },
+  {
+    "check": "Column counts match",
+    "passed": true
+  },
+  {
+    "check": "Stored IDF matches full-corpus formula",
+    "passed": true
+  },
+  {
+    "check": "Nonzero L2 norms equal one",
+    "passed": true
+  },
+  {
+    "check": "Raw skills independently reproduce entire selected binary matrix",
+    "passed": true
+  },
+  {
+    "check": "Canonical transaction pairs match Part02",
+    "passed": true
+  },
+  {
+    "check": "Raw historical SHA256 job_postings",
+    "passed": true
+  },
+  {
+    "check": "Raw historical SHA256 job_skills",
+    "passed": true
+  },
+  {
+    "check": "Raw historical SHA256 job_summary",
+    "passed": true
+  },
+  {
+    "check": "All accessed Part01/02 input files unchanged",
+    "passed": true
+  }
+]

@@ -1,0 +1,115 @@
+{
+  "n": 12217,
+  "date_min": "2024-01-12",
+  "date_max": "2024-01-17",
+  "countries": {
+    "United States": 10291,
+    "United Kingdom": 995,
+    "Canada": 630,
+    "Australia": 301
+  },
+  "levels": {
+    "Mid senior": 10919,
+    "Associate": 1298
+  },
+  "raw_normalized_labels": 64957,
+  "raw_singletons": 46174,
+  "canonical_labels": 64936,
+  "canonical_singletons": 46174,
+  "selected_n": 719,
+  "threshold": 50,
+  "nnz": 165396,
+  "density_percent": 1.8829185670392712,
+  "exclude_occurrences": 539,
+  "exclude_labels": 18,
+  "review_occurrences": 9136,
+  "review_labels": 3988,
+  "duplicate_group_n": 721,
+  "duplicate_jobs": 3277,
+  "duplicate_excess": 2556,
+  "max_description_n": 136,
+  "category_counts": {
+    "Data Analyst": 1883,
+    "Data Engineer": 1715,
+    "ML Engineer": 818,
+    "Data Scientist": 798,
+    "Data Architect": 368
+  },
+  "status_counts": {
+    "unclassified": 6596,
+    "classified": 5582,
+    "ambiguous": 39
+  },
+  "rule_match_at_least_one": 5621,
+  "communication_before_rank": 5,
+  "communication_after_rank": 3,
+  "skills": {
+    "python": {
+      "count": 4755,
+      "percent": 38.921175411312106
+    },
+    "sql": {
+      "count": 4520,
+      "percent": 36.99762625849227
+    },
+    "communication": {
+      "count": 4175,
+      "percent": 34.17369239584186
+    },
+    "data analysis": {
+      "count": 3227,
+      "percent": 26.414013260211185
+    },
+    "machine learning": {
+      "count": 2632,
+      "percent": 21.54375051158222
+    },
+    "data visualization": {
+      "count": 2267,
+      "percent": 18.556110338053532
+    },
+    "project management": {
+      "count": 1715,
+      "percent": 14.037816157812882
+    },
+    "aws": {
+      "count": 1714,
+      "percent": 14.02963084226897
+    },
+    "data engineering": {
+      "count": 1698,
+      "percent": 13.898665793566343
+    },
+    "tableau": {
+      "count": 1671,
+      "percent": 13.677662273880658
+    }
+  },
+  "tableau_viz": {
+    "DA": {
+      "joint": 539,
+      "tableau": 729,
+      "conditional_percent": 73.93689986282578
+    },
+    "other": {
+      "joint": 465,
+      "tableau": 942,
+      "conditional_percent": 49.36305732484077
+    }
+  },
+  "inconsistent_summary_groups": {
+    "raw_text": 721,
+    "raw_set": 720,
+    "selected_set": 710
+  },
+  "lof_example_4719": {
+    "postings": 53,
+    "raw_skill_texts": 53,
+    "selected_sets": 47
+  },
+  "cohorts": {
+    "ot_deduplicated": 9656,
+    "clustering_full": 12069,
+    "clustering_deduplicated": 9548
+  }
+}

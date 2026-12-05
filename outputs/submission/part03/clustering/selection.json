@@ -1,0 +1,7 @@
+{
+  "selected_k": 8,
+  "selected_seed": 17,
+  "selection_rule": "Highest mean cosine silhouette on common random sample; tie smaller k. Within chosen k take lowest full-data SSE run. No title labels used for selection.",
+  "sample_size": 2000,
+  "classified_reference_n": 5552
+}

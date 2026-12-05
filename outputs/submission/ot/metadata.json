@@ -1,0 +1,14 @@
+{
+  "seed": 42,
+  "cohorts": {
+    "deduplicated": 9656,
+    "full": 12212
+  },
+  "courses": 43,
+  "groups": 27,
+  "required_units": 22,
+  "mathematics_units": 6,
+  "stat_electives": 7,
+  "etl_course_coverage": 0,
+  "spark_definition": "Add one required mapping; all-course mapping already contains Spark"
+}

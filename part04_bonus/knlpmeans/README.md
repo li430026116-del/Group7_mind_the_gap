@@ -75,12 +75,11 @@
 
 ## 安装及本机 GPU 命令（PowerShell）
 
-在 `D:\dm-project` 的本任务分支中执行。使用 Python 3.11+，推荐 AGENTS.md 中的 Python 3.12。
+在仓库根目录执行。最终 CPU 缓存复核与固定版本 GPU 环境的命令见根目录 README；本节保留单模块运行示例。
 创建/激活项目 `.venv` 后安装基础和本模块依赖；PyTorch 按本机显卡驱动选择官方 CUDA wheel。
 下面是 CUDA 12.8 wheel 的例子，CPU 版 torch 不会提供 CUDA：
 
 ```powershell
-Set-Location D:\dm-project
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt -r part04_bonus/knlpmeans/requirements.txt

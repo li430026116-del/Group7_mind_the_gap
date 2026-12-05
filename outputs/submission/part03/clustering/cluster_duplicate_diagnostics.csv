@@ -1,0 +1,9 @@
+cluster,provisional_name,jobs,unique_summaries,largest_identical_summary_group,rows_with_repeated_summary,classified_titles,unclassified_titles,ambiguous_titles
+0,Template-heavy Scala / cloud engineering,332,122,38,245,332,0,0
+1,Analytics and statistical tools,2134,1674,51,611,1546,583,5
+2,Single-template MLOps / AI roles,132,1,132,132,132,0,0
+3,Data and cloud engineering,1858,1487,53,511,1223,623,12
+4,Data architecture and governance,1518,1348,28,270,763,749,6
+5,Communication and operational work,1796,1646,10,299,389,1405,2
+6,Machine learning frameworks,791,520,94,330,630,153,8
+7,Mixed residual roles,3508,2974,33,838,537,2965,6

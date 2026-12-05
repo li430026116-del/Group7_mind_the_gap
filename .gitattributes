@@ -1,0 +1,5 @@
+# Published caches and anonymized input have byte-exact SHA256 manifests.
+# Preserve those bytes on Windows as well as Unix; do not normalize raw data.
+cache/qwen/** -text
+inputs/** -text
+outputs/submission/** -text

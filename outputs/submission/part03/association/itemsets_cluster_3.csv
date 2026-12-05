@@ -1,0 +1,3804 @@
+support,itemsets
+0.7497308934337998,python
+0.24865446716899892,machine learning
+0.13347685683530677,devops
+0.12540365984930033,software engineering
+0.077502691065662,distributed systems
+0.062432723358449946,data management
+0.05974165769644779,c++
+0.03659849300322928,scalability
+0.5914962325080731,sql
+0.41657696447793324,data engineering
+0.2518837459634015,scala
+0.18568353067814855,data pipelines
+0.15984930032292788,data science
+0.15554359526372444,nosql
+0.10818083961248655,data analysis
+0.05974165769644779,r
+0.04305705059203445,bachelor's degree
+0.03821313240043057,data infrastructure
+0.34607104413347684,spark
+0.21044133476856836,communication
+0.19106566200215286,kubernetes
+0.1689989235737352,docker
+0.16361679224973089,airflow
+0.1108719052744887,linux
+0.10871905274488698,data analytics
+0.053283100107642624,data processing
+0.029601722282023683,statistics
+0.02852529601722282,ansible
+0.024219590958019375,pandas
+0.02045209903121636,presto
+0.2319698600645856,hadoop
+0.20021528525296017,azure
+0.19429494079655543,kafka
+0.12970936490850377,databricks
+0.045748116254036596,cassandra
+0.03659849300322928,storm
+0.03659849300322928,postgres
+0.18460710441334768,etl
+0.18353067814854682,snowflake
+0.1302475780409042,pyspark
+0.06350914962325081,business intelligence
+0.061356297093649086,continuous integration
+0.04090419806243272,data warehouses
+0.038751345532831,tdd
+0.03821313240043057,helm
+0.02906350914962325,deployment
+0.02852529601722282,data classification
+0.0263724434876211,automated testing
+0.02583423035522067,schema design
+0.02583423035522067,sparkstreaming
+0.023681377825618945,dimensional data modeling
+0.02099031216361679,data retention
+0.34822389666307857,java
+0.04736275565123789,data mining
+0.04198062432723358,javascript
+0.12809472551130247,apache spark
+0.06404736275565123,data quality
+0.05382131324004306,unit testing
+0.03229278794402583,elasticsearch
+0.02906350914962325,aws glue
+0.02798708288482239,nosql databases
+0.02045209903121636,integration testing
+0.40043057050592035,aws
+0.16146393972012918,agile
+0.1533907427341227,cloud computing
+0.11571582346609258,gcp
+0.10871905274488698,git
+0.08665231431646932,mongodb
+0.08665231431646932,terraform
+0.08073196986006459,jenkins
+0.06458557588805167,oracle
+0.05974165769644779,jira
+0.0581270182992465,bash
+0.03982777179763186,confluence
+0.021528525296017224,powershell
+0.1727664155005382,data warehousing
+0.14908503767491926,big data
+0.08019375672766416,data governance
+0.05435952637244349,collaboration
+0.052206673842841764,leadership
+0.04198062432723358,data security
+0.03821313240043057,project management
+0.02691065662002153,ai
+0.12002152852529602,s3
+0.06081808396124865,lambda
+0.05059203444564048,sql server
+0.043595263724434875,emr
+0.03982777179763186,glue
+0.02852529601722282,kinesis
+0.024219590958019375,athena
+0.05435952637244349,problemsolving
+0.03821313240043057,security
+0.08665231431646932,data architecture
+0.0721205597416577,postgresql
+0.11410118406889128,software development
+0.052206673842841764,relational databases
+0.04790096878363832,github
+0.02852529601722282,cloud platforms
+0.02798708288482239,bigquery
+0.0984930032292788,ci/cd
+0.03821313240043057,golang
+0.02798708288482239,unix
+0.14854682454251883,data modeling
+0.05866523143164693,analytical skills
+0.03390742734122713,agile methodologies
+0.09257265877287406,tableau
+0.06996770721205597,agile development
+0.039289558665231435,apache airflow
+0.03336921420882669,looker
+0.07265877287405813,redshift
+0.03821313240043057,data structures
+0.03283100107642627,data warehouse
+0.030678148546824543,algorithms
+0.029601722282023683,azure data factory
+0.02529601722282024,delta lake
+0.022066738428417654,ci/cd pipelines
+0.021528525296017224,azure devops
+0.02099031216361679,data modelling
+0.04090419806243272,data lake
+0.05651237890204521,teamwork
+0.04198062432723358,mentoring
+0.02798708288482239,rdbms
+0.13455328310010764,computer science
+0.03821313240043057,analytics
+0.03498385360602799,data lakes
+0.031754574811625406,google cloud platform
+0.02099031216361679,reporting
+0.0581270182992465,dbt
+0.03444564047362755,data ingestion
+0.06727664155005382,mysql
+0.04305705059203445,data transformation
+0.11517761033369214,hive
+0.04090419806243272,hbase
+0.03229278794402583,natural language processing
+0.02852529601722282,pig
+0.024219590958019375,oozie
+0.021528525296017224,redis
+0.02744886975242196,information systems
+0.024219590958019375,performance optimization
+0.031216361679224973,testing
+0.02583423035522067,mapreduce
+0.021528525296017224,data platforms
+0.021528525296017224,informatica
+0.07857911733046287,data visualization
+0.030678148546824543,flink
+0.04790096878363832,c#
+0.060279870828848225,power bi
+0.051130247578040904,data integration
+0.06458557588805167,automation
+0.024757804090419805,documentation
+0.05758880516684607,problem solving
+0.03283100107642627,apache kafka
+0.06458557588805167,artificial intelligence
+0.024757804090419805,databases
+0.041442411194833155,big data technologies
+0.0263724434876211,shell scripting
+0.04520990312163617,troubleshooting
+0.02798708288482239,mlops
+0.04790096878363832,engineering
+0.023143164693218515,debugging
+0.02583423035522067,gitlab
+0.03982777179763186,go
+0.0263724434876211,performance tuning
+0.062432723358449946,scrum
+0.022066738428417654,ssis
+0.023681377825618945,distributed computing
+0.03229278794402583,dynamodb
+0.03821313240043057,ec2
+0.023143164693218515,hdfs
+0.024219590958019375,react
+0.030139935414424113,data storage
+0.02583423035522067,apis
+0.051130247578040904,microservices
+0.03336921420882669,google cloud
+0.030678148546824543,continuous delivery
+0.02906350914962325,rds
+0.024219590958019375,windows
+0.023681377825618945,ruby
+0.0263724434876211,cloud services
+0.20828848223896662,machine learning | python
+0.14208826695371368,machine learning | sql
+0.1054897739504844,data engineering | machine learning
+0.09795479009687837,machine learning | spark
+0.07265877287405813,machine learning | scala
+0.11141011840688912,aws | machine learning
+0.09580193756727665,java | machine learning
+0.1318622174381055,machine learning | python | sql
+0.08665231431646932,data engineering | machine learning | python
+0.06996770721205597,data engineering | machine learning | sql
+0.04305705059203445,aws | data engineering | machine learning
+0.08934337997847147,machine learning | python | spark
+0.06566200215285253,machine learning | spark | sql
+0.044671689989235736,data engineering | machine learning | spark
+0.04736275565123789,aws | machine learning | spark
+0.06566200215285253,machine learning | python | scala
+0.04736275565123789,machine learning | scala | sql
+0.040365984930032295,data engineering | machine learning | scala
+0.03606027987082885,machine learning | scala | spark
+0.044671689989235736,java | machine learning | scala
+0.03659849300322928,aws | machine learning | scala
+0.09795479009687837,aws | machine learning | python
+0.07050592034445641,aws | machine learning | sql
+0.08934337997847147,java | machine learning | python
+0.05382131324004306,java | machine learning | sql
+0.04628632938643703,aws | java | machine learning
+0.04413347685683531,java | machine learning | spark
+0.03659849300322928,data engineering | java | machine learning
+0.10172228202368137,devops | python
+0.04198062432723358,devops | machine learning
+0.08503767491926803,devops | sql
+0.052206673842841764,aws | devops
+0.03821313240043057,communication | devops
+0.03444564047362755,agile | devops
+0.03336921420882669,azure | devops
+0.03283100107642627,devops | kubernetes
+0.030678148546824543,cloud computing | devops
+0.02852529601722282,devops | docker
+0.024757804090419805,devops | snowflake
+0.04897739504843918,data engineering | devops
+0.04305705059203445,devops | java
+0.039289558665231435,devops | spark
+0.02691065662002153,devops | hadoop
+0.021528525296017224,devops | kafka
+0.024757804090419805,devops | scala
+0.02045209903121636,data warehousing | devops
+0.024757804090419805,data science | devops
+0.031754574811625406,devops | nosql
+0.024757804090419805,devops | etl
+0.03498385360602799,devops | machine learning | python
+0.024757804090419805,devops | machine learning | sql
+0.0688912809472551,devops | python | sql
+0.038751345532831,aws | devops | python
+0.03444564047362755,aws | devops | sql
+0.030678148546824543,communication | devops | python
+0.024219590958019375,communication | devops | sql
+0.02529601722282024,agile | devops | sql
+0.02529601722282024,agile | devops | python
+0.02798708288482239,azure | devops | python
+0.024219590958019375,azure | devops | sql
+0.02045209903121636,aws | azure | devops
+0.024219590958019375,devops | kubernetes | python
+0.02798708288482239,cloud computing | devops | python
+0.023681377825618945,cloud computing | devops | sql
+0.021528525296017224,devops | docker | kubernetes
+0.02045209903121636,devops | docker | python
+0.03982777179763186,data engineering | devops | python
+0.03283100107642627,data engineering | devops | sql
+0.03606027987082885,devops | java | python
+0.02744886975242196,devops | java | sql
+0.03444564047362755,devops | python | spark
+0.02852529601722282,devops | spark | sql
+0.022066738428417654,devops | hadoop | python
+0.02045209903121636,devops | hadoop | sql
+0.022604951560818085,devops | python | scala
+0.02099031216361679,data science | devops | python
+0.02798708288482239,devops | nosql | sql
+0.024219590958019375,devops | nosql | python
+0.02099031216361679,devops | etl | sql
+0.08719052744886975,python | software engineering
+0.04951560818083961,machine learning | software engineering
+0.023143164693218515,devops | software engineering
+0.060279870828848225,software engineering | sql
+0.05866523143164693,data engineering | software engineering
+0.03498385360602799,software engineering | spark
+0.03390742734122713,scala | software engineering
+0.03283100107642627,data pipelines | software engineering
+0.031754574811625406,communication | software engineering
+0.030678148546824543,data science | software engineering
+0.029601722282023683,kubernetes | software engineering
+0.024219590958019375,docker | software engineering
+0.02691065662002153,hadoop | software engineering
+0.03336921420882669,cloud computing | software engineering
+0.05166846071044134,aws | software engineering
+0.024757804090419805,kafka | software engineering
+0.024219590958019375,azure | software engineering
+0.023143164693218515,apache spark | software engineering
+0.045748116254036596,java | software engineering
+0.024757804090419805,computer science | software engineering
+0.03821313240043057,machine learning | python | software engineering
+0.02529601722282024,machine learning | software engineering | sql
+0.04682454251883746,python | software engineering | sql
+0.04305705059203445,data engineering | python | software engineering
+0.031754574811625406,data engineering | software engineering | sql
+0.02798708288482239,python | software engineering | spark
+0.02045209903121636,data engineering | software engineering | spark
+0.02045209903121636,software engineering | spark | sql
+0.02744886975242196,python | scala | software engineering
+0.022604951560818085,scala | software engineering | sql
+0.022066738428417654,data engineering | scala | software engineering
+0.022066738428417654,java | scala | software engineering
+0.02798708288482239,data pipelines | python | software engineering
+0.022604951560818085,data engineering | data pipelines | software engineering
+0.024757804090419805,communication | python | software engineering
+0.024219590958019375,data science | python | software engineering
+0.02099031216361679,kubernetes | python | software engineering
+0.021528525296017224,docker | kubernetes | software engineering
+0.02099031216361679,hadoop | software engineering | sql
+0.02906350914962325,cloud computing | python | software engineering
+0.038751345532831,aws | python | software engineering
+0.024757804090419805,aws | data engineering | software engineering
+0.024219590958019375,aws | software engineering | sql
+0.021528525296017224,aws | azure | software engineering
+0.03390742734122713,java | python | software engineering
+0.021528525296017224,java | software engineering | sql
+0.021528525296017224,data engineering | java | software engineering
+0.042518837459634015,distributed systems | python
+0.03336921420882669,distributed systems | machine learning
+0.021528525296017224,distributed systems | software engineering
+0.02906350914962325,distributed systems | sql
+0.03498385360602799,distributed systems | java
+0.023681377825618945,aws | distributed systems
+0.02852529601722282,apache spark | distributed systems
+0.0263724434876211,distributed systems | software development
+0.023681377825618945,big data | distributed systems
+0.02045209903121636,distributed systems | spark
+0.024757804090419805,data engineering | distributed systems
+0.02045209903121636,distributed systems | scala
+0.02045209903121636,distributed systems | python | sql
+0.02529601722282024,distributed systems | java | python
+0.052206673842841764,data management | python
+0.02798708288482239,data engineering | data management
+0.03659849300322928,data management | sql
+0.030139935414424113,aws | data management
+0.024219590958019375,data management | spark
+0.022604951560818085,data engineering | data management | python
+0.03229278794402583,data management | python | sql
+0.0263724434876211,aws | data management | python
+0.022066738428417654,data management | python | spark
+0.053283100107642624,c++ | python
+0.02744886975242196,c++ | machine learning
+0.04198062432723358,c++ | java
+0.03336921420882669,c++ | sql
+0.02529601722282024,c++ | machine learning | python
+0.03767491926803014,c++ | java | python
+0.029601722282023683,c++ | python | sql
+0.02744886975242196,c++ | java | sql
+0.029601722282023683,python | scalability
+0.021528525296017224,scalability | sql
+0.4940796555435953,python | sql
+0.3207750269106566,data engineering | python
+0.2814854682454252,data engineering | sql
+0.24381054897739504,data engineering | python | sql
+0.19967707212055974,python | scala
+0.1743810548977395,scala | sql
+0.12271259418729817,data engineering | scala
+0.1372443487621098,scala | spark
+0.15823466092572658,java | scala
+0.10118406889128095,aws | scala
+0.14208826695371368,python | scala | sql
+0.10172228202368137,data engineering | python | scala
+0.0968783638320775,data engineering | scala | sql
+0.06081808396124865,data engineering | scala | spark
+0.07319698600645856,data engineering | java | scala
+0.1054897739504844,python | scala | spark
+0.09472551130247578,scala | spark | sql
+0.08880516684607104,java | scala | spark
+0.12755651237890203,java | python | scala
+0.10979547900968784,java | scala | sql
+0.09149623250807319,aws | python | scala
+0.07481162540365985,aws | scala | sql
+0.05705059203444564,aws | java | scala
+0.04843918191603875,aws | scala | spark
+0.05166846071044134,aws | data engineering | scala
+0.1566200215285253,data pipelines | python
+0.11571582346609258,data pipelines | sql
+0.11141011840688912,data engineering | data pipelines
+0.0581270182992465,data pipelines | scala
+0.07319698600645856,data pipelines | spark
+0.05974165769644779,data pipelines | machine learning
+0.05382131324004306,communication | data pipelines
+0.030678148546824543,data pipelines | kubernetes
+0.062432723358449946,data pipelines | java
+0.08127018299246501,aws | data pipelines
+0.04628632938643703,azure | data pipelines
+0.04198062432723358,data pipelines | kafka
+0.041442411194833155,data pipelines | hadoop
+0.10656620021528525,data pipelines | python | sql
+0.09203444564047362,data engineering | data pipelines | python
+0.077502691065662,data engineering | data pipelines | sql
+0.053283100107642624,data pipelines | python | scala
+0.039289558665231435,data pipelines | scala | sql
+0.03713670613562971,data engineering | data pipelines | scala
+0.02583423035522067,data pipelines | scala | spark
+0.022604951560818085,data pipelines | machine learning | scala
+0.03713670613562971,data pipelines | java | scala
+0.029601722282023683,aws | data pipelines | scala
+0.06458557588805167,data pipelines | python | spark
+0.05166846071044134,data pipelines | spark | sql
+0.04628632938643703,data engineering | data pipelines | spark
+0.031754574811625406,aws | data pipelines | spark
+0.052206673842841764,data pipelines | machine learning | python
+0.03444564047362755,data pipelines | machine learning | sql
+0.03283100107642627,data engineering | data pipelines | machine learning
+0.024757804090419805,data pipelines | machine learning | spark
+0.0263724434876211,data pipelines | java | machine learning
+0.0263724434876211,aws | data pipelines | machine learning
+0.04790096878363832,communication | data pipelines | python
+0.03606027987082885,communication | data pipelines | sql
+0.03390742734122713,communication | data engineering | data pipelines
+0.024757804090419805,communication | data pipelines | spark
+0.02798708288482239,aws | communication | data pipelines
+0.021528525296017224,communication | data pipelines | java
+0.02744886975242196,data pipelines | kubernetes | python
+0.059203444564047365,data pipelines | java | python
+0.03982777179763186,data pipelines | java | sql
+0.03229278794402583,aws | data pipelines | java
+0.03283100107642627,data engineering | data pipelines | java
+0.030139935414424113,data pipelines | java | spark
+0.07427341227125941,aws | data pipelines | python
+0.05166846071044134,aws | data pipelines | sql
+0.04198062432723358,aws | data engineering | data pipelines
+0.039289558665231435,azure | data pipelines | python
+0.03713670613562971,aws | azure | data pipelines
+0.031216361679224973,azure | data pipelines | sql
+0.023143164693218515,azure | data pipelines | scala
+0.0263724434876211,azure | data engineering | data pipelines
+0.03444564047362755,data pipelines | kafka | python
+0.02798708288482239,data engineering | data pipelines | kafka
+0.02691065662002153,data pipelines | kafka | sql
+0.0263724434876211,data pipelines | kafka | spark
+0.03767491926803014,data pipelines | hadoop | python
+0.03283100107642627,data pipelines | hadoop | sql
+0.02906350914962325,data pipelines | hadoop | spark
+0.02906350914962325,data engineering | data pipelines | hadoop
+0.02045209903121636,data pipelines | hadoop | kafka
+0.02099031216361679,data pipelines | hadoop | java
+0.02529601722282024,data pipelines | hadoop | scala
+0.13885898815931108,data science | python
+0.10979547900968784,data science | sql
+0.09364908503767493,data engineering | data science
+0.04090419806243272,data science | scala
+0.03498385360602799,data pipelines | data science
+0.07319698600645856,data science | spark
+0.06996770721205597,data science | machine learning
+0.05059203444564048,data science | kubernetes
+0.04413347685683531,airflow | data science
+0.04305705059203445,data science | docker
+0.04090419806243272,communication | data science
+0.04736275565123789,data science | etl
+0.04090419806243272,data science | snowflake
+0.03659849300322928,data science | kafka
+0.03444564047362755,data science | hadoop
+0.02691065662002153,agile | data science
+0.05166846071044134,aws | data science
+0.02583423035522067,data science | data warehousing
+0.030678148546824543,azure | data science
+0.05435952637244349,data science | java
+0.10441334768568353,data science | python | sql
+0.08288482238966631,data engineering | data science | python
+0.0721205597416577,data engineering | data science | sql
+0.03767491926803014,data science | python | scala
+0.031216361679224973,data science | scala | sql
+0.024757804090419805,data engineering | data science | scala
+0.022066738428417654,data science | scala | spark
+0.030678148546824543,data science | java | scala
+0.03229278794402583,data pipelines | data science | python
+0.02529601722282024,data pipelines | data science | sql
+0.022066738428417654,data engineering | data pipelines | data science
+0.06673842841765339,data science | python | spark
+0.05758880516684607,data science | spark | sql
+0.045748116254036596,data engineering | data science | spark
+0.059203444564047365,data science | machine learning | python
+0.041442411194833155,data science | machine learning | sql
+0.03229278794402583,data engineering | data science | machine learning
+0.030139935414424113,data science | machine learning | spark
+0.04682454251883746,data science | kubernetes | python
+0.03713670613562971,data engineering | data science | kubernetes
+0.03606027987082885,data science | kubernetes | sql
+0.031216361679224973,data science | kubernetes | spark
+0.039289558665231435,airflow | data science | python
+0.03713670613562971,airflow | data engineering | data science
+0.03498385360602799,airflow | data science | sql
+0.029601722282023683,airflow | data science | spark
+0.02906350914962325,airflow | data science | kubernetes
+0.02744886975242196,airflow | data science | etl
+0.038751345532831,data science | docker | kubernetes
+0.038751345532831,data science | docker | python
+0.03229278794402583,data engineering | data science | docker
+0.031754574811625406,data science | docker | sql
+0.02906350914962325,data science | docker | spark
+0.02583423035522067,airflow | data science | docker
+0.021528525296017224,data science | docker | etl
+0.03498385360602799,communication | data science | python
+0.02906350914962325,communication | data science | sql
+0.023143164693218515,communication | data science | machine learning
+0.022604951560818085,communication | data engineering | data science
+0.021528525296017224,aws | communication | data science
+0.043595263724434875,data science | etl | python
+0.040365984930032295,data science | etl | sql
+0.03821313240043057,data engineering | data science | etl
+0.02691065662002153,data science | etl | spark
+0.024219590958019375,data science | etl | kubernetes
+0.03767491926803014,data science | python | snowflake
+0.03659849300322928,data engineering | data science | snowflake
+0.03606027987082885,data science | snowflake | sql
+0.02798708288482239,data science | snowflake | spark
+0.02583423035522067,airflow | data science | snowflake
+0.024219590958019375,data science | kubernetes | snowflake
+0.023681377825618945,data science | etl | snowflake
+0.022604951560818085,data science | docker | snowflake
+0.03336921420882669,data science | kafka | python
+0.031754574811625406,data science | kafka | sql
+0.030678148546824543,data engineering | data science | kafka
+0.029601722282023683,data science | kafka | spark
+0.02529601722282024,data science | kafka | kubernetes
+0.023681377825618945,airflow | data science | kafka
+0.023143164693218515,data science | kafka | snowflake
+0.023143164693218515,data science | docker | kafka
+0.021528525296017224,data science | etl | kafka
+0.030139935414424113,data science | hadoop | python
+0.02583423035522067,data science | hadoop | sql
+0.023681377825618945,data science | hadoop | machine learning
+0.023681377825618945,data science | hadoop | spark
+0.023143164693218515,agile | data science | python
+0.022066738428417654,agile | data science | sql
+0.04413347685683531,aws | data science | python
+0.03336921420882669,aws | data science | sql
+0.02691065662002153,aws | data engineering | data science
+0.021528525296017224,aws | data science | java
+0.029601722282023683,aws | data science | machine learning
+0.024219590958019375,data science | data warehousing | python
+0.021528525296017224,data science | data warehousing | sql
+0.02045209903121636,data engineering | data science | data warehousing
+0.02744886975242196,azure | data science | python
+0.023143164693218515,azure | data science | sql
+0.022604951560818085,aws | azure | data science
+0.04951560818083961,data science | java | python
+0.0263724434876211,data science | java | machine learning
+0.02744886975242196,data engineering | data science | java
+0.03498385360602799,data science | java | sql
+0.02529601722282024,data science | java | spark
+0.12486544671689989,nosql | python
+0.12217438105489774,nosql | sql
+0.060279870828848225,data engineering | nosql
+0.041442411194833155,nosql | scala
+0.02852529601722282,data pipelines | nosql
+0.02744886975242196,data science | nosql
+0.08557588805166846,aws | nosql
+0.06996770721205597,java | nosql
+0.06942949407965554,nosql | spark
+0.05651237890204521,hadoop | nosql
+0.043595263724434875,machine learning | nosql
+0.04090419806243272,communication | nosql
+0.03821313240043057,agile | nosql
+0.03821313240043057,data warehousing | nosql
+0.03336921420882669,etl | nosql
+0.02852529601722282,nosql | snowflake
+0.03659849300322928,kafka | nosql
+0.023143164693218515,airflow | nosql
+0.038751345532831,azure | nosql
+0.03498385360602799,kubernetes | nosql
+0.03229278794402583,docker | nosql
+0.09956942949407965,nosql | python | sql
+0.05059203444564048,data engineering | nosql | sql
+0.04951560818083961,data engineering | nosql | python
+0.029601722282023683,aws | data engineering | nosql
+0.02529601722282024,data engineering | nosql | spark
+0.022066738428417654,data engineering | java | nosql
+0.03713670613562971,nosql | python | scala
+0.03606027987082885,nosql | scala | sql
+0.02798708288482239,nosql | scala | spark
+0.021528525296017224,hadoop | nosql | scala
+0.030678148546824543,java | nosql | scala
+0.02099031216361679,aws | nosql | scala
+0.024757804090419805,data pipelines | nosql | python
+0.023143164693218515,data pipelines | nosql | sql
+0.024757804090419805,data science | nosql | sql
+0.023681377825618945,data science | nosql | python
+0.07104413347685684,aws | nosql | python
+0.06781485468245425,aws | nosql | sql
+0.06081808396124865,java | nosql | python
+0.05705059203444564,java | nosql | sql
+0.03606027987082885,aws | java | nosql
+0.05866523143164693,nosql | spark | sql
+0.05866523143164693,nosql | python | spark
+0.038751345532831,aws | nosql | spark
+0.03767491926803014,java | nosql | spark
+0.04951560818083961,hadoop | nosql | sql
+0.04843918191603875,hadoop | nosql | python
+0.04305705059203445,hadoop | nosql | spark
+0.03283100107642627,aws | hadoop | nosql
+0.02852529601722282,hadoop | java | nosql
+0.021528525296017224,data engineering | hadoop | nosql
+0.03982777179763186,machine learning | nosql | python
+0.03606027987082885,machine learning | nosql | sql
+0.02529601722282024,hadoop | machine learning | nosql
+0.02529601722282024,aws | machine learning | nosql
+0.023143164693218515,machine learning | nosql | spark
+0.021528525296017224,java | machine learning | nosql
+0.03444564047362755,communication | nosql | sql
+0.03336921420882669,communication | nosql | python
+0.023681377825618945,aws | communication | nosql
+0.022066738428417654,communication | data engineering | nosql
+0.03229278794402583,agile | nosql | sql
+0.03229278794402583,agile | nosql | python
+0.02798708288482239,agile | aws | nosql
+0.03229278794402583,data warehousing | nosql | python
+0.031754574811625406,data warehousing | nosql | sql
+0.021528525296017224,data engineering | data warehousing | nosql
+0.021528525296017224,aws | data warehousing | nosql
+0.0263724434876211,etl | nosql | sql
+0.024757804090419805,etl | nosql | python
+0.022604951560818085,nosql | snowflake | sql
+0.022066738428417654,nosql | python | snowflake
+0.02852529601722282,kafka | nosql | sql
+0.02798708288482239,kafka | nosql | python
+0.02529601722282024,kafka | nosql | spark
+0.02099031216361679,hadoop | kafka | nosql
+0.03390742734122713,azure | nosql | sql
+0.03390742734122713,azure | nosql | python
+0.03229278794402583,aws | azure | nosql
+0.021528525296017224,azure | hadoop | nosql
+0.02045209903121636,azure | nosql | spark
+0.030678148546824543,kubernetes | nosql | python
+0.02583423035522067,kubernetes | nosql | sql
+0.02099031216361679,aws | kubernetes | nosql
+0.02691065662002153,docker | nosql | python
+0.024757804090419805,docker | kubernetes | nosql
+0.024757804090419805,docker | nosql | sql
+0.021528525296017224,aws | docker | nosql
+0.09041980624327234,data analysis | python
+0.06996770721205597,data analysis | sql
+0.05597416576964478,data analysis | data engineering
+0.031754574811625406,data analysis | scala
+0.02583423035522067,data analysis | data pipelines
+0.02529601722282024,data analysis | data science
+0.022604951560818085,data analysis | nosql
+0.045748116254036596,data analysis | spark
+0.03982777179763186,data analysis | machine learning
+0.031754574811625406,data analysis | hadoop
+0.02744886975242196,data analysis | data warehousing
+0.021528525296017224,agile | data analysis
+0.02099031216361679,data analysis | kafka
+0.023143164693218515,big data | data analysis
+0.05005382131324004,aws | data analysis
+0.04198062432723358,data analysis | java
+0.02099031216361679,data analysis | snowflake
+0.02099031216361679,azure | data analysis
+0.031754574811625406,communication | data analysis
+0.024757804090419805,cloud computing | data analysis
+0.02529601722282024,data analysis | data modeling
+0.02045209903121636,data analysis | software development
+0.06081808396124865,data analysis | python | sql
+0.04682454251883746,data analysis | data engineering | python
+0.041442411194833155,data analysis | data engineering | sql
+0.02852529601722282,data analysis | python | scala
+0.02099031216361679,data analysis | scala | sql
+0.021528525296017224,data analysis | scala | spark
+0.02099031216361679,data analysis | java | scala
+0.023681377825618945,data analysis | data pipelines | python
+0.023143164693218515,data analysis | data science | python
+0.04090419806243272,data analysis | python | spark
+0.03498385360602799,data analysis | spark | sql
+0.02583423035522067,data analysis | data engineering | spark
+0.03552206673842842,data analysis | machine learning | python
+0.02099031216361679,data analysis | machine learning | sql
+0.02691065662002153,data analysis | hadoop | python
+0.024757804090419805,data analysis | hadoop | spark
+0.023681377825618945,data analysis | hadoop | sql
+0.02529601722282024,data analysis | data warehousing | python
+0.023143164693218515,data analysis | data warehousing | sql
+0.04628632938643703,aws | data analysis | python
+0.03229278794402583,aws | data analysis | sql
+0.02099031216361679,aws | data analysis | data engineering
+0.03821313240043057,data analysis | java | python
+0.02529601722282024,data analysis | java | sql
+0.022066738428417654,data analysis | data engineering | java
+0.02099031216361679,azure | data analysis | python
+0.02045209903121636,aws | azure | data analysis
+0.02798708288482239,communication | data analysis | python
+0.02099031216361679,communication | data analysis | sql
+0.022604951560818085,cloud computing | data analysis | python
+0.022604951560818085,data analysis | data modeling | python
+0.059203444564047365,python | r
+0.042518837459634015,r | sql
+0.022604951560818085,data engineering | r
+0.029601722282023683,java | r
+0.02906350914962325,r | spark
+0.022066738428417654,machine learning | r
+0.023681377825618945,hadoop | r
+0.022066738428417654,azure | r
+0.030678148546824543,aws | r
+0.04198062432723358,python | r | sql
+0.022604951560818085,data engineering | python | r
+0.02099031216361679,data engineering | r | sql
+0.02906350914962325,java | python | r
+0.022066738428417654,java | r | sql
+0.02906350914962325,python | r | spark
+0.023143164693218515,r | spark | sql
+0.021528525296017224,machine learning | python | r
+0.023143164693218515,hadoop | python | r
+0.02099031216361679,hadoop | r | sql
+0.022066738428417654,azure | python | r
+0.030139935414424113,aws | python | r
+0.02099031216361679,aws | r | sql
+0.03336921420882669,bachelor's degree | python
+0.023681377825618945,bachelor's degree | sql
+0.02099031216361679,bachelor's degree | data engineering
+0.021528525296017224,bachelor's degree | python | sql
+0.02906350914962325,data engineering | data infrastructure
+0.022604951560818085,data infrastructure | python
+0.28417653390742736,python | spark
+0.2373519913885899,spark | sql
+0.15984930032292788,data engineering | spark
+0.15554359526372444,java | spark
+0.12701829924650163,aws | spark
+0.20667384284176535,python | spark | sql
+0.1377825618945102,data engineering | python | spark
+0.12378902045209902,data engineering | spark | sql
+0.12917115177610333,java | python | spark
+0.10010764262648009,java | spark | sql
+0.06566200215285253,data engineering | java | spark
+0.11141011840688912,aws | python | spark
+0.09311087190527449,aws | spark | sql
+0.05435952637244349,aws | java | spark
+0.052206673842841764,aws | data engineering | spark
+0.1689989235737352,communication | python
+0.12594187298170076,communication | sql
+0.10656620021528525,communication | data engineering
+0.073735199138859,communication | spark
+0.06189451022604951,communication | machine learning
+0.05543595263724435,communication | scala
+0.10979547900968784,aws | communication
+0.08073196986006459,communication | java
+0.05166846071044134,communication | hadoop
+0.11410118406889128,communication | python | sql
+0.08665231431646932,communication | data engineering | python
+0.07050592034445641,communication | data engineering | sql
+0.051130247578040904,aws | communication | data engineering
+0.06350914962325081,communication | python | spark
+0.04951560818083961,communication | spark | sql
+0.04198062432723358,communication | data engineering | spark
+0.03552206673842842,aws | communication | spark
+0.030139935414424113,communication | java | spark
+0.05435952637244349,communication | machine learning | python
+0.04198062432723358,communication | machine learning | sql
+0.029601722282023683,communication | data engineering | machine learning
+0.02099031216361679,communication | machine learning | spark
+0.038751345532831,aws | communication | machine learning
+0.02744886975242196,communication | java | machine learning
+0.05005382131324004,communication | python | scala
+0.03821313240043057,communication | scala | sql
+0.03606027987082885,communication | data engineering | scala
+0.02691065662002153,communication | scala | spark
+0.03336921420882669,communication | java | scala
+0.02852529601722282,aws | communication | scala
+0.08557588805166846,aws | communication | python
+0.06297093649085038,aws | communication | sql
+0.07104413347685684,communication | java | python
+0.044671689989235736,communication | java | sql
+0.043595263724434875,aws | communication | java
+0.03498385360602799,communication | data engineering | java
+0.04413347685683531,communication | hadoop | python
+0.03713670613562971,communication | hadoop | sql
+0.03498385360602799,communication | hadoop | spark
+0.02744886975242196,aws | communication | hadoop
+0.02529601722282024,communication | data engineering | hadoop
+0.023681377825618945,communication | hadoop | java
+0.15016146393972013,kubernetes | python
+0.10279870828848224,kubernetes | sql
+0.08127018299246501,kubernetes | spark
+0.08073196986006459,data engineering | kubernetes
+0.05382131324004306,kubernetes | machine learning
+0.052206673842841764,communication | kubernetes
+0.03283100107642627,kubernetes | scala
+0.06673842841765339,kafka | kubernetes
+0.07857911733046287,aws | kubernetes
+0.038751345532831,azure | kubernetes
+0.0581270182992465,java | kubernetes
+0.03659849300322928,hadoop | kubernetes
+0.09257265877287406,kubernetes | python | sql
+0.07265877287405813,kubernetes | python | spark
+0.05758880516684607,kubernetes | spark | sql
+0.06458557588805167,data engineering | kubernetes | python
+0.05489773950484392,data engineering | kubernetes | sql
+0.045748116254036596,data engineering | kubernetes | spark
+0.04682454251883746,kubernetes | machine learning | python
+0.02798708288482239,kubernetes | machine learning | sql
+0.024219590958019375,data engineering | kubernetes | machine learning
+0.022604951560818085,kubernetes | machine learning | spark
+0.02691065662002153,aws | kubernetes | machine learning
+0.023143164693218515,java | kubernetes | machine learning
+0.03498385360602799,communication | kubernetes | python
+0.030678148546824543,communication | data engineering | kubernetes
+0.02583423035522067,communication | kubernetes | sql
+0.0263724434876211,aws | communication | kubernetes
+0.02691065662002153,kubernetes | python | scala
+0.021528525296017224,kubernetes | scala | spark
+0.023143164693218515,java | kubernetes | scala
+0.05543595263724435,kafka | kubernetes | python
+0.04951560818083961,kafka | kubernetes | spark
+0.04628632938643703,kafka | kubernetes | sql
+0.03713670613562971,data engineering | kafka | kubernetes
+0.06297093649085038,aws | kubernetes | python
+0.038751345532831,aws | kubernetes | sql
+0.024757804090419805,aws | kubernetes | spark
+0.024219590958019375,aws | data engineering | kubernetes
+0.03444564047362755,aws | azure | kubernetes
+0.03336921420882669,azure | kubernetes | python
+0.0263724434876211,azure | kubernetes | sql
+0.05005382131324004,java | kubernetes | python
+0.029601722282023683,aws | java | kubernetes
+0.031754574811625406,java | kubernetes | sql
+0.021528525296017224,java | kafka | kubernetes
+0.02798708288482239,java | kubernetes | spark
+0.02798708288482239,hadoop | kubernetes | python
+0.022604951560818085,hadoop | kubernetes | sql
+0.02852529601722282,hadoop | kubernetes | spark
+0.13347685683530677,docker | kubernetes
+0.13347685683530677,docker | python
+0.09149623250807319,docker | sql
+0.073735199138859,data engineering | docker
+0.0721205597416577,docker | spark
+0.04843918191603875,docker | machine learning
+0.042518837459634015,communication | docker
+0.0263724434876211,docker | scala
+0.024757804090419805,data pipelines | docker
+0.05435952637244349,docker | kafka
+0.043595263724434875,docker | snowflake
+0.03982777179763186,docker | etl
+0.042518837459634015,docker | java
+0.07265877287405813,aws | docker
+0.02852529601722282,azure | docker
+0.03283100107642627,data warehousing | docker
+0.02852529601722282,docker | hadoop
+0.10710441334768568,docker | kubernetes | python
+0.08127018299246501,docker | python | sql
+0.07534983853606028,docker | kubernetes | sql
+0.061356297093649086,data engineering | docker | kubernetes
+0.059203444564047365,data engineering | docker | python
+0.05059203444564048,data engineering | docker | sql
+0.06727664155005382,docker | python | spark
+0.05866523143164693,docker | kubernetes | spark
+0.05597416576964478,docker | spark | sql
+0.04090419806243272,data engineering | docker | spark
+0.023143164693218515,aws | docker | spark
+0.04198062432723358,docker | machine learning | python
+0.03606027987082885,docker | kubernetes | machine learning
+0.024219590958019375,docker | machine learning | spark
+0.024219590958019375,docker | machine learning | sql
+0.02529601722282024,aws | docker | machine learning
+0.03767491926803014,communication | docker | kubernetes
+0.029601722282023683,communication | docker | python
+0.024219590958019375,communication | data engineering | docker
+0.021528525296017224,communication | docker | sql
+0.021528525296017224,aws | communication | docker
+0.021528525296017224,docker | python | scala
+0.021528525296017224,data pipelines | docker | python
+0.04790096878363832,docker | kafka | python
+0.04682454251883746,docker | kafka | kubernetes
+0.04305705059203445,docker | kafka | sql
+0.040365984930032295,docker | kafka | spark
+0.03498385360602799,data engineering | docker | kafka
+0.04198062432723358,docker | python | snowflake
+0.03767491926803014,docker | kubernetes | snowflake
+0.03713670613562971,docker | snowflake | spark
+0.03659849300322928,docker | snowflake | sql
+0.03229278794402583,docker | kafka | snowflake
+0.02852529601722282,data engineering | docker | snowflake
+0.03713670613562971,docker | etl | python
+0.03659849300322928,docker | etl | sql
+0.03552206673842842,docker | etl | kubernetes
+0.031216361679224973,docker | etl | spark
+0.030139935414424113,data engineering | docker | etl
+0.02906350914962325,docker | etl | kafka
+0.02744886975242196,docker | etl | snowflake
+0.03659849300322928,docker | java | python
+0.030678148546824543,docker | java | kubernetes
+0.022604951560818085,aws | docker | java
+0.02099031216361679,docker | java | spark
+0.022066738428417654,docker | java | sql
+0.05705059203444564,aws | docker | python
+0.05435952637244349,aws | docker | kubernetes
+0.03498385360602799,aws | docker | sql
+0.02099031216361679,aws | data engineering | docker
+0.02583423035522067,aws | azure | docker
+0.024757804090419805,azure | docker | python
+0.023681377825618945,azure | docker | kubernetes
+0.02852529601722282,data warehousing | docker | kubernetes
+0.024757804090419805,data engineering | data warehousing | docker
+0.02099031216361679,data warehousing | docker | sql
+0.02099031216361679,data warehousing | docker | python
+0.024219590958019375,docker | hadoop | kubernetes
+0.023681377825618945,docker | hadoop | python
+0.022066738428417654,docker | hadoop | sql
+0.022066738428417654,docker | hadoop | spark
+0.1318622174381055,airflow | python
+0.10818083961248655,airflow | sql
+0.09526372443487621,airflow | data engineering
+0.08665231431646932,airflow | spark
+0.06566200215285253,airflow | kubernetes
+0.053283100107642624,airflow | docker
+0.038751345532831,airflow | scala
+0.03713670613562971,airflow | data pipelines
+0.03444564047362755,airflow | machine learning
+0.03283100107642627,airflow | communication
+0.06566200215285253,airflow | kafka
+0.03283100107642627,airflow | hadoop
+0.07104413347685684,airflow | snowflake
+0.05705059203444564,airflow | etl
+0.05758880516684607,airflow | aws
+0.039289558665231435,airflow | java
+0.0263724434876211,airflow | data warehousing
+0.09580193756727665,airflow | python | sql
+0.07857911733046287,airflow | data engineering | python
+0.073735199138859,airflow | data engineering | sql
+0.077502691065662,airflow | python | spark
+0.062432723358449946,airflow | spark | sql
+0.0527448869752422,airflow | data engineering | spark
+0.05597416576964478,airflow | kubernetes | python
+0.045748116254036596,airflow | kubernetes | spark
+0.04413347685683531,airflow | kubernetes | sql
+0.03659849300322928,airflow | data engineering | kubernetes
+0.04305705059203445,airflow | kafka | kubernetes
+0.03606027987082885,airflow | kubernetes | snowflake
+0.04897739504843918,airflow | docker | kubernetes
+0.04843918191603875,airflow | docker | python
+0.03982777179763186,airflow | docker | spark
+0.03821313240043057,airflow | docker | sql
+0.030139935414424113,airflow | data engineering | docker
+0.03444564047362755,airflow | docker | kafka
+0.03229278794402583,airflow | docker | snowflake
+0.02798708288482239,airflow | docker | etl
+0.031754574811625406,airflow | python | scala
+0.02583423035522067,airflow | scala | spark
+0.022604951560818085,airflow | scala | sql
+0.02045209903121636,airflow | data engineering | scala
+0.023681377825618945,airflow | java | scala
+0.03390742734122713,airflow | data pipelines | python
+0.02583423035522067,airflow | data pipelines | sql
+0.022066738428417654,airflow | data engineering | data pipelines
+0.030139935414424113,airflow | machine learning | python
+0.02906350914962325,airflow | communication | python
+0.022066738428417654,airflow | communication | sql
+0.05543595263724435,airflow | kafka | python
+0.05166846071044134,airflow | kafka | spark
+0.04520990312163617,airflow | kafka | sql
+0.040365984930032295,airflow | data engineering | kafka
+0.03982777179763186,airflow | kafka | snowflake
+0.02529601722282024,airflow | hadoop | spark
+0.024757804090419805,airflow | hadoop | python
+0.02045209903121636,airflow | hadoop | scala
+0.02045209903121636,airflow | hadoop | sql
+0.06081808396124865,airflow | python | snowflake
+0.05597416576964478,airflow | snowflake | sql
+0.05005382131324004,airflow | data engineering | snowflake
+0.04305705059203445,airflow | snowflake | spark
+0.04897739504843918,airflow | etl | python
+0.04843918191603875,airflow | etl | sql
+0.043595263724434875,airflow | data engineering | etl
+0.03767491926803014,airflow | etl | snowflake
+0.03606027987082885,airflow | etl | spark
+0.029601722282023683,airflow | etl | kubernetes
+0.02906350914962325,airflow | etl | kafka
+0.04843918191603875,airflow | aws | python
+0.03444564047362755,airflow | aws | sql
+0.02583423035522067,airflow | aws | data engineering
+0.023143164693218515,airflow | aws | snowflake
+0.02045209903121636,airflow | aws | kubernetes
+0.0263724434876211,airflow | aws | spark
+0.03444564047362755,airflow | java | python
+0.022066738428417654,airflow | java | sql
+0.02045209903121636,airflow | data engineering | java
+0.0263724434876211,airflow | java | spark
+0.024219590958019375,airflow | data warehousing | sql
+0.024219590958019375,airflow | data warehousing | python
+0.07696447793326157,linux | sql
+0.07481162540365985,linux | python
+0.042518837459634015,linux | spark
+0.040365984930032295,linux | scala
+0.031216361679224973,data engineering | linux
+0.024757804090419805,kubernetes | linux
+0.023681377825618945,linux | machine learning
+0.022604951560818085,docker | linux
+0.05651237890204521,java | linux
+0.04951560818083961,hadoop | linux
+0.03821313240043057,aws | linux
+0.031216361679224973,agile | linux
+0.02045209903121636,linux | nosql
+0.03229278794402583,linux | s3
+0.022604951560818085,apache spark | linux
+0.04897739504843918,linux | python | sql
+0.03444564047362755,linux | spark | sql
+0.02529601722282024,linux | python | spark
+0.03444564047362755,hadoop | linux | spark
+0.03229278794402583,java | linux | spark
+0.03552206673842842,linux | scala | sql
+0.02798708288482239,linux | scala | spark
+0.03336921420882669,hadoop | linux | scala
+0.03444564047362755,java | linux | scala
+0.02691065662002153,data engineering | linux | sql
+0.021528525296017224,data engineering | java | linux
+0.02099031216361679,data engineering | hadoop | linux
+0.041442411194833155,java | linux | sql
+0.03606027987082885,java | linux | python
+0.04413347685683531,hadoop | linux | sql
+0.03552206673842842,hadoop | java | linux
+0.02691065662002153,hadoop | linux | python
+0.030139935414424113,aws | linux | python
+0.024219590958019375,aws | linux | sql
+0.0263724434876211,agile | linux | sql
+0.022066738428417654,agile | java | linux
+0.021528525296017224,agile | hadoop | linux
+0.02798708288482239,linux | s3 | sql
+0.0263724434876211,hadoop | linux | s3
+0.024219590958019375,linux | s3 | scala
+0.021528525296017224,java | linux | s3
+0.08772874058127018,data analytics | python
+0.08073196986006459,data analytics | sql
+0.061356297093649086,data analytics | data engineering
+0.043595263724434875,data analytics | machine learning
+0.04090419806243272,data analytics | spark
+0.031216361679224973,data analytics | data pipelines
+0.031216361679224973,data analytics | scala
+0.030139935414424113,communication | data analytics
+0.02529601722282024,data analytics | data science
+0.039289558665231435,data analytics | java
+0.04843918191603875,aws | data analytics
+0.03552206673842842,data analytics | hadoop
+0.03336921420882669,cloud computing | data analytics
+0.02691065662002153,data analytics | data warehousing
+0.023143164693218515,data analytics | nosql
+0.022604951560818085,big data | data analytics
+0.022604951560818085,data analytics | snowflake
+0.02099031216361679,data analytics | etl
+0.02529601722282024,data analytics | kafka
+0.02744886975242196,azure | data analytics
+0.07265877287405813,data analytics | python | sql
+0.05166846071044134,data analytics | data engineering | python
+0.045748116254036596,data analytics | data engineering | sql
+0.03659849300322928,data analytics | machine learning | python
+0.03390742734122713,data analytics | machine learning | sql
+0.02583423035522067,data analytics | data engineering | machine learning
+0.02045209903121636,aws | data analytics | machine learning
+0.03713670613562971,data analytics | python | spark
+0.031754574811625406,data analytics | spark | sql
+0.023143164693218515,data analytics | data engineering | spark
+0.02045209903121636,aws | data analytics | spark
+0.02798708288482239,data analytics | data pipelines | python
+0.0263724434876211,data analytics | data pipelines | sql
+0.023681377825618945,data analytics | data engineering | data pipelines
+0.02691065662002153,data analytics | python | scala
+0.024757804090419805,data analytics | scala | sql
+0.02099031216361679,data analytics | data engineering | scala
+0.02691065662002153,communication | data analytics | python
+0.023143164693218515,communication | data analytics | sql
+0.02099031216361679,data analytics | data science | sql
+0.02099031216361679,data analytics | data science | python
+0.03606027987082885,data analytics | java | python
+0.031216361679224973,data analytics | java | sql
+0.02045209903121636,aws | data analytics | java
+0.03767491926803014,aws | data analytics | python
+0.03606027987082885,aws | data analytics | sql
+0.02529601722282024,aws | data analytics | data engineering
+0.03229278794402583,data analytics | hadoop | python
+0.02852529601722282,data analytics | hadoop | sql
+0.024219590958019375,data analytics | hadoop | spark
+0.02099031216361679,data analytics | hadoop | machine learning
+0.02798708288482239,cloud computing | data analytics | python
+0.02691065662002153,cloud computing | data analytics | sql
+0.02045209903121636,cloud computing | data analytics | data engineering
+0.022604951560818085,data analytics | data warehousing | python
+0.02099031216361679,data analytics | data warehousing | sql
+0.02099031216361679,data analytics | nosql | sql
+0.02045209903121636,data analytics | nosql | python
+0.023681377825618945,azure | data analytics | python
+0.021528525296017224,azure | data analytics | sql
+0.02099031216361679,aws | azure | data analytics
+0.04198062432723358,data processing | python
+0.02852529601722282,data processing | sql
+0.02744886975242196,data engineering | data processing
+0.023681377825618945,data processing | java
+0.021528525296017224,aws | data processing
+0.024219590958019375,data processing | python | sql
+0.022604951560818085,data engineering | data processing | python
+0.02529601722282024,python | statistics
+0.021528525296017224,sql | statistics
+0.02045209903121636,python | sql | statistics
+0.021528525296017224,pandas | python
+0.17707212055974167,hadoop | python
+0.16576964477933262,hadoop | spark
+0.1652314316469322,hadoop | sql
+0.12055974165769645,hadoop | scala
+0.11948331539289558,hadoop | java
+0.09526372443487621,data engineering | hadoop
+0.08772874058127018,aws | hadoop
+0.077502691065662,hadoop | machine learning
+0.13078579117330463,hadoop | python | spark
+0.13240043057050593,hadoop | python | sql
+0.11571582346609258,hadoop | spark | sql
+0.09149623250807319,hadoop | scala | sql
+0.08719052744886975,hadoop | python | scala
+0.08557588805166846,hadoop | scala | spark
+0.09526372443487621,hadoop | java | spark
+0.09472551130247578,hadoop | java | python
+0.0844994617868676,hadoop | java | sql
+0.07965554359526372,hadoop | java | scala
+0.07965554359526372,data engineering | hadoop | sql
+0.07642626480086114,data engineering | hadoop | python
+0.06727664155005382,data engineering | hadoop | spark
+0.05166846071044134,data engineering | hadoop | java
+0.05974165769644779,data engineering | hadoop | scala
+0.07696447793326157,aws | hadoop | python
+0.06781485468245425,aws | hadoop | sql
+0.061356297093649086,aws | hadoop | spark
+0.040365984930032295,aws | hadoop | java
+0.03552206673842842,aws | data engineering | hadoop
+0.03982777179763186,aws | hadoop | scala
+0.06835306781485469,hadoop | machine learning | python
+0.05758880516684607,hadoop | machine learning | sql
+0.05651237890204521,hadoop | machine learning | spark
+0.03821313240043057,hadoop | java | machine learning
+0.03713670613562971,aws | hadoop | machine learning
+0.031216361679224973,data engineering | hadoop | machine learning
+0.031754574811625406,hadoop | machine learning | scala
+0.16361679224973089,azure | python
+0.13347685683530677,azure | sql
+0.06404736275565123,azure | spark
+0.060279870828848225,azure | scala
+0.059203444564047365,azure | hadoop
+0.14908503767491926,aws | azure
+0.0581270182992465,azure | communication
+0.07158234660925726,azure | java
+0.07911733046286329,azure | data engineering
+0.05489773950484392,azure | machine learning
+0.12055974165769645,azure | python | sql
+0.09903121636167922,aws | azure | sql
+0.0581270182992465,azure | python | spark
+0.045748116254036596,azure | spark | sql
+0.02852529601722282,azure | java | spark
+0.05166846071044134,aws | azure | spark
+0.02744886975242196,azure | data engineering | spark
+0.05866523143164693,azure | python | scala
+0.04520990312163617,azure | scala | sql
+0.021528525296017224,azure | scala | spark
+0.03498385360602799,azure | java | scala
+0.04843918191603875,aws | azure | scala
+0.03283100107642627,azure | data engineering | scala
+0.05435952637244349,azure | hadoop | python
+0.04790096878363832,azure | hadoop | sql
+0.03713670613562971,azure | hadoop | spark
+0.02691065662002153,azure | hadoop | scala
+0.045748116254036596,aws | azure | hadoop
+0.02583423035522067,azure | data engineering | hadoop
+0.024757804090419805,azure | hadoop | java
+0.12217438105489774,aws | azure | python
+0.04897739504843918,azure | communication | python
+0.04843918191603875,aws | azure | communication
+0.03767491926803014,azure | communication | sql
+0.022604951560818085,azure | communication | java
+0.02045209903121636,azure | communication | scala
+0.02798708288482239,azure | communication | data engineering
+0.06781485468245425,azure | java | python
+0.04843918191603875,azure | java | sql
+0.05597416576964478,aws | azure | java
+0.030139935414424113,azure | data engineering | java
+0.06996770721205597,azure | data engineering | python
+0.06189451022604951,azure | data engineering | sql
+0.05705059203444564,aws | azure | data engineering
+0.04520990312163617,aws | azure | machine learning
+0.021528525296017224,azure | communication | machine learning
+0.05166846071044134,azure | machine learning | python
+0.02691065662002153,azure | machine learning | spark
+0.021528525296017224,azure | java | machine learning
+0.04090419806243272,azure | machine learning | sql
+0.023681377825618945,azure | data engineering | machine learning
+0.024219590958019375,azure | hadoop | machine learning
+0.15446716899892357,kafka | python
+0.1264800861141012,kafka | sql
+0.12002152852529602,kafka | spark
+0.07857911733046287,hadoop | kafka
+0.06835306781485469,kafka | scala
+0.044671689989235736,azure | kafka
+0.09903121636167922,data engineering | kafka
+0.07696447793326157,aws | kafka
+0.04520990312163617,communication | kafka
+0.07158234660925726,java | kafka
+0.040365984930032295,kafka | machine learning
+0.11463939720129171,kafka | python | sql
+0.10064585575888052,kafka | python | spark
+0.08396124865446716,kafka | spark | sql
+0.06835306781485469,hadoop | kafka | python
+0.0581270182992465,hadoop | kafka | spark
+0.05705059203444564,hadoop | kafka | sql
+0.03606027987082885,data engineering | hadoop | kafka
+0.05489773950484392,kafka | python | scala
+0.04682454251883746,hadoop | kafka | scala
+0.04305705059203445,kafka | scala | spark
+0.04090419806243272,kafka | scala | sql
+0.03283100107642627,aws | kafka | scala
+0.031754574811625406,data engineering | kafka | scala
+0.03336921420882669,java | kafka | scala
+0.041442411194833155,azure | kafka | python
+0.03713670613562971,azure | kafka | sql
+0.02852529601722282,azure | hadoop | kafka
+0.023143164693218515,azure | kafka | scala
+0.022066738428417654,azure | kafka | spark
+0.03821313240043057,aws | azure | kafka
+0.08665231431646932,data engineering | kafka | python
+0.07158234660925726,data engineering | kafka | sql
+0.062432723358449946,data engineering | kafka | spark
+0.06297093649085038,aws | kafka | python
+0.053283100107642624,aws | kafka | sql
+0.04090419806243272,aws | kafka | spark
+0.03767491926803014,aws | hadoop | kafka
+0.03444564047362755,aws | data engineering | kafka
+0.03713670613562971,communication | kafka | python
+0.024219590958019375,communication | kafka | sql
+0.023143164693218515,aws | communication | kafka
+0.02529601722282024,communication | data engineering | kafka
+0.024757804090419805,communication | kafka | spark
+0.05758880516684607,java | kafka | python
+0.04951560818083961,java | kafka | spark
+0.03390742734122713,hadoop | java | kafka
+0.03821313240043057,java | kafka | sql
+0.031216361679224973,aws | java | kafka
+0.02906350914962325,data engineering | java | kafka
+0.031754574811625406,kafka | machine learning | python
+0.02744886975242196,kafka | machine learning | spark
+0.02583423035522067,kafka | machine learning | sql
+0.022604951560818085,hadoop | kafka | machine learning
+0.02045209903121636,data engineering | kafka | machine learning
+0.10279870828848224,databricks | python
+0.08719052744886975,databricks | sql
+0.05543595263724435,databricks | spark
+0.045748116254036596,azure | databricks
+0.03821313240043057,databricks | scala
+0.030139935414424113,databricks | hadoop
+0.024757804090419805,databricks | kafka
+0.02099031216361679,airflow | databricks
+0.031754574811625406,data pipelines | databricks
+0.030678148546824543,databricks | java
+0.023681377825618945,databricks | etl
+0.05758880516684607,aws | databricks
+0.042518837459634015,databricks | snowflake
+0.030678148546824543,databricks | machine learning
+0.05974165769644779,data engineering | databricks
+0.030139935414424113,databricks | pyspark
+0.030139935414424113,data warehousing | databricks
+0.024219590958019375,databricks | devops
+0.021528525296017224,cloud computing | databricks
+0.03390742734122713,communication | databricks
+0.07804090419806244,databricks | python | sql
+0.04790096878363832,databricks | python | spark
+0.03498385360602799,databricks | spark | sql
+0.02744886975242196,aws | databricks | spark
+0.02583423035522067,data engineering | databricks | spark
+0.03713670613562971,azure | databricks | python
+0.03283100107642627,azure | databricks | sql
+0.02099031216361679,azure | data engineering | databricks
+0.02744886975242196,aws | azure | databricks
+0.03283100107642627,databricks | python | scala
+0.02744886975242196,databricks | scala | sql
+0.023681377825618945,databricks | hadoop | python
+0.02583423035522067,data pipelines | databricks | python
+0.02099031216361679,data engineering | data pipelines | databricks
+0.02744886975242196,databricks | java | python
+0.041442411194833155,aws | databricks | python
+0.039289558665231435,aws | databricks | sql
+0.022604951560818085,aws | data engineering | databricks
+0.03229278794402583,databricks | python | snowflake
+0.023681377825618945,databricks | snowflake | sql
+0.022604951560818085,aws | databricks | snowflake
+0.02045209903121636,databricks | snowflake | spark
+0.02691065662002153,databricks | machine learning | python
+0.04951560818083961,data engineering | databricks | python
+0.04520990312163617,data engineering | databricks | sql
+0.02583423035522067,databricks | pyspark | python
+0.023143164693218515,databricks | pyspark | sql
+0.02583423035522067,data warehousing | databricks | python
+0.023143164693218515,data warehousing | databricks | sql
+0.0263724434876211,communication | databricks | python
+0.02045209903121636,communication | databricks | sql
+0.02099031216361679,communication | data engineering | databricks
+0.03821313240043057,cassandra | python
+0.03229278794402583,cassandra | sql
+0.029601722282023683,cassandra | spark
+0.02798708288482239,cassandra | hadoop
+0.02852529601722282,cassandra | java
+0.02744886975242196,cassandra | mongodb
+0.022604951560818085,cassandra | nosql
+0.02906350914962325,cassandra | python | sql
+0.0263724434876211,cassandra | python | spark
+0.023143164693218515,cassandra | spark | sql
+0.024219590958019375,cassandra | hadoop | python
+0.023681377825618945,cassandra | hadoop | spark
+0.021528525296017224,cassandra | hadoop | sql
+0.023681377825618945,cassandra | java | python
+0.024219590958019375,cassandra | mongodb | python
+0.02045209903121636,cassandra | mongodb | sql
+0.03444564047362755,python | storm
+0.03390742734122713,kafka | storm
+0.03229278794402583,sql | storm
+0.031216361679224973,spark | storm
+0.02798708288482239,airflow | storm
+0.02852529601722282,snowflake | storm
+0.02798708288482239,kubernetes | storm
+0.02744886975242196,data engineering | storm
+0.02583423035522067,docker | storm
+0.023681377825618945,etl | storm
+0.022066738428417654,helm | storm
+0.022066738428417654,continuous integration | storm
+0.022066738428417654,pyspark | storm
+0.021528525296017224,storm | tdd
+0.02045209903121636,data science | storm
+0.03229278794402583,kafka | python | storm
+0.031754574811625406,python | sql | storm
+0.030139935414424113,kafka | sql | storm
+0.030678148546824543,kafka | spark | storm
+0.030678148546824543,python | spark | storm
+0.02906350914962325,spark | sql | storm
+0.02798708288482239,airflow | sql | storm
+0.02744886975242196,airflow | python | storm
+0.0263724434876211,airflow | kafka | storm
+0.02583423035522067,airflow | spark | storm
+0.02529601722282024,airflow | kubernetes | storm
+0.02529601722282024,airflow | snowflake | storm
+0.02744886975242196,snowflake | sql | storm
+0.02744886975242196,python | snowflake | storm
+0.0263724434876211,kafka | snowflake | storm
+0.02529601722282024,snowflake | spark | storm
+0.02691065662002153,kubernetes | sql | storm
+0.0263724434876211,kubernetes | python | storm
+0.02583423035522067,kubernetes | snowflake | storm
+0.02529601722282024,kafka | kubernetes | storm
+0.024757804090419805,kubernetes | spark | storm
+0.02691065662002153,data engineering | python | storm
+0.02583423035522067,data engineering | kafka | storm
+0.02529601722282024,data engineering | sql | storm
+0.024219590958019375,data engineering | snowflake | storm
+0.023681377825618945,data engineering | spark | storm
+0.023143164693218515,airflow | data engineering | storm
+0.023143164693218515,data engineering | kubernetes | storm
+0.02583423035522067,docker | kubernetes | storm
+0.02529601722282024,docker | sql | storm
+0.024757804090419805,docker | spark | storm
+0.024757804090419805,docker | kafka | storm
+0.024757804090419805,docker | python | storm
+0.023681377825618945,airflow | docker | storm
+0.023681377825618945,docker | snowflake | storm
+0.02099031216361679,data engineering | docker | storm
+0.023143164693218515,etl | kafka | storm
+0.022604951560818085,etl | snowflake | storm
+0.022604951560818085,etl | spark | storm
+0.022604951560818085,etl | sql | storm
+0.022604951560818085,etl | python | storm
+0.022066738428417654,airflow | etl | storm
+0.022066738428417654,etl | kubernetes | storm
+0.021528525296017224,docker | etl | storm
+0.022066738428417654,docker | helm | storm
+0.022066738428417654,airflow | helm | storm
+0.022066738428417654,helm | kubernetes | storm
+0.022066738428417654,helm | snowflake | storm
+0.022066738428417654,helm | sql | storm
+0.022066738428417654,helm | kafka | storm
+0.022066738428417654,helm | python | storm
+0.021528525296017224,helm | spark | storm
+0.022066738428417654,continuous integration | docker | storm
+0.022066738428417654,continuous integration | kubernetes | storm
+0.022066738428417654,continuous integration | sql | storm
+0.022066738428417654,continuous integration | python | storm
+0.021528525296017224,airflow | continuous integration | storm
+0.021528525296017224,continuous integration | snowflake | storm
+0.021528525296017224,continuous integration | spark | storm
+0.021528525296017224,continuous integration | kafka | storm
+0.02099031216361679,continuous integration | helm | storm
+0.022066738428417654,docker | pyspark | storm
+0.022066738428417654,airflow | pyspark | storm
+0.022066738428417654,kubernetes | pyspark | storm
+0.022066738428417654,pyspark | spark | storm
+0.022066738428417654,pyspark | sql | storm
+0.022066738428417654,kafka | pyspark | storm
+0.021528525296017224,helm | pyspark | storm
+0.021528525296017224,pyspark | snowflake | storm
+0.021528525296017224,pyspark | python | storm
+0.02045209903121636,continuous integration | pyspark | storm
+0.021528525296017224,sql | storm | tdd
+0.021528525296017224,kafka | storm | tdd
+0.021528525296017224,python | storm | tdd
+0.02099031216361679,docker | storm | tdd
+0.02099031216361679,airflow | storm | tdd
+0.02099031216361679,kubernetes | storm | tdd
+0.02099031216361679,snowflake | storm | tdd
+0.02099031216361679,spark | storm | tdd
+0.02045209903121636,continuous integration | storm | tdd
+0.031216361679224973,postgres | python
+0.021528525296017224,aws | postgres
+0.1458557588805167,etl | python
+0.13993541442411195,etl | sql
+0.10764262648008611,data engineering | etl
+0.07965554359526372,etl | spark
+0.05059203444564048,etl | kafka
+0.043595263724434875,etl | kubernetes
+0.0581270182992465,etl | java
+0.03444564047362755,etl | scala
+0.029601722282023683,data pipelines | etl
+0.06350914962325081,aws | etl
+0.04413347685683531,etl | hadoop
+0.03659849300322928,etl | machine learning
+0.031754574811625406,communication | etl
+0.03229278794402583,azure | etl
+0.11840688912809473,etl | python | sql
+0.0898815931108719,data engineering | etl | python
+0.08503767491926803,data engineering | etl | sql
+0.07050592034445641,etl | python | spark
+0.06350914962325081,etl | spark | sql
+0.0527448869752422,data engineering | etl | spark
+0.044671689989235736,etl | kafka | python
+0.042518837459634015,etl | kafka | sql
+0.040365984930032295,etl | kafka | spark
+0.03713670613562971,data engineering | etl | kafka
+0.040365984930032295,etl | kubernetes | python
+0.03767491926803014,etl | kubernetes | sql
+0.03444564047362755,etl | kubernetes | spark
+0.03229278794402583,data engineering | etl | kubernetes
+0.031216361679224973,etl | kafka | kubernetes
+0.051130247578040904,etl | java | python
+0.043595263724434875,etl | java | sql
+0.02906350914962325,data engineering | etl | java
+0.0263724434876211,etl | java | spark
+0.02529601722282024,aws | etl | java
+0.024757804090419805,etl | java | scala
+0.0263724434876211,etl | python | scala
+0.02099031216361679,etl | scala | sql
+0.024757804090419805,data pipelines | etl | python
+0.022604951560818085,data pipelines | etl | sql
+0.053283100107642624,aws | etl | python
+0.04843918191603875,aws | etl | sql
+0.030139935414424113,aws | data engineering | etl
+0.023143164693218515,aws | etl | spark
+0.03552206673842842,etl | hadoop | python
+0.03336921420882669,etl | hadoop | sql
+0.02852529601722282,etl | hadoop | spark
+0.022066738428417654,etl | hadoop | java
+0.030139935414424113,etl | machine learning | python
+0.02529601722282024,etl | machine learning | sql
+0.021528525296017224,data engineering | etl | machine learning
+0.02798708288482239,communication | etl | python
+0.024757804090419805,communication | etl | sql
+0.022604951560818085,communication | data engineering | etl
+0.0263724434876211,azure | etl | python
+0.024219590958019375,azure | etl | sql
+0.15016146393972013,python | snowflake
+0.1318622174381055,snowflake | sql
+0.10064585575888052,data engineering | snowflake
+0.07857911733046287,snowflake | spark
+0.062432723358449946,etl | snowflake
+0.061356297093649086,kafka | snowflake
+0.05005382131324004,kubernetes | snowflake
+0.08019375672766416,aws | snowflake
+0.04305705059203445,azure | snowflake
+0.03606027987082885,communication | snowflake
+0.042518837459634015,java | snowflake
+0.03659849300322928,hadoop | snowflake
+0.03283100107642627,machine learning | snowflake
+0.03283100107642627,scala | snowflake
+0.030139935414424113,data pipelines | snowflake
+0.11410118406889128,python | snowflake | sql
+0.08557588805166846,data engineering | python | snowflake
+0.08180839612486544,data engineering | snowflake | sql
+0.07319698600645856,python | snowflake | spark
+0.060279870828848225,snowflake | spark | sql
+0.04682454251883746,data engineering | snowflake | spark
+0.02691065662002153,aws | snowflake | spark
+0.05382131324004306,etl | snowflake | sql
+0.05166846071044134,etl | python | snowflake
+0.04305705059203445,data engineering | etl | snowflake
+0.03390742734122713,etl | snowflake | spark
+0.05382131324004306,kafka | python | snowflake
+0.05005382131324004,kafka | snowflake | sql
+0.043595263724434875,kafka | snowflake | spark
+0.038751345532831,data engineering | kafka | snowflake
+0.031216361679224973,etl | kafka | snowflake
+0.045748116254036596,kubernetes | python | snowflake
+0.04090419806243272,kubernetes | snowflake | sql
+0.03659849300322928,kafka | kubernetes | snowflake
+0.03659849300322928,kubernetes | snowflake | spark
+0.03390742734122713,data engineering | kubernetes | snowflake
+0.02906350914962325,etl | kubernetes | snowflake
+0.06189451022604951,aws | python | snowflake
+0.05543595263724435,aws | snowflake | sql
+0.03283100107642627,aws | data engineering | snowflake
+0.03713670613562971,azure | python | snowflake
+0.031216361679224973,azure | snowflake | sql
+0.030139935414424113,aws | azure | snowflake
+0.02045209903121636,azure | data engineering | snowflake
+0.02583423035522067,communication | python | snowflake
+0.024757804090419805,aws | communication | snowflake
+0.040365984930032295,java | python | snowflake
+0.02798708288482239,java | snowflake | sql
+0.03283100107642627,hadoop | python | snowflake
+0.02583423035522067,hadoop | snowflake | spark
+0.02529601722282024,hadoop | snowflake | sql
+0.02852529601722282,machine learning | python | snowflake
+0.02045209903121636,machine learning | snowflake | sql
+0.031754574811625406,python | scala | snowflake
+0.023143164693218515,scala | snowflake | sql
+0.02691065662002153,data pipelines | python | snowflake
+0.024219590958019375,data pipelines | snowflake | sql
+0.02045209903121636,data engineering | data pipelines | snowflake
+0.116254036598493,pyspark | python
+0.0968783638320775,pyspark | sql
+0.06297093649085038,data engineering | pyspark
+0.06081808396124865,pyspark | spark
+0.04790096878363832,pyspark | snowflake
+0.04682454251883746,etl | pyspark
+0.04198062432723358,kafka | pyspark
+0.03283100107642627,airflow | pyspark
+0.031754574811625406,kubernetes | pyspark
+0.030139935414424113,data science | pyspark
+0.030139935414424113,docker | pyspark
+0.024219590958019375,java | pyspark
+0.0263724434876211,data warehousing | pyspark
+0.0263724434876211,hadoop | pyspark
+0.02045209903121636,machine learning | pyspark
+0.0263724434876211,data pipelines | pyspark
+0.024757804090419805,data modeling | pyspark
+0.02798708288482239,pyspark | scala
+0.03229278794402583,aws | pyspark
+0.02691065662002153,communication | pyspark
+0.022066738428417654,azure | pyspark
+0.08826695371367062,pyspark | python | sql
+0.06081808396124865,data engineering | pyspark | python
+0.04951560818083961,data engineering | pyspark | sql
+0.05651237890204521,pyspark | python | spark
+0.04790096878363832,pyspark | spark | sql
+0.03713670613562971,data engineering | pyspark | spark
+0.04682454251883746,pyspark | python | snowflake
+0.042518837459634015,pyspark | snowflake | sql
+0.031216361679224973,pyspark | snowflake | spark
+0.031216361679224973,data engineering | pyspark | snowflake
+0.04520990312163617,etl | pyspark | python
+0.03982777179763186,etl | pyspark | sql
+0.03283100107642627,etl | pyspark | spark
+0.03283100107642627,data engineering | etl | pyspark
+0.02744886975242196,etl | pyspark | snowflake
+0.039289558665231435,kafka | pyspark | python
+0.03767491926803014,kafka | pyspark | spark
+0.03444564047362755,kafka | pyspark | sql
+0.02906350914962325,kafka | pyspark | snowflake
+0.02798708288482239,data engineering | kafka | pyspark
+0.0263724434876211,etl | kafka | pyspark
+0.030678148546824543,airflow | pyspark | python
+0.029601722282023683,airflow | pyspark | sql
+0.02744886975242196,airflow | pyspark | snowflake
+0.02691065662002153,airflow | kafka | pyspark
+0.02691065662002153,airflow | pyspark | spark
+0.02529601722282024,airflow | data engineering | pyspark
+0.023143164693218515,airflow | etl | pyspark
+0.031216361679224973,kubernetes | pyspark | python
+0.02906350914962325,kubernetes | pyspark | spark
+0.02906350914962325,kubernetes | pyspark | sql
+0.02744886975242196,kafka | kubernetes | pyspark
+0.02583423035522067,kubernetes | pyspark | snowflake
+0.02529601722282024,airflow | kubernetes | pyspark
+0.02529601722282024,data engineering | kubernetes | pyspark
+0.024757804090419805,etl | kubernetes | pyspark
+0.030139935414424113,data science | pyspark | python
+0.02798708288482239,data science | pyspark | sql
+0.02583423035522067,data engineering | data science | pyspark
+0.022066738428417654,data science | pyspark | spark
+0.02099031216361679,data science | pyspark | snowflake
+0.02906350914962325,docker | pyspark | sql
+0.02906350914962325,docker | pyspark | python
+0.02798708288482239,docker | pyspark | spark
+0.02744886975242196,docker | kubernetes | pyspark
+0.02691065662002153,docker | kafka | pyspark
+0.02529601722282024,docker | etl | pyspark
+0.024757804090419805,airflow | docker | pyspark
+0.024219590958019375,docker | pyspark | snowflake
+0.024219590958019375,data engineering | docker | pyspark
+0.023143164693218515,java | pyspark | python
+0.023143164693218515,data warehousing | pyspark | sql
+0.023681377825618945,data warehousing | pyspark | python
+0.02045209903121636,hadoop | pyspark | sql
+0.024219590958019375,data pipelines | pyspark | python
+0.021528525296017224,data modeling | pyspark | python
+0.023143164693218515,pyspark | python | scala
+0.02906350914962325,aws | pyspark | python
+0.023681377825618945,aws | pyspark | sql
+0.024219590958019375,communication | pyspark | python
+0.02045209903121636,communication | pyspark | sql
+0.05705059203444564,business intelligence | python
+0.0527448869752422,business intelligence | sql
+0.04682454251883746,business intelligence | data engineering
+0.04090419806243272,business intelligence | spark
+0.03229278794402583,business intelligence | snowflake
+0.031216361679224973,business intelligence | data science
+0.02906350914962325,business intelligence | kafka
+0.02798708288482239,airflow | business intelligence
+0.02691065662002153,business intelligence | kubernetes
+0.0263724434876211,business intelligence | etl
+0.024219590958019375,business intelligence | docker
+0.022066738428417654,business intelligence | pyspark
+0.024757804090419805,business intelligence | hadoop
+0.022604951560818085,business intelligence | data warehousing
+0.022066738428417654,aws | business intelligence
+0.02099031216361679,business intelligence | machine learning
+0.04951560818083961,business intelligence | python | sql
+0.044671689989235736,business intelligence | data engineering | python
+0.04198062432723358,business intelligence | data engineering | sql
+0.039289558665231435,business intelligence | python | spark
+0.03552206673842842,business intelligence | spark | sql
+0.03390742734122713,business intelligence | data engineering | spark
+0.029601722282023683,business intelligence | snowflake | sql
+0.029601722282023683,business intelligence | python | snowflake
+0.02744886975242196,business intelligence | data engineering | snowflake
+0.023681377825618945,business intelligence | snowflake | spark
+0.029601722282023683,business intelligence | data science | python
+0.02906350914962325,business intelligence | data science | sql
+0.02744886975242196,business intelligence | data engineering | data science
+0.023143164693218515,business intelligence | data science | spark
+0.021528525296017224,business intelligence | data science | snowflake
+0.02798708288482239,business intelligence | kafka | python
+0.0263724434876211,business intelligence | kafka | sql
+0.02583423035522067,business intelligence | data engineering | kafka
+0.02529601722282024,business intelligence | kafka | spark
+0.022066738428417654,business intelligence | kafka | snowflake
+0.02583423035522067,airflow | business intelligence | python
+0.024757804090419805,airflow | business intelligence | sql
+0.023681377825618945,airflow | business intelligence | data engineering
+0.022604951560818085,airflow | business intelligence | spark
+0.021528525296017224,airflow | business intelligence | snowflake
+0.02099031216361679,airflow | business intelligence | kafka
+0.02583423035522067,business intelligence | kubernetes | python
+0.024757804090419805,business intelligence | kubernetes | sql
+0.024219590958019375,business intelligence | data engineering | kubernetes
+0.022604951560818085,business intelligence | kubernetes | spark
+0.02099031216361679,business intelligence | data science | kubernetes
+0.024757804090419805,business intelligence | etl | sql
+0.024219590958019375,business intelligence | etl | python
+0.023143164693218515,business intelligence | data engineering | etl
+0.02045209903121636,business intelligence | data science | etl
+0.02045209903121636,business intelligence | etl | spark
+0.023681377825618945,business intelligence | docker | sql
+0.023681377825618945,business intelligence | docker | python
+0.022604951560818085,business intelligence | docker | kubernetes
+0.021528525296017224,business intelligence | data engineering | docker
+0.02099031216361679,business intelligence | docker | spark
+0.021528525296017224,business intelligence | pyspark | python
+0.02099031216361679,business intelligence | pyspark | sql
+0.02045209903121636,business intelligence | data engineering | pyspark
+0.023143164693218515,business intelligence | hadoop | python
+0.05435952637244349,continuous integration | python
+0.043595263724434875,continuous integration | sql
+0.03982777179763186,continuous integration | docker
+0.03767491926803014,continuous integration | kubernetes
+0.03713670613562971,continuous integration | spark
+0.03444564047362755,airflow | continuous integration
+0.03229278794402583,continuous integration | data engineering
+0.030678148546824543,continuous integration | snowflake
+0.02798708288482239,continuous integration | etl
+0.02798708288482239,continuous integration | kafka
+0.02744886975242196,continuous integration | pyspark
+0.02583423035522067,continuous integration | data science
+0.040365984930032295,continuous integration | python | sql
+0.03713670613562971,continuous integration | docker | python
+0.030139935414424113,continuous integration | docker | sql
+0.03659849300322928,continuous integration | docker | kubernetes
+0.03552206673842842,continuous integration | kubernetes | python
+0.02798708288482239,continuous integration | kubernetes | sql
+0.03498385360602799,continuous integration | python | spark
+0.03336921420882669,continuous integration | spark | sql
+0.030139935414424113,continuous integration | docker | spark
+0.02798708288482239,continuous integration | kubernetes | spark
+0.03390742734122713,airflow | continuous integration | kubernetes
+0.03390742734122713,airflow | continuous integration | python
+0.03283100107642627,airflow | continuous integration | docker
+0.02583423035522067,airflow | continuous integration | spark
+0.02583423035522067,airflow | continuous integration | sql
+0.030139935414424113,continuous integration | data engineering | python
+0.02906350914962325,continuous integration | data engineering | sql
+0.0263724434876211,continuous integration | data engineering | spark
+0.02529601722282024,continuous integration | data engineering | docker
+0.023681377825618945,continuous integration | data engineering | kubernetes
+0.023143164693218515,airflow | continuous integration | data engineering
+0.030139935414424113,continuous integration | python | snowflake
+0.029601722282023683,continuous integration | snowflake | sql
+0.02529601722282024,continuous integration | data engineering | snowflake
+0.02529601722282024,airflow | continuous integration | snowflake
+0.02529601722282024,continuous integration | snowflake | spark
+0.02529601722282024,continuous integration | kubernetes | snowflake
+0.02529601722282024,continuous integration | docker | snowflake
+0.02744886975242196,continuous integration | etl | sql
+0.0263724434876211,continuous integration | etl | python
+0.02529601722282024,continuous integration | etl | spark
+0.023681377825618945,continuous integration | etl | snowflake
+0.023143164693218515,airflow | continuous integration | etl
+0.023143164693218515,continuous integration | etl | kubernetes
+0.023143164693218515,continuous integration | docker | etl
+0.022604951560818085,continuous integration | data engineering | etl
+0.02744886975242196,continuous integration | kafka | python
+0.02691065662002153,continuous integration | kafka | sql
+0.0263724434876211,continuous integration | kafka | spark
+0.0263724434876211,continuous integration | kafka | kubernetes
+0.0263724434876211,continuous integration | docker | kafka
+0.02583423035522067,continuous integration | kafka | snowflake
+0.02583423035522067,airflow | continuous integration | kafka
+0.024757804090419805,continuous integration | etl | kafka
+0.023143164693218515,continuous integration | data engineering | kafka
+0.02744886975242196,continuous integration | pyspark | python
+0.024757804090419805,continuous integration | pyspark | spark
+0.024757804090419805,continuous integration | pyspark | sql
+0.023681377825618945,continuous integration | pyspark | snowflake
+0.022604951560818085,continuous integration | kafka | pyspark
+0.022604951560818085,continuous integration | kubernetes | pyspark
+0.022604951560818085,continuous integration | docker | pyspark
+0.022066738428417654,airflow | continuous integration | pyspark
+0.02099031216361679,continuous integration | etl | pyspark
+0.02045209903121636,continuous integration | data engineering | pyspark
+0.024757804090419805,continuous integration | data science | python
+0.022066738428417654,continuous integration | data science | snowflake
+0.022066738428417654,continuous integration | data engineering | data science
+0.022066738428417654,continuous integration | data science | kubernetes
+0.022066738428417654,continuous integration | data science | sql
+0.021528525296017224,continuous integration | data science | spark
+0.021528525296017224,continuous integration | data science | docker
+0.02099031216361679,airflow | continuous integration | data science
+0.03498385360602799,data warehouses | sql
+0.03498385360602799,data warehouses | python
+0.02744886975242196,data warehouses | spark
+0.02529601722282024,data engineering | data warehouses
+0.024757804090419805,data warehouses | kafka
+0.024219590958019375,data warehouses | snowflake
+0.023143164693218515,data warehouses | kubernetes
+0.022066738428417654,data warehouses | docker
+0.022066738428417654,data warehouses | etl
+0.031216361679224973,data warehouses | python | sql
+0.02583423035522067,data warehouses | python | spark
+0.02529601722282024,data warehouses | spark | sql
+0.023681377825618945,data engineering | data warehouses | sql
+0.023143164693218515,data engineering | data warehouses | python
+0.023681377825618945,data warehouses | kafka | python
+0.023143164693218515,data warehouses | kafka | sql
+0.022604951560818085,data warehouses | kafka | spark
+0.022066738428417654,data warehouses | python | snowflake
+0.02099031216361679,data warehouses | snowflake | spark
+0.02099031216361679,data warehouses | snowflake | sql
+0.02045209903121636,data warehouses | kafka | snowflake
+0.023143164693218515,data warehouses | kubernetes | python
+0.021528525296017224,data warehouses | kubernetes | sql
+0.02045209903121636,data warehouses | kubernetes | spark
+0.022066738428417654,data warehouses | docker | kubernetes
+0.022066738428417654,data warehouses | docker | python
+0.02099031216361679,data warehouses | docker | sql
+0.02099031216361679,data warehouses | etl | sql
+0.02045209903121636,data warehouses | etl | python
+0.03821313240043057,python | tdd
+0.03606027987082885,airflow | tdd
+0.03336921420882669,kubernetes | tdd
+0.03229278794402583,docker | tdd
+0.031216361679224973,continuous integration | tdd
+0.029601722282023683,sql | tdd
+0.02798708288482239,kafka | tdd
+0.02798708288482239,spark | tdd
+0.02691065662002153,data engineering | tdd
+0.0263724434876211,snowflake | tdd
+0.024219590958019375,etl | tdd
+0.022066738428417654,pyspark | tdd
+0.02099031216361679,data science | tdd
+0.03552206673842842,airflow | python | tdd
+0.03283100107642627,airflow | kubernetes | tdd
+0.03283100107642627,kubernetes | python | tdd
+0.03229278794402583,docker | kubernetes | tdd
+0.031754574811625406,airflow | docker | tdd
+0.031754574811625406,docker | python | tdd
+0.030678148546824543,continuous integration | kubernetes | tdd
+0.030678148546824543,airflow | continuous integration | tdd
+0.030678148546824543,continuous integration | python | tdd
+0.029601722282023683,continuous integration | docker | tdd
+0.029601722282023683,python | sql | tdd
+0.02744886975242196,airflow | sql | tdd
+0.02529601722282024,docker | sql | tdd
+0.02529601722282024,kubernetes | sql | tdd
+0.023143164693218515,continuous integration | sql | tdd
+0.02798708288482239,kafka | python | tdd
+0.02691065662002153,kafka | sql | tdd
+0.0263724434876211,airflow | kafka | tdd
+0.02583423035522067,docker | kafka | tdd
+0.02583423035522067,kafka | kubernetes | tdd
+0.024219590958019375,continuous integration | kafka | tdd
+0.02798708288482239,python | spark | tdd
+0.02691065662002153,spark | sql | tdd
+0.0263724434876211,kafka | spark | tdd
+0.0263724434876211,airflow | spark | tdd
+0.024757804090419805,docker | spark | tdd
+0.024757804090419805,kubernetes | spark | tdd
+0.023143164693218515,continuous integration | spark | tdd
+0.02691065662002153,data engineering | python | tdd
+0.02529601722282024,data engineering | spark | tdd
+0.02529601722282024,data engineering | sql | tdd
+0.024219590958019375,data engineering | kafka | tdd
+0.024219590958019375,airflow | data engineering | tdd
+0.022604951560818085,data engineering | docker | tdd
+0.022604951560818085,data engineering | kubernetes | tdd
+0.021528525296017224,continuous integration | data engineering | tdd
+0.0263724434876211,python | snowflake | tdd
+0.02529601722282024,kafka | snowflake | tdd
+0.02529601722282024,snowflake | sql | tdd
+0.02529601722282024,airflow | snowflake | tdd
+0.024757804090419805,snowflake | spark | tdd
+0.024219590958019375,docker | snowflake | tdd
+0.024219590958019375,kubernetes | snowflake | tdd
+0.023143164693218515,data engineering | snowflake | tdd
+0.023143164693218515,continuous integration | snowflake | tdd
+0.024219590958019375,etl | python | tdd
+0.023681377825618945,etl | spark | tdd
+0.023681377825618945,etl | kafka | tdd
+0.023143164693218515,etl | snowflake | tdd
+0.023143164693218515,etl | sql | tdd
+0.022604951560818085,docker | etl | tdd
+0.022604951560818085,etl | kubernetes | tdd
+0.022604951560818085,airflow | etl | tdd
+0.021528525296017224,data engineering | etl | tdd
+0.021528525296017224,continuous integration | etl | tdd
+0.022066738428417654,pyspark | spark | tdd
+0.022066738428417654,kafka | pyspark | tdd
+0.022066738428417654,docker | pyspark | tdd
+0.022066738428417654,kubernetes | pyspark | tdd
+0.022066738428417654,pyspark | python | tdd
+0.021528525296017224,pyspark | snowflake | tdd
+0.021528525296017224,pyspark | sql | tdd
+0.021528525296017224,airflow | pyspark | tdd
+0.02045209903121636,continuous integration | pyspark | tdd
+0.02099031216361679,airflow | data science | tdd
+0.02099031216361679,data science | python | tdd
+0.03821313240043057,docker | helm
+0.03821313240043057,helm | kubernetes
+0.03283100107642627,data engineering | helm
+0.029601722282023683,helm | python
+0.02798708288482239,helm | kafka
+0.02691065662002153,helm | sql
+0.0263724434876211,helm | spark
+0.02583423035522067,airflow | helm
+0.02583423035522067,helm | snowflake
+0.02529601722282024,continuous integration | helm
+0.024757804090419805,etl | helm
+0.023681377825618945,helm | pyspark
+0.023143164693218515,helm | tdd
+0.03821313240043057,docker | helm | kubernetes
+0.03283100107642627,data engineering | helm | kubernetes
+0.03283100107642627,data engineering | docker | helm
+0.029601722282023683,helm | kubernetes | python
+0.029601722282023683,docker | helm | python
+0.024219590958019375,data engineering | helm | python
+0.02798708288482239,helm | kafka | kubernetes
+0.02798708288482239,docker | helm | kafka
+0.02744886975242196,helm | kafka | python
+0.024219590958019375,data engineering | helm | kafka
+0.02691065662002153,helm | python | sql
+0.02691065662002153,helm | kubernetes | sql
+0.02691065662002153,docker | helm | sql
+0.02583423035522067,helm | kafka | sql
+0.023143164693218515,data engineering | helm | sql
+0.0263724434876211,helm | python | spark
+0.0263724434876211,helm | kubernetes | spark
+0.0263724434876211,docker | helm | spark
+0.02583423035522067,helm | spark | sql
+0.02583423035522067,helm | kafka | spark
+0.023143164693218515,data engineering | helm | spark
+0.02583423035522067,airflow | helm | kafka
+0.02583423035522067,airflow | helm | python
+0.02583423035522067,airflow | helm | kubernetes
+0.02583423035522067,airflow | docker | helm
+0.02529601722282024,airflow | helm | spark
+0.02529601722282024,airflow | helm | sql
+0.023143164693218515,airflow | data engineering | helm
+0.02583423035522067,airflow | helm | snowflake
+0.02583423035522067,helm | kafka | snowflake
+0.02583423035522067,helm | python | snowflake
+0.02583423035522067,helm | kubernetes | snowflake
+0.02583423035522067,docker | helm | snowflake
+0.02529601722282024,helm | snowflake | spark
+0.02529601722282024,helm | snowflake | sql
+0.023143164693218515,data engineering | helm | snowflake
+0.02529601722282024,continuous integration | helm | python
+0.02529601722282024,continuous integration | helm | kubernetes
+0.02529601722282024,continuous integration | docker | helm
+0.024757804090419805,continuous integration | helm | sql
+0.024757804090419805,continuous integration | helm | kafka
+0.024219590958019375,continuous integration | helm | snowflake
+0.024219590958019375,airflow | continuous integration | helm
+0.024219590958019375,continuous integration | helm | spark
+0.022066738428417654,continuous integration | data engineering | helm
+0.024757804090419805,etl | helm | spark
+0.024757804090419805,etl | helm | python
+0.024757804090419805,etl | helm | kubernetes
+0.024757804090419805,docker | etl | helm
+0.024219590958019375,etl | helm | sql
+0.024219590958019375,etl | helm | kafka
+0.023681377825618945,etl | helm | snowflake
+0.023681377825618945,airflow | etl | helm
+0.022604951560818085,continuous integration | etl | helm
+0.021528525296017224,data engineering | etl | helm
+0.023681377825618945,helm | pyspark | spark
+0.023681377825618945,helm | kafka | pyspark
+0.023681377825618945,helm | pyspark | python
+0.023681377825618945,helm | kubernetes | pyspark
+0.023681377825618945,docker | helm | pyspark
+0.023143164693218515,helm | pyspark | snowflake
+0.023143164693218515,airflow | helm | pyspark
+0.023143164693218515,helm | pyspark | sql
+0.022066738428417654,etl | helm | pyspark
+0.022066738428417654,continuous integration | helm | pyspark
+0.02045209903121636,data engineering | helm | pyspark
+0.023143164693218515,helm | snowflake | tdd
+0.023143164693218515,airflow | helm | tdd
+0.023143164693218515,helm | kafka | tdd
+0.023143164693218515,helm | python | tdd
+0.023143164693218515,helm | kubernetes | tdd
+0.023143164693218515,docker | helm | tdd
+0.022604951560818085,continuous integration | helm | tdd
+0.022604951560818085,helm | spark | tdd
+0.022604951560818085,helm | sql | tdd
+0.02099031216361679,helm | pyspark | tdd
+0.02099031216361679,etl | helm | tdd
+0.02045209903121636,data engineering | helm | tdd
+0.02583423035522067,deployment | python
+0.022604951560818085,deployment | sql
+0.021528525296017224,deployment | docker
+0.02045209903121636,deployment | spark
+0.021528525296017224,deployment | python | sql
+0.02045209903121636,deployment | python | spark
+0.02691065662002153,data classification | python
+0.02529601722282024,data classification | sql
+0.024219590958019375,data classification | spark
+0.023143164693218515,data classification | data engineering
+0.022604951560818085,airflow | data classification
+0.022604951560818085,data classification | snowflake
+0.022604951560818085,data classification | kafka
+0.022066738428417654,data classification | docker
+0.022066738428417654,data classification | kubernetes
+0.021528525296017224,data classification | helm
+0.021528525296017224,continuous integration | data classification
+0.021528525296017224,data classification | etl
+0.02099031216361679,data classification | tdd
+0.02099031216361679,data classification | pyspark
+0.02045209903121636,data classification | storm
+0.02529601722282024,data classification | python | sql
+0.024219590958019375,data classification | python | spark
+0.022604951560818085,data classification | spark | sql
+0.022604951560818085,data classification | data engineering | python
+0.022066738428417654,data classification | data engineering | spark
+0.02099031216361679,data classification | data engineering | sql
+0.022604951560818085,airflow | data classification | python
+0.022066738428417654,airflow | data classification | spark
+0.022066738428417654,airflow | data classification | sql
+0.02045209903121636,airflow | data classification | data engineering
+0.022604951560818085,data classification | python | snowflake
+0.022066738428417654,airflow | data classification | snowflake
+0.022066738428417654,data classification | snowflake | spark
+0.022066738428417654,data classification | snowflake | sql
+0.02099031216361679,data classification | data engineering | snowflake
+0.022604951560818085,data classification | kafka | snowflake
+0.022604951560818085,data classification | kafka | python
+0.022066738428417654,airflow | data classification | kafka
+0.022066738428417654,data classification | kafka | spark
+0.022066738428417654,data classification | kafka | sql
+0.02099031216361679,data classification | data engineering | kafka
+0.022066738428417654,data classification | docker | kafka
+0.022066738428417654,data classification | docker | snowflake
+0.022066738428417654,airflow | data classification | docker
+0.022066738428417654,data classification | docker | python
+0.021528525296017224,data classification | docker | spark
+0.021528525296017224,data classification | docker | sql
+0.02045209903121636,data classification | data engineering | docker
+0.022066738428417654,data classification | docker | kubernetes
+0.022066738428417654,data classification | kafka | kubernetes
+0.022066738428417654,data classification | kubernetes | snowflake
+0.022066738428417654,airflow | data classification | kubernetes
+0.022066738428417654,data classification | kubernetes | python
+0.021528525296017224,data classification | kubernetes | spark
+0.021528525296017224,data classification | kubernetes | sql
+0.02045209903121636,data classification | data engineering | kubernetes
+0.021528525296017224,data classification | helm | kubernetes
+0.021528525296017224,data classification | docker | helm
+0.021528525296017224,data classification | helm | kafka
+0.021528525296017224,data classification | helm | snowflake
+0.021528525296017224,airflow | data classification | helm
+0.021528525296017224,data classification | helm | python
+0.02099031216361679,data classification | helm | spark
+0.02099031216361679,data classification | helm | sql
+0.021528525296017224,continuous integration | data classification | kubernetes
+0.021528525296017224,continuous integration | data classification | docker
+0.021528525296017224,continuous integration | data classification | kafka
+0.021528525296017224,continuous integration | data classification | snowflake
+0.021528525296017224,airflow | continuous integration | data classification
+0.021528525296017224,continuous integration | data classification | python
+0.02099031216361679,continuous integration | data classification | helm
+0.02099031216361679,continuous integration | data classification | spark
+0.02099031216361679,continuous integration | data classification | sql
+0.021528525296017224,data classification | etl | python
+0.02099031216361679,data classification | etl | kafka
+0.02099031216361679,data classification | etl | snowflake
+0.02099031216361679,data classification | etl | spark
+0.02099031216361679,data classification | etl | sql
+0.02045209903121636,data classification | etl | kubernetes
+0.02045209903121636,data classification | docker | etl
+0.02045209903121636,airflow | data classification | etl
+0.02099031216361679,data classification | kafka | tdd
+0.02099031216361679,data classification | snowflake | tdd
+0.02099031216361679,data classification | python | tdd
+0.02045209903121636,continuous integration | data classification | tdd
+0.02045209903121636,data classification | kubernetes | tdd
+0.02045209903121636,data classification | docker | tdd
+0.02045209903121636,airflow | data classification | tdd
+0.02045209903121636,data classification | spark | tdd
+0.02045209903121636,data classification | sql | tdd
+0.02099031216361679,data classification | pyspark | python
+0.02045209903121636,data classification | pyspark | sql
+0.02045209903121636,data classification | kafka | storm
+0.02045209903121636,data classification | snowflake | storm
+0.02045209903121636,data classification | sql | storm
+0.02045209903121636,data classification | python | storm
+0.024757804090419805,automated testing | sql
+0.024757804090419805,automated testing | python
+0.02045209903121636,automated testing | snowflake
+0.023143164693218515,automated testing | python | sql
+0.023681377825618945,python | schema design
+0.023143164693218515,data engineering | schema design
+0.023143164693218515,schema design | sql
+0.021528525296017224,docker | schema design
+0.021528525296017224,kafka | schema design
+0.02099031216361679,airflow | schema design
+0.02045209903121636,schema design | snowflake
+0.02045209903121636,etl | schema design
+0.02045209903121636,kubernetes | schema design
+0.02045209903121636,schema design | spark
+0.021528525296017224,data engineering | python | schema design
+0.022066738428417654,python | schema design | sql
+0.02099031216361679,data engineering | schema design | sql
+0.02099031216361679,data engineering | docker | schema design
+0.02099031216361679,docker | python | schema design
+0.02045209903121636,data engineering | kafka | schema design
+0.02045209903121636,python | schema design | snowflake
+0.02045209903121636,kafka | kubernetes | schema design
+0.02045209903121636,kafka | schema design | spark
+0.02583423035522067,python | sparkstreaming
+0.02529601722282024,sparkstreaming | sql
+0.024757804090419805,snowflake | sparkstreaming
+0.024219590958019375,airflow | sparkstreaming
+0.023681377825618945,sparkstreaming | storm
+0.023681377825618945,kubernetes | sparkstreaming
+0.023681377825618945,kafka | sparkstreaming
+0.023143164693218515,spark | sparkstreaming
+0.022604951560818085,data engineering | sparkstreaming
+0.021528525296017224,docker | sparkstreaming
+0.02529601722282024,python | sparkstreaming | sql
+0.024757804090419805,snowflake | sparkstreaming | sql
+0.024757804090419805,python | snowflake | sparkstreaming
+0.024219590958019375,airflow | python | sparkstreaming
+0.023681377825618945,airflow | sparkstreaming | sql
+0.023143164693218515,airflow | snowflake | sparkstreaming
+0.023681377825618945,sparkstreaming | sql | storm
+0.023681377825618945,python | sparkstreaming | storm
+0.023143164693218515,snowflake | sparkstreaming | storm
+0.022604951560818085,airflow | sparkstreaming | storm
+0.023681377825618945,airflow | kubernetes | sparkstreaming
+0.023681377825618945,kubernetes | python | sparkstreaming
+0.023143164693218515,kubernetes | snowflake | sparkstreaming
+0.023143164693218515,kubernetes | sparkstreaming | sql
+0.022066738428417654,kubernetes | sparkstreaming | storm
+0.023681377825618945,kafka | python | sparkstreaming
+0.023143164693218515,kafka | sparkstreaming | sql
+0.022604951560818085,kafka | snowflake | sparkstreaming
+0.022066738428417654,kafka | sparkstreaming | storm
+0.022066738428417654,airflow | kafka | sparkstreaming
+0.021528525296017224,kafka | kubernetes | sparkstreaming
+0.023143164693218515,kafka | spark | sparkstreaming
+0.023143164693218515,python | spark | sparkstreaming
+0.022604951560818085,spark | sparkstreaming | sql
+0.022066738428417654,snowflake | spark | sparkstreaming
+0.021528525296017224,spark | sparkstreaming | storm
+0.021528525296017224,airflow | spark | sparkstreaming
+0.02099031216361679,kubernetes | spark | sparkstreaming
+0.022604951560818085,data engineering | python | sparkstreaming
+0.022066738428417654,data engineering | kubernetes | sparkstreaming
+0.022066738428417654,airflow | data engineering | sparkstreaming
+0.022066738428417654,data engineering | snowflake | sparkstreaming
+0.022066738428417654,data engineering | sparkstreaming | sql
+0.02099031216361679,data engineering | sparkstreaming | storm
+0.02045209903121636,data engineering | kafka | sparkstreaming
+0.021528525296017224,docker | kafka | sparkstreaming
+0.021528525296017224,docker | kubernetes | sparkstreaming
+0.021528525296017224,airflow | docker | sparkstreaming
+0.021528525296017224,docker | python | sparkstreaming
+0.02099031216361679,docker | spark | sparkstreaming
+0.02099031216361679,docker | snowflake | sparkstreaming
+0.02099031216361679,docker | sparkstreaming | sql
+0.02045209903121636,docker | sparkstreaming | storm
+0.023143164693218515,dimensional data modeling | sql
+0.023143164693218515,dimensional data modeling | python
+0.021528525296017224,dimensional data modeling | snowflake
+0.022604951560818085,dimensional data modeling | python | sql
+0.02099031216361679,dimensional data modeling | python | snowflake
+0.02099031216361679,dimensional data modeling | snowflake | sql
+0.02099031216361679,airflow | data retention
+0.02099031216361679,data retention | sql
+0.02045209903121636,data retention | python
+0.02099031216361679,airflow | data retention | sql
+0.02045209903121636,airflow | data retention | python
+0.02045209903121636,data retention | python | sql
+0.2852529601722282,java | python
+0.20398277717976318,java | sql
+0.13293864370290634,aws | java
+0.11948331539289558,data engineering | java
+0.1689989235737352,java | python | sql
+0.11840688912809473,aws | java | python
+0.07804090419806244,aws | java | sql
+0.10333692142088267,data engineering | java | python
+0.08719052744886975,data engineering | java | sql
+0.04682454251883746,aws | data engineering | java
+0.04413347685683531,data mining | python
+0.03821313240043057,data mining | sql
+0.02691065662002153,data mining | java
+0.03283100107642627,data mining | machine learning
+0.02798708288482239,data mining | spark
+0.024219590958019375,data mining | hadoop
+0.02691065662002153,aws | data mining
+0.024757804090419805,data engineering | data mining
+0.022604951560818085,cloud computing | data mining
+0.03659849300322928,data mining | python | sql
+0.0263724434876211,data mining | java | python
+0.02099031216361679,data mining | java | sql
+0.030139935414424113,data mining | machine learning | python
+0.0263724434876211,data mining | machine learning | sql
+0.02583423035522067,data mining | python | spark
+0.023681377825618945,data mining | spark | sql
+0.021528525296017224,data mining | hadoop | python
+0.02045209903121636,data mining | hadoop | spark
+0.024219590958019375,aws | data mining | python
+0.02099031216361679,aws | data mining | sql
+0.023681377825618945,data engineering | data mining | python
+0.021528525296017224,data engineering | data mining | sql
+0.03552206673842842,javascript | python
+0.031216361679224973,java | javascript
+0.023681377825618945,javascript | sql
+0.02583423035522067,java | javascript | python
+0.02099031216361679,javascript | python | sql
+0.0527448869752422,apache spark | scala
+0.044671689989235736,apache spark | java
+0.02099031216361679,apache spark | data pipelines
+0.08127018299246501,apache spark | python
+0.07481162540365985,apache spark | sql
+0.04520990312163617,apache spark | aws
+0.02529601722282024,apache spark | kafka
+0.023143164693218515,apache spark | cloud computing
+0.05758880516684607,apache spark | data engineering
+0.03390742734122713,apache spark | big data
+0.04628632938643703,apache spark | hadoop
+0.022066738428417654,apache spark | azure
+0.03498385360602799,apache spark | computer science
+0.03229278794402583,apache spark | machine learning
+0.02045209903121636,agile | apache spark
+0.041442411194833155,apache spark | scala | sql
+0.030678148546824543,apache spark | python | scala
+0.029601722282023683,apache spark | data engineering | scala
+0.03283100107642627,apache spark | java | scala
+0.02691065662002153,apache spark | java | python
+0.022604951560818085,apache spark | data engineering | java
+0.03283100107642627,apache spark | java | sql
+0.02583423035522067,apache spark | hadoop | java
+0.0581270182992465,apache spark | python | sql
+0.041442411194833155,apache spark | aws | python
+0.029601722282023683,apache spark | aws | sql
+0.04090419806243272,apache spark | data engineering | sql
+0.03713670613562971,apache spark | data engineering | python
+0.03767491926803014,apache spark | hadoop | sql
+0.03659849300322928,apache spark | hadoop | scala
+0.030139935414424113,apache spark | hadoop | python
+0.024757804090419805,apache spark | data engineering | hadoop
+0.02045209903121636,apache spark | azure | python
+0.02529601722282024,data pipelines | data quality
+0.024757804090419805,data quality | java
+0.02099031216361679,data quality | scala
+0.05758880516684607,data quality | python
+0.04682454251883746,data quality | sql
+0.03498385360602799,data engineering | data quality
+0.03336921420882669,data quality | spark
+0.031754574811625406,aws | data quality
+0.022066738428417654,data pipelines | data quality | python
+0.022066738428417654,data quality | java | python
+0.04520990312163617,data quality | python | sql
+0.031754574811625406,data engineering | data quality | python
+0.02852529601722282,data engineering | data quality | sql
+0.030139935414424113,data quality | python | spark
+0.022604951560818085,data quality | spark | sql
+0.02852529601722282,aws | data quality | python
+0.023681377825618945,aws | data quality | sql
+0.023681377825618945,scala | unit testing
+0.03713670613562971,python | unit testing
+0.03336921420882669,sql | unit testing
+0.02906350914962325,data engineering | unit testing
+0.023681377825618945,python | sql | unit testing
+0.021528525296017224,data engineering | python | unit testing
+0.024757804090419805,elasticsearch | python
+0.02529601722282024,aws glue | python
+0.02099031216361679,aws glue | sql
+0.02529601722282024,nosql databases | python
+0.31808396124865446,aws | python
+0.2432723358449946,aws | sql
+0.1480086114101184,aws | data engineering
+0.21259418729817006,aws | python | sql
+0.12432723358449946,aws | data engineering | python
+0.10495156081808396,aws | data engineering | sql
+0.1232508073196986,agile | python
+0.11033369214208827,agile | sql
+0.07857911733046287,agile | aws
+0.03552206673842842,agile | communication
+0.03390742734122713,agile | azure
+0.03336921420882669,agile | snowflake
+0.02906350914962325,agile | docker
+0.02852529601722282,agile | kubernetes
+0.06942949407965554,agile | spark
+0.06673842841765339,agile | java
+0.05974165769644779,agile | data engineering
+0.05382131324004306,agile | hadoop
+0.045748116254036596,agile | machine learning
+0.031216361679224973,agile | data warehousing
+0.02852529601722282,agile | etl
+0.05166846071044134,agile | scala
+0.02744886975242196,agile | kafka
+0.02583423035522067,agile | data pipelines
+0.08880516684607104,agile | python | sql
+0.06458557588805167,agile | aws | python
+0.053283100107642624,agile | aws | sql
+0.03229278794402583,agile | communication | python
+0.023143164693218515,agile | aws | communication
+0.02045209903121636,agile | communication | sql
+0.02852529601722282,agile | azure | python
+0.02529601722282024,agile | azure | sql
+0.024757804090419805,agile | aws | azure
+0.02852529601722282,agile | python | snowflake
+0.02529601722282024,agile | snowflake | sql
+0.02045209903121636,agile | aws | snowflake
+0.024219590958019375,agile | docker | python
+0.022604951560818085,agile | docker | kubernetes
+0.02099031216361679,agile | kubernetes | python
+0.05489773950484392,agile | python | spark
+0.05435952637244349,agile | spark | sql
+0.031216361679224973,agile | aws | spark
+0.05059203444564048,agile | java | python
+0.043595263724434875,agile | java | sql
+0.03606027987082885,agile | java | spark
+0.0263724434876211,agile | aws | java
+0.04843918191603875,agile | data engineering | python
+0.04736275565123789,agile | data engineering | sql
+0.031754574811625406,agile | data engineering | spark
+0.02744886975242196,agile | data engineering | java
+0.02744886975242196,agile | aws | data engineering
+0.043595263724434875,agile | hadoop | sql
+0.040365984930032295,agile | hadoop | spark
+0.03606027987082885,agile | hadoop | python
+0.030678148546824543,agile | hadoop | java
+0.023681377825618945,agile | aws | hadoop
+0.02099031216361679,agile | data engineering | hadoop
+0.039289558665231435,agile | machine learning | python
+0.030678148546824543,agile | machine learning | sql
+0.02691065662002153,agile | aws | machine learning
+0.022066738428417654,agile | machine learning | spark
+0.02691065662002153,agile | data warehousing | python
+0.02583423035522067,agile | data warehousing | sql
+0.023681377825618945,agile | etl | sql
+0.021528525296017224,agile | etl | python
+0.03659849300322928,agile | scala | sql
+0.03498385360602799,agile | python | scala
+0.029601722282023683,agile | scala | spark
+0.02906350914962325,agile | hadoop | scala
+0.03606027987082885,agile | java | scala
+0.02529601722282024,agile | data engineering | scala
+0.022066738428417654,agile | kafka | python
+0.024757804090419805,agile | data pipelines | python
+0.12809472551130247,cloud computing | python
+0.09149623250807319,cloud computing | sql
+0.09095801937567277,aws | cloud computing
+0.04951560818083961,cloud computing | communication
+0.04897739504843918,azure | cloud computing
+0.038751345532831,cloud computing | kubernetes
+0.03498385360602799,agile | cloud computing
+0.030678148546824543,cloud computing | docker
+0.02529601722282024,cloud computing | snowflake
+0.06835306781485469,cloud computing | data engineering
+0.0651237890204521,cloud computing | machine learning
+0.06458557588805167,cloud computing | java
+0.06189451022604951,cloud computing | spark
+0.04305705059203445,cloud computing | data warehousing
+0.041442411194833155,cloud computing | hadoop
+0.040365984930032295,cloud computing | nosql
+0.02099031216361679,cloud computing | etl
+0.02744886975242196,cloud computing | kafka
+0.042518837459634015,cloud computing | data pipelines
+0.03606027987082885,cloud computing | scala
+0.03283100107642627,cloud computing | data science
+0.02529601722282024,airflow | cloud computing
+0.08288482238966631,cloud computing | python | sql
+0.077502691065662,aws | cloud computing | python
+0.05166846071044134,aws | cloud computing | sql
+0.040365984930032295,cloud computing | communication | python
+0.030678148546824543,cloud computing | communication | sql
+0.029601722282023683,aws | cloud computing | communication
+0.0263724434876211,cloud computing | communication | data engineering
+0.021528525296017224,cloud computing | communication | java
+0.02099031216361679,cloud computing | communication | machine learning
+0.04198062432723358,azure | cloud computing | python
+0.04090419806243272,aws | azure | cloud computing
+0.03229278794402583,azure | cloud computing | sql
+0.024757804090419805,azure | cloud computing | java
+0.02099031216361679,azure | cloud computing | spark
+0.02099031216361679,azure | cloud computing | machine learning
+0.021528525296017224,azure | cloud computing | data engineering
+0.031216361679224973,cloud computing | kubernetes | python
+0.023143164693218515,aws | cloud computing | kubernetes
+0.031754574811625406,agile | cloud computing | python
+0.02529601722282024,agile | cloud computing | sql
+0.024219590958019375,agile | aws | cloud computing
+0.02744886975242196,cloud computing | docker | kubernetes
+0.02583423035522067,cloud computing | docker | python
+0.02099031216361679,cloud computing | python | snowflake
+0.05651237890204521,cloud computing | data engineering | python
+0.04790096878363832,cloud computing | data engineering | sql
+0.03552206673842842,aws | cloud computing | data engineering
+0.05651237890204521,cloud computing | machine learning | python
+0.03982777179763186,cloud computing | machine learning | sql
+0.03498385360602799,aws | cloud computing | machine learning
+0.031216361679224973,cloud computing | data engineering | machine learning
+0.05758880516684607,cloud computing | java | python
+0.041442411194833155,cloud computing | java | sql
+0.03498385360602799,aws | cloud computing | java
+0.030139935414424113,cloud computing | java | machine learning
+0.02583423035522067,cloud computing | data engineering | java
+0.053283100107642624,cloud computing | python | spark
+0.045748116254036596,cloud computing | spark | sql
+0.03552206673842842,cloud computing | data engineering | spark
+0.03498385360602799,aws | cloud computing | spark
+0.030139935414424113,cloud computing | java | spark
+0.02852529601722282,cloud computing | machine learning | spark
+0.03713670613562971,cloud computing | data warehousing | python
+0.03498385360602799,cloud computing | data warehousing | sql
+0.02906350914962325,cloud computing | data engineering | data warehousing
+0.02583423035522067,aws | cloud computing | data warehousing
+0.02045209903121636,cloud computing | data warehousing | machine learning
+0.03444564047362755,cloud computing | hadoop | python
+0.03336921420882669,cloud computing | hadoop | spark
+0.031754574811625406,cloud computing | hadoop | sql
+0.024757804090419805,cloud computing | hadoop | machine learning
+0.023681377825618945,aws | cloud computing | hadoop
+0.022066738428417654,cloud computing | hadoop | java
+0.03659849300322928,cloud computing | nosql | python
+0.031216361679224973,cloud computing | nosql | sql
+0.02744886975242196,aws | cloud computing | nosql
+0.021528525296017224,cloud computing | machine learning | nosql
+0.02099031216361679,cloud computing | nosql | spark
+0.021528525296017224,cloud computing | kafka | python
+0.03767491926803014,cloud computing | data pipelines | python
+0.02798708288482239,cloud computing | data pipelines | sql
+0.02099031216361679,aws | cloud computing | data pipelines
+0.022066738428417654,cloud computing | data pipelines | machine learning
+0.02045209903121636,cloud computing | data pipelines | spark
+0.02529601722282024,cloud computing | data engineering | data pipelines
+0.031216361679224973,cloud computing | python | scala
+0.02583423035522067,cloud computing | java | scala
+0.023143164693218515,cloud computing | scala | sql
+0.021528525296017224,aws | cloud computing | scala
+0.02099031216361679,cloud computing | data engineering | scala
+0.02852529601722282,cloud computing | data science | python
+0.022604951560818085,cloud computing | data science | machine learning
+0.022604951560818085,cloud computing | data science | sql
+0.022066738428417654,airflow | cloud computing | python
+0.0984930032292788,aws | gcp
+0.09580193756727665,gcp | python
+0.07965554359526372,azure | gcp
+0.077502691065662,gcp | sql
+0.03606027987082885,communication | gcp
+0.03336921420882669,gcp | kubernetes
+0.029601722282023683,cloud computing | gcp
+0.024219590958019375,docker | gcp
+0.038751345532831,data engineering | gcp
+0.039289558665231435,gcp | java
+0.03498385360602799,gcp | scala
+0.02798708288482239,data pipelines | gcp
+0.0263724434876211,big data | gcp
+0.024757804090419805,data warehousing | gcp
+0.044671689989235736,gcp | spark
+0.041442411194833155,gcp | hadoop
+0.040365984930032295,gcp | machine learning
+0.03444564047362755,gcp | kafka
+0.02045209903121636,airflow | gcp
+0.02744886975242196,gcp | nosql
+0.0844994617868676,aws | gcp | python
+0.07642626480086114,aws | azure | gcp
+0.06835306781485469,azure | gcp | python
+0.0688912809472551,gcp | python | sql
+0.0688912809472551,aws | gcp | sql
+0.05866523143164693,azure | gcp | sql
+0.03229278794402583,aws | communication | gcp
+0.02852529601722282,communication | gcp | python
+0.024219590958019375,azure | communication | gcp
+0.02099031216361679,communication | gcp | sql
+0.029601722282023683,gcp | kubernetes | python
+0.029601722282023683,aws | gcp | kubernetes
+0.02045209903121636,gcp | kubernetes | sql
+0.02045209903121636,azure | gcp | kubernetes
+0.02691065662002153,aws | cloud computing | gcp
+0.0263724434876211,cloud computing | gcp | python
+0.02529601722282024,azure | cloud computing | gcp
+0.022604951560818085,aws | docker | gcp
+0.022066738428417654,docker | gcp | kubernetes
+0.021528525296017224,docker | gcp | python
+0.03498385360602799,data engineering | gcp | python
+0.03336921420882669,data engineering | gcp | sql
+0.03229278794402583,aws | data engineering | gcp
+0.02852529601722282,azure | data engineering | gcp
+0.03552206673842842,gcp | java | python
+0.030139935414424113,aws | gcp | java
+0.02529601722282024,azure | gcp | java
+0.023681377825618945,gcp | java | sql
+0.02099031216361679,gcp | java | spark
+0.031754574811625406,gcp | python | scala
+0.02798708288482239,gcp | scala | sql
+0.02798708288482239,aws | gcp | scala
+0.02744886975242196,azure | gcp | scala
+0.023143164693218515,gcp | hadoop | scala
+0.02583423035522067,aws | data pipelines | gcp
+0.024219590958019375,data pipelines | gcp | python
+0.023143164693218515,aws | big data | gcp
+0.021528525296017224,azure | big data | gcp
+0.021528525296017224,big data | gcp | python
+0.022066738428417654,data warehousing | gcp | python
+0.022066738428417654,aws | data warehousing | gcp
+0.038751345532831,gcp | python | spark
+0.03552206673842842,aws | gcp | spark
+0.03283100107642627,gcp | spark | sql
+0.03336921420882669,azure | gcp | spark
+0.03552206673842842,gcp | hadoop | python
+0.03390742734122713,gcp | hadoop | sql
+0.03336921420882669,aws | gcp | hadoop
+0.02691065662002153,gcp | hadoop | spark
+0.031754574811625406,azure | gcp | hadoop
+0.03713670613562971,gcp | machine learning | python
+0.03659849300322928,aws | gcp | machine learning
+0.0263724434876211,gcp | machine learning | sql
+0.02045209903121636,gcp | machine learning | spark
+0.02691065662002153,azure | gcp | machine learning
+0.031754574811625406,gcp | kafka | python
+0.031216361679224973,aws | gcp | kafka
+0.02744886975242196,gcp | kafka | sql
+0.022604951560818085,gcp | hadoop | kafka
+0.02798708288482239,azure | gcp | kafka
+0.024219590958019375,gcp | nosql | sql
+0.023143164693218515,gcp | nosql | python
+0.024757804090419805,aws | gcp | nosql
+0.08826695371367062,git | python
+0.06781485468245425,git | sql
+0.04951560818083961,aws | git
+0.038751345532831,docker | git
+0.030678148546824543,git | kubernetes
+0.030139935414424113,agile | git
+0.02906350914962325,devops | git
+0.0263724434876211,communication | git
+0.023681377825618945,azure | git
+0.02099031216361679,cloud computing | git
+0.04413347685683531,git | java
+0.03713670613562971,git | machine learning
+0.03444564047362755,git | spark
+0.022066738428417654,git | linux
+0.030678148546824543,git | hadoop
+0.03659849300322928,data engineering | git
+0.0263724434876211,etl | git
+0.021528525296017224,data warehousing | git
+0.024757804090419805,git | nosql
+0.05543595263724435,git | python | sql
+0.042518837459634015,aws | git | python
+0.03498385360602799,aws | git | sql
+0.030678148546824543,docker | git | python
+0.021528525296017224,docker | git | sql
+0.02583423035522067,docker | git | kubernetes
+0.02583423035522067,git | kubernetes | python
+0.02529601722282024,agile | git | python
+0.024219590958019375,devops | git | python
+0.023143164693218515,communication | git | python
+0.02099031216361679,azure | git | python
+0.03606027987082885,git | java | python
+0.02099031216361679,aws | git | java
+0.02744886975242196,git | java | sql
+0.031754574811625406,git | machine learning | python
+0.02099031216361679,aws | git | machine learning
+0.023681377825618945,git | machine learning | sql
+0.02906350914962325,git | python | spark
+0.024757804090419805,git | spark | sql
+0.024757804090419805,git | hadoop | python
+0.02099031216361679,git | hadoop | spark
+0.022604951560818085,git | hadoop | sql
+0.030139935414424113,data engineering | git | python
+0.024757804090419805,data engineering | git | sql
+0.022604951560818085,etl | git | python
+0.021528525296017224,etl | git | sql
+0.022604951560818085,git | nosql | sql
+0.06835306781485469,mongodb | python
+0.05758880516684607,mongodb | sql
+0.03659849300322928,aws | mongodb
+0.0263724434876211,mongodb | snowflake
+0.024219590958019375,kubernetes | mongodb
+0.03767491926803014,data engineering | mongodb
+0.031754574811625406,hadoop | mongodb
+0.030678148546824543,mongodb | spark
+0.021528525296017224,hive | mongodb
+0.03606027987082885,mongodb | nosql
+0.02099031216361679,mongodb | scala
+0.02045209903121636,kafka | mongodb
+0.02852529601722282,java | mongodb
+0.023681377825618945,airflow | mongodb
+0.024757804090419805,etl | mongodb
+0.04843918191603875,mongodb | python | sql
+0.029601722282023683,aws | mongodb | python
+0.02691065662002153,aws | mongodb | sql
+0.022604951560818085,mongodb | snowflake | sql
+0.021528525296017224,kubernetes | mongodb | python
+0.030139935414424113,data engineering | mongodb | sql
+0.02906350914962325,data engineering | mongodb | python
+0.02852529601722282,hadoop | mongodb | python
+0.024757804090419805,hadoop | mongodb | sql
+0.02798708288482239,mongodb | python | spark
+0.024757804090419805,hadoop | mongodb | spark
+0.024219590958019375,mongodb | spark | sql
+0.030139935414424113,mongodb | nosql | python
+0.02798708288482239,mongodb | nosql | sql
+0.02045209903121636,mongodb | python | scala
+0.0263724434876211,java | mongodb | python
+0.06458557588805167,python | terraform
+0.04628632938643703,aws | terraform
+0.04198062432723358,sql | terraform
+0.030678148546824543,kubernetes | terraform
+0.029601722282023683,docker | terraform
+0.0263724434876211,communication | terraform
+0.031754574811625406,data engineering | terraform
+0.021528525296017224,spark | terraform
+0.03390742734122713,aws | python | terraform
+0.03552206673842842,python | sql | terraform
+0.023143164693218515,aws | sql | terraform
+0.023143164693218515,docker | kubernetes | terraform
+0.022066738428417654,data engineering | python | terraform
+0.05974165769644779,jenkins | python
+0.0527448869752422,jenkins | sql
+0.03659849300322928,aws | jenkins
+0.03283100107642627,git | jenkins
+0.02906350914962325,docker | jenkins
+0.024757804090419805,jenkins | kubernetes
+0.023143164693218515,devops | jenkins
+0.022604951560818085,jenkins | terraform
+0.02798708288482239,java | jenkins
+0.02691065662002153,jenkins | spark
+0.021528525296017224,jenkins | kafka
+0.02099031216361679,hadoop | jenkins
+0.024219590958019375,data engineering | jenkins
+0.040365984930032295,jenkins | python | sql
+0.02798708288482239,aws | jenkins | python
+0.02691065662002153,aws | jenkins | sql
+0.02529601722282024,git | jenkins | python
+0.022066738428417654,git | jenkins | sql
+0.022066738428417654,docker | jenkins | python
+0.023143164693218515,java | jenkins | python
+0.02099031216361679,jenkins | python | spark
+0.05166846071044134,oracle | python
+0.038751345532831,oracle | sql
+0.03444564047362755,aws | oracle
+0.031754574811625406,java | oracle
+0.023143164693218515,oracle | postgresql
+0.030678148546824543,mysql | oracle
+0.023681377825618945,oracle | spark
+0.03336921420882669,oracle | python | sql
+0.02744886975242196,aws | oracle | python
+0.02099031216361679,aws | oracle | sql
+0.02906350914962325,java | oracle | python
+0.02045209903121636,oracle | postgresql | python
+0.02583423035522067,mysql | oracle | python
+0.02045209903121636,oracle | python | spark
+0.04843918191603875,jira | python
+0.045748116254036596,jira | sql
+0.02798708288482239,aws | jira
+0.02529601722282024,git | jira
+0.02045209903121636,agile | jira
+0.02045209903121636,jira | spark
+0.022604951560818085,java | jira
+0.03767491926803014,jira | python | sql
+0.023143164693218515,aws | jira | sql
+0.022066738428417654,aws | jira | python
+0.021528525296017224,git | jira | sql
+0.02045209903121636,git | jira | python
+0.04736275565123789,bash | sql
+0.04198062432723358,bash | python
+0.031754574811625406,bash | java
+0.023681377825618945,bash | data engineering
+0.03606027987082885,bash | linux
+0.02798708288482239,bash | hadoop
+0.02744886975242196,bash | scala
+0.02529601722282024,bash | spark
+0.023681377825618945,bash | s3
+0.031216361679224973,bash | python | sql
+0.02691065662002153,bash | java | sql
+0.022066738428417654,bash | java | linux
+0.022604951560818085,bash | data engineering | sql
+0.03336921420882669,bash | linux | sql
+0.02744886975242196,bash | hadoop | sql
+0.024219590958019375,bash | hadoop | linux
+0.022066738428417654,bash | hadoop | java
+0.0263724434876211,bash | scala | sql
+0.023681377825618945,bash | hadoop | scala
+0.023681377825618945,bash | java | scala
+0.023143164693218515,bash | linux | scala
+0.023681377825618945,bash | spark | sql
+0.022066738428417654,bash | s3 | scala
+0.021528525296017224,bash | s3 | sql
+0.02045209903121636,bash | hadoop | s3
+0.02045209903121636,bash | linux | s3
+0.03283100107642627,confluence | python
+0.031216361679224973,confluence | jira
+0.02529601722282024,confluence | sql
+0.024757804090419805,aws | confluence
+0.02099031216361679,confluence | docker
+0.02583423035522067,confluence | jira | python
+0.022604951560818085,confluence | jira | sql
+0.02045209903121636,confluence | python | sql
+0.02099031216361679,aws | confluence | python
+0.13885898815931108,data warehousing | python
+0.1286329386437029,data warehousing | sql
+0.1054897739504844,data engineering | data warehousing
+0.07911733046286329,aws | data warehousing
+0.0688912809472551,data warehousing | spark
+0.06081808396124865,data warehousing | java
+0.05705059203444564,data warehousing | hadoop
+0.05651237890204521,communication | data warehousing
+0.05166846071044134,data warehousing | etl
+0.045748116254036596,data warehousing | snowflake
+0.04413347685683531,data warehousing | machine learning
+0.059203444564047365,data warehousing | scala
+0.045748116254036596,azure | data warehousing
+0.041442411194833155,data warehousing | kafka
+0.042518837459634015,data pipelines | data warehousing
+0.03606027987082885,data warehousing | kubernetes
+0.11410118406889128,data warehousing | python | sql
+0.0844994617868676,data engineering | data warehousing | python
+0.07965554359526372,data engineering | data warehousing | sql
+0.06350914962325081,aws | data warehousing | python
+0.05866523143164693,aws | data warehousing | sql
+0.045748116254036596,aws | data engineering | data warehousing
+0.06189451022604951,data warehousing | python | spark
+0.0581270182992465,data warehousing | spark | sql
+0.03982777179763186,data engineering | data warehousing | spark
+0.030678148546824543,aws | data warehousing | spark
+0.05651237890204521,data warehousing | java | python
+0.05005382131324004,data warehousing | java | sql
+0.03606027987082885,data engineering | data warehousing | java
+0.02852529601722282,data warehousing | java | spark
+0.02691065662002153,aws | data warehousing | java
+0.04951560818083961,data warehousing | hadoop | python
+0.04628632938643703,data warehousing | hadoop | sql
+0.04090419806243272,data warehousing | hadoop | spark
+0.030678148546824543,data engineering | data warehousing | hadoop
+0.02691065662002153,aws | data warehousing | hadoop
+0.0263724434876211,data warehousing | hadoop | java
+0.031754574811625406,data warehousing | hadoop | scala
+0.043595263724434875,communication | data warehousing | python
+0.04090419806243272,communication | data engineering | data warehousing
+0.03821313240043057,communication | data warehousing | sql
+0.02852529601722282,aws | communication | data warehousing
+0.02099031216361679,communication | data warehousing | spark
+0.044671689989235736,data warehousing | etl | python
+0.042518837459634015,data warehousing | etl | sql
+0.030678148546824543,data engineering | data warehousing | etl
+0.022604951560818085,aws | data warehousing | etl
+0.021528525296017224,data warehousing | etl | spark
+0.02045209903121636,data warehousing | etl | java
+0.03821313240043057,data warehousing | python | snowflake
+0.03498385360602799,data warehousing | snowflake | sql
+0.029601722282023683,data engineering | data warehousing | snowflake
+0.024757804090419805,aws | data warehousing | snowflake
+0.03767491926803014,data warehousing | machine learning | python
+0.03552206673842842,data warehousing | machine learning | sql
+0.02744886975242196,data engineering | data warehousing | machine learning
+0.021528525296017224,data warehousing | hadoop | machine learning
+0.02099031216361679,data warehousing | machine learning | spark
+0.053283100107642624,data warehousing | python | scala
+0.04843918191603875,data warehousing | scala | sql
+0.03659849300322928,data warehousing | java | scala
+0.029601722282023683,data warehousing | scala | spark
+0.03713670613562971,data engineering | data warehousing | scala
+0.02583423035522067,aws | data warehousing | scala
+0.041442411194833155,azure | data warehousing | python
+0.03552206673842842,azure | data warehousing | sql
+0.02045209903121636,azure | data warehousing | scala
+0.03498385360602799,aws | azure | data warehousing
+0.02798708288482239,azure | data engineering | data warehousing
+0.03498385360602799,data warehousing | kafka | python
+0.03444564047362755,data warehousing | kafka | sql
+0.02099031216361679,aws | data warehousing | kafka
+0.02691065662002153,data warehousing | kafka | spark
+0.024219590958019375,data warehousing | hadoop | kafka
+0.02529601722282024,data engineering | data warehousing | kafka
+0.03821313240043057,data pipelines | data warehousing | python
+0.03713670613562971,data pipelines | data warehousing | sql
+0.02852529601722282,data engineering | data pipelines | data warehousing
+0.022066738428417654,data pipelines | data warehousing | spark
+0.022066738428417654,aws | data pipelines | data warehousing
+0.02045209903121636,data pipelines | data warehousing | scala
+0.02852529601722282,data engineering | data warehousing | kubernetes
+0.023681377825618945,data warehousing | kubernetes | python
+0.023143164693218515,data warehousing | kubernetes | sql
+0.1092572658772874,big data | python
+0.09095801937567277,big data | sql
+0.07534983853606028,big data | spark
+0.06781485468245425,big data | java
+0.06566200215285253,big data | data engineering
+0.06350914962325081,big data | hadoop
+0.06350914962325081,aws | big data
+0.05651237890204521,big data | machine learning
+0.041442411194833155,big data | cloud computing
+0.03821313240043057,big data | communication
+0.03498385360602799,big data | nosql
+0.03336921420882669,agile | big data
+0.03336921420882669,big data | data warehousing
+0.03336921420882669,big data | etl
+0.05651237890204521,big data | scala
+0.03606027987082885,azure | big data
+0.03444564047362755,big data | data pipelines
+0.02798708288482239,big data | kafka
+0.030678148546824543,big data | data science
+0.022604951560818085,big data | kubernetes
+0.07696447793326157,big data | python | sql
+0.06458557588805167,big data | python | spark
+0.05435952637244349,big data | spark | sql
+0.0581270182992465,big data | java | python
+0.04305705059203445,big data | java | spark
+0.04305705059203445,big data | java | sql
+0.0527448869752422,big data | data engineering | python
+0.04790096878363832,big data | data engineering | sql
+0.03606027987082885,big data | data engineering | spark
+0.02691065662002153,big data | data engineering | java
+0.04843918191603875,big data | hadoop | python
+0.04628632938643703,big data | hadoop | spark
+0.04520990312163617,big data | hadoop | sql
+0.03552206673842842,big data | hadoop | java
+0.030678148546824543,big data | data engineering | hadoop
+0.0527448869752422,aws | big data | python
+0.044671689989235736,aws | big data | sql
+0.03336921420882669,aws | big data | spark
+0.02906350914962325,aws | big data | java
+0.02744886975242196,aws | big data | hadoop
+0.02583423035522067,aws | big data | data engineering
+0.04790096878363832,big data | machine learning | python
+0.03444564047362755,big data | machine learning | sql
+0.031754574811625406,big data | machine learning | spark
+0.02906350914962325,big data | data engineering | machine learning
+0.02744886975242196,aws | big data | machine learning
+0.02744886975242196,big data | hadoop | machine learning
+0.02744886975242196,big data | java | machine learning
+0.03498385360602799,big data | cloud computing | python
+0.02691065662002153,big data | cloud computing | sql
+0.02583423035522067,big data | cloud computing | machine learning
+0.024757804090419805,big data | cloud computing | spark
+0.023143164693218515,aws | big data | cloud computing
+0.022604951560818085,big data | cloud computing | data engineering
+0.022066738428417654,big data | cloud computing | java
+0.031754574811625406,big data | communication | python
+0.024757804090419805,big data | communication | sql
+0.02045209903121636,aws | big data | communication
+0.02852529601722282,big data | nosql | sql
+0.02852529601722282,big data | nosql | python
+0.022604951560818085,big data | hadoop | nosql
+0.022066738428417654,aws | big data | nosql
+0.02099031216361679,big data | nosql | spark
+0.02691065662002153,agile | big data | sql
+0.0263724434876211,agile | big data | python
+0.02099031216361679,agile | big data | spark
+0.02906350914962325,big data | data warehousing | python
+0.024219590958019375,big data | data warehousing | sql
+0.02691065662002153,big data | etl | python
+0.021528525296017224,big data | etl | sql
+0.04682454251883746,big data | python | scala
+0.04198062432723358,big data | scala | sql
+0.03767491926803014,big data | java | scala
+0.03498385360602799,big data | scala | spark
+0.02529601722282024,aws | big data | scala
+0.02906350914962325,big data | data engineering | scala
+0.030678148546824543,big data | hadoop | scala
+0.030678148546824543,aws | azure | big data
+0.030139935414424113,azure | big data | python
+0.02529601722282024,azure | big data | sql
+0.02852529601722282,big data | data pipelines | python
+0.024219590958019375,big data | data pipelines | sql
+0.022604951560818085,big data | kafka | python
+0.02045209903121636,big data | kafka | sql
+0.02691065662002153,big data | data science | python
+0.02045209903121636,big data | data science | machine learning
+0.0721205597416577,data governance | python
+0.06297093649085038,data governance | sql
+0.05059203444564048,data engineering | data governance
+0.04736275565123789,data governance | spark
+0.040365984930032295,aws | data governance
+0.03283100107642627,data governance | hadoop
+0.03283100107642627,data governance | java
+0.030678148546824543,data governance | machine learning
+0.02852529601722282,data governance | data warehousing
+0.02798708288482239,data governance | snowflake
+0.024219590958019375,cloud computing | data governance
+0.023681377825618945,data governance | etl
+0.022066738428417654,data governance | nosql
+0.022066738428417654,communication | data governance
+0.02099031216361679,data analytics | data governance
+0.02906350914962325,azure | data governance
+0.02906350914962325,data governance | scala
+0.03444564047362755,data governance | kafka
+0.02529601722282024,airflow | data governance
+0.0263724434876211,data governance | kubernetes
+0.024757804090419805,data governance | data modeling
+0.021528525296017224,data governance | docker
+0.05866523143164693,data governance | python | sql
+0.04628632938643703,data engineering | data governance | python
+0.04090419806243272,data engineering | data governance | sql
+0.044671689989235736,data governance | python | spark
+0.040365984930032295,data governance | spark | sql
+0.02852529601722282,data engineering | data governance | spark
+0.03498385360602799,aws | data governance | python
+0.030678148546824543,aws | data governance | sql
+0.022604951560818085,aws | data engineering | data governance
+0.022066738428417654,aws | data governance | spark
+0.029601722282023683,data governance | hadoop | python
+0.02906350914962325,data governance | hadoop | sql
+0.0263724434876211,data governance | hadoop | spark
+0.030139935414424113,data governance | java | python
+0.02906350914962325,data governance | java | sql
+0.021528525296017224,data engineering | data governance | java
+0.02852529601722282,data governance | machine learning | python
+0.023681377825618945,data governance | machine learning | sql
+0.02045209903121636,aws | data governance | machine learning
+0.02045209903121636,data governance | machine learning | spark
+0.02045209903121636,data engineering | data governance | machine learning
+0.02583423035522067,data governance | data warehousing | sql
+0.02583423035522067,data governance | data warehousing | python
+0.022066738428417654,data governance | data warehousing | spark
+0.024219590958019375,data governance | python | snowflake
+0.022066738428417654,data governance | snowflake | sql
+0.02045209903121636,data engineering | data governance | snowflake
+0.02045209903121636,cloud computing | data governance | python
+0.022604951560818085,data governance | etl | python
+0.021528525296017224,data governance | etl | sql
+0.02045209903121636,data governance | nosql | sql
+0.02045209903121636,data governance | nosql | python
+0.0263724434876211,azure | data governance | python
+0.023143164693218515,azure | data governance | sql
+0.024757804090419805,aws | azure | data governance
+0.02583423035522067,data governance | python | scala
+0.024219590958019375,data governance | scala | sql
+0.02045209903121636,data governance | java | scala
+0.031754574811625406,data governance | kafka | python
+0.02045209903121636,data engineering | data governance | kafka
+0.02906350914962325,data governance | kafka | sql
+0.02691065662002153,data governance | kafka | spark
+0.024219590958019375,airflow | data governance | python
+0.02529601722282024,data governance | kubernetes | python
+0.021528525296017224,data governance | kubernetes | sql
+0.023143164693218515,data governance | data modeling | python
+0.02099031216361679,data governance | data modeling | sql
+0.021528525296017224,data governance | docker | python
+0.04413347685683531,collaboration | python
+0.03982777179763186,collaboration | communication
+0.031754574811625406,collaboration | sql
+0.02906350914962325,aws | collaboration
+0.02906350914962325,collaboration | data engineering
+0.021528525296017224,collaboration | spark
+0.02045209903121636,collaboration | java
+0.03390742734122713,collaboration | communication | python
+0.02906350914962325,collaboration | python | sql
+0.0263724434876211,collaboration | communication | sql
+0.02583423035522067,aws | collaboration | python
+0.024219590958019375,aws | collaboration | communication
+0.023681377825618945,collaboration | data engineering | python
+0.023143164693218515,collaboration | communication | data engineering
+0.04520990312163617,leadership | python
+0.042518837459634015,communication | leadership
+0.03336921420882669,leadership | sql
+0.03283100107642627,aws | leadership
+0.024757804090419805,data engineering | leadership
+0.022604951560818085,java | leadership
+0.02099031216361679,leadership | machine learning
+0.03606027987082885,communication | leadership | python
+0.031754574811625406,leadership | python | sql
+0.02744886975242196,communication | leadership | sql
+0.02906350914962325,aws | communication | leadership
+0.02798708288482239,aws | leadership | python
+0.021528525296017224,aws | leadership | sql
+0.022604951560818085,communication | data engineering | leadership
+0.022066738428417654,data engineering | leadership | python
+0.021528525296017224,java | leadership | python
+0.03606027987082885,data security | python
+0.03390742734122713,data security | sql
+0.02691065662002153,data engineering | data security
+0.024219590958019375,aws | data security
+0.02045209903121636,data security | spark
+0.031216361679224973,data security | python | sql
+0.023681377825618945,data engineering | data security | python
+0.022604951560818085,data engineering | data security | sql
+0.02099031216361679,aws | data security | python
+0.03229278794402583,project management | python
+0.024219590958019375,project management | sql
+0.02045209903121636,aws | project management
+0.022604951560818085,project management | python | sql
+0.024757804090419805,ai | python
+0.08288482238966631,python | s3
+0.08180839612486544,s3 | sql
+0.05489773950484392,java | s3
+0.02852529601722282,s3 | snowflake
+0.03982777179763186,hadoop | s3
+0.023143164693218515,agile | s3
+0.022066738428417654,machine learning | s3
+0.05489773950484392,s3 | spark
+0.052206673842841764,aws | s3
+0.04520990312163617,s3 | scala
+0.02099031216361679,computer science | s3
+0.04790096878363832,data engineering | s3
+0.023143164693218515,data modeling | s3
+0.02744886975242196,etl | s3
+0.02583423035522067,airflow | s3
+0.02045209903121636,apache spark | s3
+0.053283100107642624,python | s3 | sql
+0.041442411194833155,java | s3 | sql
+0.03713670613562971,java | python | s3
+0.039289558665231435,java | s3 | spark
+0.021528525296017224,python | s3 | snowflake
+0.03390742734122713,hadoop | s3 | sql
+0.029601722282023683,hadoop | s3 | spark
+0.02099031216361679,hadoop | python | s3
+0.03283100107642627,hadoop | s3 | scala
+0.029601722282023683,hadoop | java | s3
+0.02099031216361679,data engineering | hadoop | s3
+0.04090419806243272,s3 | spark | sql
+0.03982777179763186,python | s3 | spark
+0.042518837459634015,aws | python | s3
+0.02744886975242196,aws | s3 | sql
+0.03821313240043057,java | s3 | scala
+0.03606027987082885,s3 | scala | sql
+0.02691065662002153,python | s3 | scala
+0.03498385360602799,s3 | scala | spark
+0.022066738428417654,data engineering | s3 | scala
+0.03659849300322928,data engineering | s3 | sql
+0.031754574811625406,data engineering | python | s3
+0.02583423035522067,data engineering | s3 | spark
+0.023681377825618945,data engineering | java | s3
+0.02099031216361679,etl | s3 | sql
+0.04682454251883746,lambda | python
+0.03659849300322928,lambda | sql
+0.03552206673842842,lambda | s3
+0.03821313240043057,aws | lambda
+0.022604951560818085,data engineering | lambda
+0.02099031216361679,lambda | spark
+0.02906350914962325,lambda | python | sql
+0.023143164693218515,aws | lambda | sql
+0.02852529601722282,lambda | python | s3
+0.02045209903121636,lambda | s3 | sql
+0.023143164693218515,aws | lambda | s3
+0.029601722282023683,aws | lambda | python
+0.041442411194833155,python | sql server
+0.022604951560818085,sql | sql server
+0.021528525296017224,java | sql server
+0.02045209903121636,azure | sql server
+0.024757804090419805,aws | sql server
+0.022066738428417654,data engineering | sql server
+0.02045209903121636,python | sql | sql server
+0.03606027987082885,emr | python
+0.024219590958019375,emr | sql
+0.023143164693218515,emr | s3
+0.022066738428417654,emr | java
+0.021528525296017224,aws | emr
+0.02583423035522067,emr | spark
+0.022066738428417654,emr | python | sql
+0.021528525296017224,emr | java | python
+0.022604951560818085,emr | python | spark
+0.03336921420882669,glue | python
+0.02691065662002153,glue | sql
+0.024757804090419805,glue | s3
+0.023143164693218515,glue | lambda
+0.02529601722282024,aws | glue
+0.024219590958019375,glue | python | sql
+0.02045209903121636,glue | python | s3
+0.021528525296017224,kinesis | python
+0.02045209903121636,athena | python
+0.042518837459634015,problemsolving | python
+0.029601722282023683,problemsolving | sql
+0.023681377825618945,java | problemsolving
+0.03821313240043057,communication | problemsolving
+0.0263724434876211,aws | problemsolving
+0.02691065662002153,data engineering | problemsolving
+0.024219590958019375,problemsolving | python | sql
+0.021528525296017224,communication | problemsolving | sql
+0.02045209903121636,java | problemsolving | python
+0.031216361679224973,communication | problemsolving | python
+0.021528525296017224,aws | communication | problemsolving
+0.021528525296017224,aws | problemsolving | python
+0.02045209903121636,data engineering | problemsolving | python
+0.02852529601722282,python | security
+0.02045209903121636,security | sql
+0.06404736275565123,data architecture | sql
+0.03444564047362755,data architecture | hadoop
+0.02906350914962325,data architecture | machine learning
+0.06566200215285253,data architecture | python
+0.03659849300322928,data architecture | java
+0.03498385360602799,data architecture | spark
+0.05489773950484392,data architecture | data engineering
+0.04198062432723358,aws | data architecture
+0.021528525296017224,big data | data architecture
+0.021528525296017224,data architecture | snowflake
+0.038751345532831,data architecture | scala
+0.02099031216361679,azure | data architecture
+0.021528525296017224,data architecture | data modeling
+0.05005382131324004,data architecture | python | sql
+0.0263724434876211,data architecture | hadoop | sql
+0.023681377825618945,data architecture | hadoop | spark
+0.023681377825618945,data architecture | hadoop | python
+0.02045209903121636,data architecture | hadoop | java
+0.02099031216361679,data architecture | hadoop | scala
+0.02045209903121636,data architecture | data engineering | hadoop
+0.021528525296017224,data architecture | machine learning | sql
+0.024219590958019375,data architecture | machine learning | python
+0.023143164693218515,data architecture | data engineering | machine learning
+0.02798708288482239,data architecture | java | python
+0.02906350914962325,data architecture | java | sql
+0.023681377825618945,data architecture | java | scala
+0.021528525296017224,data architecture | data engineering | java
+0.024757804090419805,data architecture | python | spark
+0.021528525296017224,data architecture | java | spark
+0.02529601722282024,data architecture | spark | sql
+0.022604951560818085,data architecture | data engineering | spark
+0.044671689989235736,data architecture | data engineering | python
+0.041442411194833155,data architecture | data engineering | sql
+0.03390742734122713,aws | data architecture | python
+0.031216361679224973,aws | data architecture | sql
+0.02906350914962325,aws | data architecture | data engineering
+0.03229278794402583,data architecture | scala | sql
+0.029601722282023683,data architecture | python | scala
+0.02691065662002153,data architecture | data engineering | scala
+0.05866523143164693,postgresql | python
+0.02691065662002153,java | postgresql
+0.02045209903121636,data engineering | postgresql
+0.022604951560818085,kubernetes | postgresql
+0.04090419806243272,aws | postgresql
+0.03821313240043057,postgresql | sql
+0.022604951560818085,java | postgresql | python
+0.03713670613562971,aws | postgresql | python
+0.03283100107642627,postgresql | python | sql
+0.023143164693218515,aws | postgresql | sql
+0.06942949407965554,python | software development
+0.05382131324004306,data engineering | software development
+0.04198062432723358,software development | sql
+0.040365984930032295,machine learning | software development
+0.02744886975242196,big data | software development
+0.02583423035522067,software development | spark
+0.03982777179763186,aws | software development
+0.03444564047362755,communication | software development
+0.03283100107642627,cloud computing | software development
+0.030139935414424113,data warehousing | software development
+0.023143164693218515,data science | software development
+0.040365984930032295,java | software development
+0.02583423035522067,scala | software development
+0.024757804090419805,kubernetes | software development
+0.023143164693218515,docker | software development
+0.023681377825618945,computer science | software development
+0.021528525296017224,apache spark | software development
+0.031754574811625406,data engineering | python | software development
+0.03606027987082885,python | software development | sql
+0.02529601722282024,data engineering | software development | sql
+0.030139935414424113,machine learning | python | software development
+0.02045209903121636,python | software development | spark
+0.02798708288482239,aws | python | software development
+0.022066738428417654,communication | data engineering | software development
+0.02099031216361679,communication | python | software development
+0.02691065662002153,cloud computing | python | software development
+0.02583423035522067,data engineering | data warehousing | software development
+0.03552206673842842,java | python | software development
+0.02045209903121636,python | scala | software development
+0.044671689989235736,python | relational databases
+0.02529601722282024,data engineering | relational databases
+0.03283100107642627,relational databases | sql
+0.022604951560818085,aws | relational databases
+0.022604951560818085,java | relational databases
+0.023143164693218515,data engineering | python | relational databases
+0.02906350914962325,python | relational databases | sql
+0.02045209903121636,aws | python | relational databases
+0.03498385360602799,github | python
+0.031216361679224973,github | sql
+0.022066738428417654,aws | github
+0.024757804090419805,github | python | sql
+0.023681377825618945,cloud platforms | python
+0.022604951560818085,bigquery | python
+0.07534983853606028,ci/cd | python
+0.043595263724434875,aws | ci/cd
+0.03552206673842842,ci/cd | java
+0.0263724434876211,ci/cd | machine learning
+0.023143164693218515,ci/cd | kubernetes
+0.022604951560818085,ci/cd | docker
+0.05543595263724435,ci/cd | sql
+0.03283100107642627,ci/cd | spark
+0.024757804090419805,ci/cd | databricks
+0.02691065662002153,ci/cd | scala
+0.02744886975242196,ci/cd | kafka
+0.022604951560818085,ci/cd | hadoop
+0.03552206673842842,ci/cd | data engineering
+0.02798708288482239,azure | ci/cd
+0.021528525296017224,ci/cd | data pipelines
+0.03498385360602799,ci/cd | devops
+0.02045209903121636,ci/cd | communication
+0.03283100107642627,aws | ci/cd | python
+0.02529601722282024,aws | ci/cd | sql
+0.030678148546824543,ci/cd | java | python
+0.021528525296017224,ci/cd | machine learning | python
+0.04736275565123789,ci/cd | python | sql
+0.02744886975242196,ci/cd | python | spark
+0.02099031216361679,ci/cd | spark | sql
+0.022604951560818085,ci/cd | databricks | python
+0.02583423035522067,ci/cd | python | scala
+0.022604951560818085,ci/cd | scala | sql
+0.023143164693218515,ci/cd | kafka | python
+0.02045209903121636,ci/cd | hadoop | python
+0.030139935414424113,ci/cd | data engineering | python
+0.02583423035522067,ci/cd | data engineering | sql
+0.02529601722282024,azure | ci/cd | python
+0.02529601722282024,ci/cd | devops | python
+0.02852529601722282,golang | java
+0.022604951560818085,bash | golang
+0.02852529601722282,golang | sql
+0.0263724434876211,golang | scala
+0.023681377825618945,golang | linux
+0.022604951560818085,golang | hadoop
+0.022066738428417654,golang | spark
+0.02099031216361679,golang | s3
+0.024219590958019375,golang | java | sql
+0.02045209903121636,bash | golang | sql
+0.024757804090419805,golang | java | scala
+0.023681377825618945,golang | scala | sql
+0.023681377825618945,golang | linux | sql
+0.021528525296017224,golang | java | linux
+0.02099031216361679,golang | linux | scala
+0.022604951560818085,golang | hadoop | java
+0.022066738428417654,golang | hadoop | sql
+0.021528525296017224,golang | hadoop | scala
+0.02099031216361679,golang | hadoop | linux
+0.02045209903121636,golang | java | spark
+0.02045209903121636,golang | s3 | sql
+0.023143164693218515,python | unix
+0.12809472551130247,data modeling | python
+0.08234660925726588,data engineering | data modeling
+0.03444564047362755,data modeling | data pipelines
+0.023681377825618945,data modeling | data science
+0.10764262648008611,data modeling | sql
+0.06835306781485469,aws | data modeling
+0.052206673842841764,data modeling | data warehousing
+0.039289558665231435,data modeling | snowflake
+0.04736275565123789,data modeling | etl
+0.04628632938643703,data modeling | scala
+0.024219590958019375,big data | data modeling
+0.05489773950484392,data modeling | spark
+0.05435952637244349,data modeling | java
+0.04090419806243272,data modeling | hadoop
+0.03821313240043057,data modeling | machine learning
+0.030139935414424113,data modeling | kafka
+0.039289558665231435,airflow | data modeling
+0.03552206673842842,communication | data modeling
+0.03390742734122713,azure | data modeling
+0.02852529601722282,data modeling | nosql
+0.02099031216361679,agile | data modeling
+0.023681377825618945,cloud computing | data modeling
+0.07158234660925726,data engineering | data modeling | python
+0.06081808396124865,data engineering | data modeling | sql
+0.031754574811625406,data modeling | data pipelines | python
+0.022604951560818085,data engineering | data modeling | data pipelines
+0.02583423035522067,data modeling | data pipelines | sql
+0.022066738428417654,data modeling | data science | python
+0.09580193756727665,data modeling | python | sql
+0.061356297093649086,aws | data modeling | python
+0.051130247578040904,aws | data modeling | sql
+0.03498385360602799,aws | data engineering | data modeling
+0.04736275565123789,data modeling | data warehousing | python
+0.041442411194833155,data modeling | data warehousing | sql
+0.031754574811625406,data engineering | data modeling | data warehousing
+0.02798708288482239,aws | data modeling | data warehousing
+0.021528525296017224,data modeling | data warehousing | spark
+0.023681377825618945,data modeling | data warehousing | java
+0.03283100107642627,data modeling | python | snowflake
+0.030139935414424113,data modeling | snowflake | sql
+0.03982777179763186,data modeling | etl | python
+0.03821313240043057,data modeling | etl | sql
+0.02798708288482239,data engineering | data modeling | etl
+0.02045209903121636,aws | data modeling | etl
+0.04520990312163617,data modeling | python | scala
+0.03606027987082885,data modeling | scala | sql
+0.02744886975242196,data engineering | data modeling | scala
+0.023681377825618945,data modeling | data warehousing | scala
+0.02906350914962325,data modeling | java | scala
+0.02583423035522067,aws | data modeling | scala
+0.02099031216361679,data modeling | scala | spark
+0.022066738428417654,big data | data modeling | python
+0.04951560818083961,data modeling | python | spark
+0.040365984930032295,data modeling | spark | sql
+0.02852529601722282,data engineering | data modeling | spark
+0.02045209903121636,aws | data modeling | spark
+0.052206673842841764,data modeling | java | python
+0.038751345532831,data modeling | java | sql
+0.02744886975242196,data engineering | data modeling | java
+0.0263724434876211,data modeling | java | spark
+0.024219590958019375,aws | data modeling | java
+0.03659849300322928,data modeling | hadoop | python
+0.031754574811625406,data modeling | hadoop | sql
+0.030678148546824543,data modeling | hadoop | spark
+0.022066738428417654,data modeling | hadoop | java
+0.02099031216361679,data engineering | data modeling | hadoop
+0.022066738428417654,data modeling | hadoop | scala
+0.03336921420882669,data modeling | machine learning | python
+0.02852529601722282,data modeling | machine learning | sql
+0.024219590958019375,data engineering | data modeling | machine learning
+0.022066738428417654,aws | data modeling | machine learning
+0.02583423035522067,data modeling | kafka | python
+0.022066738428417654,data modeling | kafka | sql
+0.031754574811625406,airflow | data modeling | python
+0.030678148546824543,airflow | data modeling | sql
+0.02099031216361679,airflow | data engineering | data modeling
+0.031754574811625406,communication | data modeling | python
+0.021528525296017224,communication | data engineering | data modeling
+0.02583423035522067,communication | data modeling | sql
+0.031754574811625406,azure | data modeling | python
+0.02798708288482239,aws | azure | data modeling
+0.0263724434876211,azure | data modeling | sql
+0.023681377825618945,data modeling | nosql | sql
+0.023143164693218515,data modeling | nosql | python
+0.02045209903121636,cloud computing | data modeling | python
+0.04682454251883746,analytical skills | python
+0.02852529601722282,analytical skills | data engineering
+0.022066738428417654,analytical skills | java
+0.03821313240043057,analytical skills | sql
+0.02852529601722282,analytical skills | aws
+0.03767491926803014,analytical skills | communication
+0.022066738428417654,analytical skills | data engineering | python
+0.02099031216361679,analytical skills | communication | data engineering
+0.030139935414424113,analytical skills | python | sql
+0.022604951560818085,analytical skills | aws | python
+0.02045209903121636,analytical skills | aws | communication
+0.030678148546824543,analytical skills | communication | python
+0.024757804090419805,analytical skills | communication | sql
+0.02691065662002153,agile methodologies | python
+0.022604951560818085,agile methodologies | sql
+0.07965554359526372,python | tableau
+0.0688912809472551,sql | tableau
+0.053283100107642624,aws | tableau
+0.0263724434876211,data warehousing | tableau
+0.02099031216361679,kafka | tableau
+0.02045209903121636,communication | tableau
+0.04951560818083961,data engineering | tableau
+0.02691065662002153,snowflake | tableau
+0.02583423035522067,hive | tableau
+0.02099031216361679,scala | tableau
+0.03982777179763186,spark | tableau
+0.030678148546824543,java | tableau
+0.02744886975242196,azure | tableau
+0.02744886975242196,machine learning | tableau
+0.031754574811625406,hadoop | tableau
+0.02099031216361679,agile | tableau
+0.02099031216361679,nosql | tableau
+0.062432723358449946,python | sql | tableau
+0.04736275565123789,aws | python | tableau
+0.03982777179763186,aws | sql | tableau
+0.022604951560818085,data warehousing | python | tableau
+0.021528525296017224,data warehousing | sql | tableau
+0.04305705059203445,data engineering | python | tableau
+0.03713670613562971,data engineering | sql | tableau
+0.0263724434876211,aws | data engineering | tableau
+0.023681377825618945,python | snowflake | tableau
+0.02045209903121636,snowflake | sql | tableau
+0.021528525296017224,hive | python | tableau
+0.03552206673842842,python | spark | tableau
+0.021528525296017224,aws | spark | tableau
+0.03283100107642627,spark | sql | tableau
+0.02099031216361679,data engineering | spark | tableau
+0.02691065662002153,java | python | tableau
+0.023681377825618945,java | sql | tableau
+0.024757804090419805,azure | python | tableau
+0.024219590958019375,aws | azure | tableau
+0.023143164693218515,azure | sql | tableau
+0.02529601722282024,machine learning | python | tableau
+0.02099031216361679,machine learning | sql | tableau
+0.02852529601722282,hadoop | python | tableau
+0.02744886975242196,hadoop | sql | tableau
+0.023143164693218515,hadoop | spark | tableau
+0.05705059203444564,agile development | python
+0.04682454251883746,agile development | sql
+0.029601722282023683,agile development | aws
+0.024757804090419805,agile development | cloud computing
+0.022604951560818085,agile development | communication
+0.031754574811625406,agile development | data engineering
+0.02852529601722282,agile development | java
+0.024757804090419805,agile development | scala
+0.02583423035522067,agile development | machine learning
+0.039289558665231435,agile development | python | sql
+0.02583423035522067,agile development | aws | python
+0.021528525296017224,agile development | aws | sql
+0.02852529601722282,agile development | data engineering | python
+0.022066738428417654,agile development | data engineering | sql
+0.022604951560818085,agile development | java | python
+0.022066738428417654,agile development | machine learning | python
+0.03552206673842842,apache airflow | python
+0.024219590958019375,apache airflow | aws
+0.023143164693218515,apache airflow | sql
+0.022066738428417654,apache airflow | aws | python
+0.021528525296017224,apache airflow | python | sql
+0.024219590958019375,looker | python
+0.021528525296017224,looker | tableau
+0.022604951560818085,data engineering | looker
+0.061356297093649086,python | redshift
+0.04897739504843918,redshift | sql
+0.043595263724434875,aws | redshift
+0.03498385360602799,redshift | spark
+0.0263724434876211,java | redshift
+0.02583423035522067,redshift | scala
+0.02906350914962325,redshift | snowflake
+0.024757804090419805,redshift | s3
+0.03229278794402583,data engineering | redshift
+0.022066738428417654,hadoop | redshift
+0.02099031216361679,data warehousing | redshift
+0.021528525296017224,data modeling | redshift
+0.02045209903121636,etl | redshift
+0.04413347685683531,python | redshift | sql
+0.03552206673842842,aws | python | redshift
+0.030139935414424113,aws | redshift | sql
+0.031754574811625406,python | redshift | spark
+0.0263724434876211,redshift | spark | sql
+0.021528525296017224,aws | redshift | spark
+0.02583423035522067,java | python | redshift
+0.023681377825618945,python | redshift | scala
+0.023681377825618945,python | redshift | snowflake
+0.02691065662002153,data engineering | python | redshift
+0.024757804090419805,data engineering | redshift | sql
+0.031216361679224973,data structures | python
+0.02852529601722282,data structures | sql
+0.023681377825618945,data structures | python | sql
+0.024757804090419805,data warehouse | python
+0.023143164693218515,data warehouse | sql
+0.023143164693218515,algorithms | python
+0.02529601722282024,azure data factory | python
+0.02045209903121636,delta lake | python
+0.03229278794402583,data lake | python
+0.02583423035522067,data lake | sql
+0.022604951560818085,data lake | python | sql
+0.04843918191603875,python | teamwork
+0.023143164693218515,spark | teamwork
+0.02099031216361679,java | teamwork
+0.03713670613562971,sql | teamwork
+0.024219590958019375,data engineering | teamwork
+0.04951560818083961,communication | teamwork
+0.023681377825618945,problem solving | teamwork
+0.031216361679224973,aws | teamwork
+0.04305705059203445,communication | python | teamwork
+0.022066738428417654,python | spark | teamwork
+0.02099031216361679,communication | spark | teamwork
+0.03283100107642627,python | sql | teamwork
+0.03336921420882669,communication | sql | teamwork
+0.02045209903121636,data engineering | python | teamwork
+0.022066738428417654,communication | data engineering | teamwork
+0.022066738428417654,problem solving | python | teamwork
+0.022066738428417654,communication | problem solving | teamwork
+0.02798708288482239,aws | communication | teamwork
+0.02691065662002153,aws | python | teamwork
+0.03336921420882669,mentoring | python
+0.024219590958019375,mentoring | sql
+0.023681377825618945,data engineering | mentoring
+0.021528525296017224,communication | mentoring
+0.02045209903121636,mentoring | python | sql
+0.022066738428417654,python | rdbms
+0.08880516684607104,computer science | python
+0.08288482238966631,computer science | sql
+0.04897739504843918,aws | computer science
+0.03982777179763186,computer science | java
+0.03498385360602799,computer science | scala
+0.03336921420882669,azure | computer science
+0.02798708288482239,communication | computer science
+0.02744886975242196,computer science | data pipelines
+0.0263724434876211,big data | computer science
+0.02852529601722282,computer science | kafka
+0.022066738428417654,computer science | snowflake
+0.03498385360602799,computer science | spark
+0.03283100107642627,computer science | machine learning
+0.02906350914962325,computer science | hadoop
+0.024219590958019375,computer science | data warehousing
+0.02099031216361679,agile | computer science
+0.02045209903121636,computer science | nosql
+0.06458557588805167,computer science | data engineering
+0.02529601722282024,computer science | data science
+0.021528525296017224,computer science | etl
+0.021528525296017224,airflow | computer science
+0.0651237890204521,computer science | python | sql
+0.03713670613562971,aws | computer science | python
+0.03552206673842842,aws | computer science | sql
+0.021528525296017224,aws | computer science | data engineering
+0.029601722282023683,computer science | java | python
+0.024757804090419805,computer science | java | sql
+0.02583423035522067,computer science | scala | sql
+0.02529601722282024,computer science | python | scala
+0.02798708288482239,azure | computer science | python
+0.02691065662002153,aws | azure | computer science
+0.02583423035522067,azure | computer science | sql
+0.024219590958019375,communication | computer science | python
+0.02045209903121636,communication | computer science | sql
+0.024757804090419805,computer science | data pipelines | python
+0.022604951560818085,computer science | kafka | python
+0.02045209903121636,computer science | kafka | sql
+0.0263724434876211,computer science | python | spark
+0.023681377825618945,computer science | spark | sql
+0.022066738428417654,computer science | machine learning | python
+0.02529601722282024,computer science | hadoop | sql
+0.02099031216361679,computer science | hadoop | python
+0.045748116254036596,computer science | data engineering | sql
+0.04305705059203445,computer science | data engineering | python
+0.031754574811625406,analytics | python
+0.02798708288482239,analytics | sql
+0.02045209903121636,analytics | data engineering
+0.023681377825618945,analytics | python | sql
+0.029601722282023683,data lakes | python
+0.024757804090419805,data lakes | sql
+0.022604951560818085,data lakes | python | sql
+0.0263724434876211,google cloud platform | python
+0.02099031216361679,google cloud platform | sql
+0.044671689989235736,dbt | sql
+0.042518837459634015,dbt | python
+0.040365984930032295,data engineering | dbt
+0.029601722282023683,dbt | snowflake
+0.023143164693218515,aws | dbt
+0.03390742734122713,airflow | dbt
+0.03390742734122713,dbt | python | sql
+0.029601722282023683,data engineering | dbt | sql
+0.02852529601722282,data engineering | dbt | python
+0.023681377825618945,dbt | snowflake | sql
+0.022604951560818085,dbt | python | snowflake
+0.02045209903121636,data engineering | dbt | snowflake
+0.02529601722282024,airflow | data engineering | dbt
+0.024219590958019375,airflow | dbt | sql
+0.022066738428417654,airflow | dbt | python
+0.0263724434876211,data ingestion | python
+0.05435952637244349,mysql | python
+0.043595263724434875,mysql | sql
+0.023143164693218515,data engineering | mysql
+0.03713670613562971,aws | mysql
+0.030139935414424113,java | mysql
+0.02852529601722282,mysql | postgresql
+0.03713670613562971,mysql | python | sql
+0.02045209903121636,data engineering | mysql | sql
+0.02045209903121636,data engineering | mysql | python
+0.03336921420882669,aws | mysql | python
+0.0263724434876211,aws | mysql | sql
+0.02529601722282024,java | mysql | python
+0.022066738428417654,mysql | postgresql | python
+0.03498385360602799,data transformation | python
+0.02529601722282024,data engineering | data transformation
+0.02529601722282024,data transformation | sql
+0.02099031216361679,data engineering | data transformation | python
+0.024219590958019375,data transformation | python | sql
+0.08934337997847147,hive | python
+0.08019375672766416,hive | spark
+0.07481162540365985,hive | sql
+0.07427341227125941,hadoop | hive
+0.030678148546824543,hive | machine learning
+0.05651237890204521,hive | scala
+0.04413347685683531,hive | kafka
+0.03229278794402583,hive | nosql
+0.029601722282023683,data warehousing | hive
+0.023681377825618945,agile | hive
+0.04951560818083961,data engineering | hive
+0.02798708288482239,big data | hive
+0.022604951560818085,etl | hive
+0.022066738428417654,hive | pyspark
+0.022604951560818085,communication | hive
+0.022066738428417654,hive | kubernetes
+0.03767491926803014,aws | hive
+0.02045209903121636,azure | hive
+0.051130247578040904,hive | java
+0.02691065662002153,data pipelines | hive
+0.0263724434876211,airflow | hive
+0.06297093649085038,hive | python | spark
+0.06404736275565123,hive | python | sql
+0.05382131324004306,hive | spark | sql
+0.05651237890204521,hadoop | hive | python
+0.05543595263724435,hadoop | hive | spark
+0.04951560818083961,hadoop | hive | sql
+0.0263724434876211,hive | machine learning | python
+0.024219590958019375,hive | machine learning | spark
+0.023681377825618945,hadoop | hive | machine learning
+0.023143164693218515,hive | machine learning | sql
+0.04413347685683531,hive | python | scala
+0.041442411194833155,hive | scala | spark
+0.03982777179763186,hadoop | hive | scala
+0.03713670613562971,hive | scala | sql
+0.03283100107642627,hive | kafka | spark
+0.031754574811625406,hive | kafka | python
+0.031216361679224973,hadoop | hive | kafka
+0.0263724434876211,hive | kafka | sql
+0.024757804090419805,hive | kafka | scala
+0.023681377825618945,hive | java | kafka
+0.02744886975242196,hive | nosql | sql
+0.02529601722282024,hadoop | hive | nosql
+0.02529601722282024,hive | nosql | python
+0.024219590958019375,hive | nosql | spark
+0.02529601722282024,data warehousing | hive | sql
+0.024757804090419805,data warehousing | hive | python
+0.022066738428417654,data warehousing | hadoop | hive
+0.042518837459634015,data engineering | hive | python
+0.03821313240043057,data engineering | hive | sql
+0.024757804090419805,data engineering | hive | scala
+0.02852529601722282,data engineering | hadoop | hive
+0.03390742734122713,data engineering | hive | spark
+0.02045209903121636,data engineering | hive | java
+0.022604951560818085,big data | hive | python
+0.02045209903121636,big data | hive | spark
+0.031754574811625406,aws | hive | python
+0.030139935414424113,aws | hive | sql
+0.02906350914962325,aws | hive | spark
+0.024219590958019375,aws | hadoop | hive
+0.044671689989235736,hive | java | python
+0.03821313240043057,hive | java | spark
+0.03498385360602799,hive | java | scala
+0.039289558665231435,hadoop | hive | java
+0.03390742734122713,hive | java | sql
+0.023681377825618945,data pipelines | hive | python
+0.03390742734122713,hbase | spark
+0.03283100107642627,hbase | python
+0.03229278794402583,hbase | hive
+0.029601722282023683,hbase | sql
+0.02798708288482239,hadoop | hbase
+0.023143164693218515,hbase | java
+0.02691065662002153,hbase | python | spark
+0.02744886975242196,hbase | hive | spark
+0.0263724434876211,hbase | hive | python
+0.02529601722282024,hbase | python | sql
+0.02529601722282024,hbase | spark | sql
+0.023681377825618945,hbase | hive | sql
+0.024219590958019375,hadoop | hbase | python
+0.023681377825618945,hadoop | hbase | spark
+0.023143164693218515,hadoop | hbase | sql
+0.023143164693218515,hadoop | hbase | hive
+0.02906350914962325,natural language processing | python
+0.024219590958019375,machine learning | natural language processing
+0.022066738428417654,natural language processing | sql
+0.022066738428417654,machine learning | natural language processing | python
+0.021528525296017224,natural language processing | python | sql
+0.02691065662002153,hive | pig
+0.02529601722282024,hadoop | pig
+0.024757804090419805,pig | python
+0.023143164693218515,pig | spark
+0.022066738428417654,pig | sql
+0.024219590958019375,hadoop | hive | pig
+0.023143164693218515,hive | pig | python
+0.021528525296017224,hadoop | pig | python
+0.022066738428417654,hive | pig | spark
+0.02099031216361679,hadoop | pig | spark
+0.02045209903121636,pig | python | spark
+0.02045209903121636,hive | pig | sql
+0.02099031216361679,hive | oozie
+0.02691065662002153,computer science | information systems
+0.022066738428417654,information systems | python
+0.02099031216361679,information systems | sql
+0.021528525296017224,computer science | information systems | python
+0.02045209903121636,computer science | information systems | sql
+0.02583423035522067,python | testing
+0.021528525296017224,mapreduce | python
+0.02045209903121636,mapreduce | spark
+0.07104413347685684,data visualization | python
+0.06081808396124865,data visualization | sql
+0.04843918191603875,data engineering | data visualization
+0.02906350914962325,data visualization | tableau
+0.02529601722282024,data visualization | scala
+0.02099031216361679,big data | data visualization
+0.044671689989235736,aws | data visualization
+0.038751345532831,data visualization | spark
+0.029601722282023683,data pipelines | data visualization
+0.02798708288482239,cloud computing | data visualization
+0.02798708288482239,communication | data visualization
+0.02691065662002153,data visualization | data warehousing
+0.02099031216361679,data analytics | data visualization
+0.02099031216361679,data science | data visualization
+0.02045209903121636,data governance | data visualization
+0.03552206673842842,data visualization | machine learning
+0.031754574811625406,data visualization | java
+0.02798708288482239,azure | data visualization
+0.023143164693218515,data analysis | data visualization
+0.02529601722282024,data visualization | nosql
+0.02906350914962325,data visualization | hadoop
+0.05866523143164693,data visualization | python | sql
+0.04413347685683531,data engineering | data visualization | python
+0.04198062432723358,data engineering | data visualization | sql
+0.02583423035522067,data visualization | python | tableau
+0.024757804090419805,data visualization | sql | tableau
+0.023681377825618945,data visualization | python | scala
+0.03982777179763186,aws | data visualization | python
+0.03444564047362755,aws | data visualization | sql
+0.0263724434876211,aws | data engineering | data visualization
+0.03606027987082885,data visualization | python | spark
+0.031754574811625406,data visualization | spark | sql
+0.02529601722282024,data engineering | data visualization | spark
+0.022604951560818085,aws | data visualization | spark
+0.02798708288482239,data pipelines | data visualization | python
+0.024219590958019375,data pipelines | data visualization | sql
+0.02529601722282024,cloud computing | data visualization | python
+0.023143164693218515,cloud computing | data visualization | sql
+0.02583423035522067,communication | data visualization | python
+0.022604951560818085,communication | data engineering | data visualization
+0.022066738428417654,communication | data visualization | sql
+0.024757804090419805,data visualization | data warehousing | python
+0.022604951560818085,data visualization | data warehousing | sql
+0.03229278794402583,data visualization | machine learning | python
+0.02691065662002153,data visualization | machine learning | sql
+0.02099031216361679,data engineering | data visualization | machine learning
+0.030678148546824543,data visualization | java | python
+0.022066738428417654,data visualization | java | sql
+0.02583423035522067,azure | data visualization | python
+0.024757804090419805,aws | azure | data visualization
+0.023681377825618945,azure | data visualization | sql
+0.022604951560818085,data analysis | data visualization | python
+0.024219590958019375,data visualization | nosql | python
+0.022604951560818085,data visualization | nosql | sql
+0.02691065662002153,data visualization | hadoop | python
+0.02529601722282024,data visualization | hadoop | sql
+0.022066738428417654,data visualization | hadoop | spark
+0.023143164693218515,flink | python
+0.022066738428417654,flink | spark
+0.02099031216361679,flink | kafka
+0.03552206673842842,c# | python
+0.030678148546824543,c# | sql
+0.02583423035522067,c# | data engineering
+0.022066738428417654,c# | python | sql
+0.05166846071044134,power bi | python
+0.04628632938643703,power bi | sql
+0.03444564047362755,data engineering | power bi
+0.02906350914962325,power bi | spark
+0.02906350914962325,aws | power bi
+0.024219590958019375,hadoop | power bi
+0.022066738428417654,java | power bi
+0.02099031216361679,data warehousing | power bi
+0.02045209903121636,power bi | snowflake
+0.02852529601722282,azure | power bi
+0.022604951560818085,databricks | power bi
+0.03659849300322928,power bi | tableau
+0.041442411194833155,power bi | python | sql
+0.031216361679224973,data engineering | power bi | python
+0.02798708288482239,data engineering | power bi | sql
+0.022066738428417654,data engineering | power bi | tableau
+0.02691065662002153,power bi | python | spark
+0.023681377825618945,power bi | spark | sql
+0.024757804090419805,aws | power bi | python
+0.024219590958019375,aws | power bi | sql
+0.022066738428417654,aws | power bi | tableau
+0.022066738428417654,hadoop | power bi | python
+0.02099031216361679,hadoop | power bi | sql
+0.021528525296017224,java | power bi | python
+0.023143164693218515,azure | power bi | python
+0.023143164693218515,azure | power bi | sql
+0.03336921420882669,power bi | python | tableau
+0.030678148546824543,power bi | sql | tableau
+0.04305705059203445,data integration | python
+0.03444564047362755,data integration | sql
+0.024757804090419805,data integration | hadoop
+0.023681377825618945,aws | data integration
+0.023143164693218515,data engineering | data integration
+0.022604951560818085,data integration | java
+0.022066738428417654,data integration | spark
+0.030678148546824543,data integration | python | sql
+0.022604951560818085,data integration | hadoop | python
+0.02099031216361679,aws | data integration | python
+0.021528525296017224,data integration | java | python
+0.04951560818083961,automation | python
+0.03552206673842842,automation | aws
+0.03336921420882669,automation | sql
+0.030139935414424113,automation | data engineering
+0.02691065662002153,automation | aws | python
+0.031754574811625406,automation | python | sql
+0.02099031216361679,automation | data engineering | python
+0.02099031216361679,documentation | python
+0.04736275565123789,problem solving | python
+0.04305705059203445,communication | problem solving
+0.031216361679224973,aws | problem solving
+0.02906350914962325,data engineering | problem solving
+0.024219590958019375,java | problem solving
+0.03606027987082885,problem solving | sql
+0.02045209903121636,problem solving | spark
+0.02045209903121636,cloud computing | problem solving
+0.039289558665231435,communication | problem solving | python
+0.02744886975242196,aws | problem solving | python
+0.02691065662002153,aws | communication | problem solving
+0.02045209903121636,aws | problem solving | sql
+0.023681377825618945,data engineering | problem solving | python
+0.022604951560818085,communication | data engineering | problem solving
+0.021528525296017224,java | problem solving | python
+0.03229278794402583,problem solving | python | sql
+0.030678148546824543,communication | problem solving | sql
+0.04897739504843918,artificial intelligence | python
+0.02798708288482239,artificial intelligence | java
+0.059203444564047365,artificial intelligence | machine learning
+0.03821313240043057,artificial intelligence | sql
+0.031216361679224973,artificial intelligence | data engineering
+0.02744886975242196,artificial intelligence | spark
+0.023143164693218515,artificial intelligence | big data
+0.02529601722282024,artificial intelligence | aws
+0.024757804090419805,artificial intelligence | hadoop
+0.02744886975242196,artificial intelligence | cloud computing
+0.045748116254036596,artificial intelligence | machine learning | python
+0.02691065662002153,artificial intelligence | java | python
+0.02529601722282024,artificial intelligence | java | machine learning
+0.03659849300322928,artificial intelligence | machine learning | sql
+0.03283100107642627,artificial intelligence | python | sql
+0.031216361679224973,artificial intelligence | data engineering | machine learning
+0.023143164693218515,artificial intelligence | data engineering | python
+0.02583423035522067,artificial intelligence | machine learning | spark
+0.024757804090419805,artificial intelligence | python | spark
+0.02099031216361679,artificial intelligence | big data | machine learning
+0.024219590958019375,artificial intelligence | aws | machine learning
+0.02099031216361679,artificial intelligence | aws | python
+0.02045209903121636,artificial intelligence | aws | sql
+0.023143164693218515,artificial intelligence | hadoop | machine learning
+0.021528525296017224,artificial intelligence | hadoop | python
+0.02583423035522067,artificial intelligence | cloud computing | machine learning
+0.023143164693218515,artificial intelligence | cloud computing | python
+0.02099031216361679,databases | python
+0.03229278794402583,big data technologies | sql
+0.030139935414424113,big data technologies | python
+0.022066738428417654,big data technologies | spark
+0.02045209903121636,big data technologies | data engineering
+0.022604951560818085,big data technologies | hadoop
+0.022066738428417654,big data technologies | scala
+0.022604951560818085,big data technologies | python | sql
+0.024757804090419805,python | shell scripting
+0.03982777179763186,python | troubleshooting
+0.023143164693218515,sql | troubleshooting
+0.021528525296017224,aws | troubleshooting
+0.021528525296017224,python | sql | troubleshooting
+0.022604951560818085,mlops | python
+0.03444564047362755,engineering | python
+0.023143164693218515,data engineering | engineering
+0.040365984930032295,computer science | engineering
+0.03336921420882669,engineering | sql
+0.02529601722282024,aws | engineering
+0.029601722282023683,computer science | engineering | python
+0.029601722282023683,computer science | engineering | sql
+0.02744886975242196,engineering | python | sql
+0.02045209903121636,aws | computer science | engineering
+0.021528525296017224,gitlab | python
+0.03821313240043057,go | python
+0.02583423035522067,go | java
+0.024219590958019375,aws | go
+0.024757804090419805,go | java | python
+0.024219590958019375,aws | go | python
+0.022066738428417654,performance tuning | python
+0.04843918191603875,python | scrum
+0.04790096878363832,scrum | sql
+0.041442411194833155,agile | scrum
+0.023143164693218515,azure | scrum
+0.022604951560818085,data engineering | scrum
+0.022066738428417654,devops | scrum
+0.03552206673842842,aws | scrum
+0.02744886975242196,java | scrum
+0.022604951560818085,nosql | scrum
+0.024219590958019375,scrum | spark
+0.02045209903121636,hadoop | scrum
+0.038751345532831,python | scrum | sql
+0.03336921420882669,agile | scrum | sql
+0.03283100107642627,agile | python | scrum
+0.021528525296017224,azure | scrum | sql
+0.02045209903121636,data engineering | scrum | sql
+0.02045209903121636,data engineering | python | scrum
+0.02691065662002153,aws | scrum | sql
+0.02529601722282024,agile | aws | scrum
+0.02798708288482239,aws | python | scrum
+0.02045209903121636,java | scrum | sql
+0.022066738428417654,java | python | scrum
+0.02045209903121636,distributed computing | python
+0.022066738428417654,aws | dynamodb
+0.022066738428417654,dynamodb | python
+0.031216361679224973,ec2 | python
+0.024757804090419805,aws | ec2
+0.023143164693218515,ec2 | sql
+0.021528525296017224,ec2 | lambda
+0.030678148546824543,ec2 | s3
+0.02045209903121636,aws | ec2 | python
+0.021528525296017224,aws | ec2 | s3
+0.02583423035522067,ec2 | python | s3
+0.021528525296017224,python | react
+0.022604951560818085,data storage | python
+0.03606027987082885,microservices | python
+0.024757804090419805,microservices | sql
+0.02099031216361679,aws | microservices
+0.02045209903121636,microservices | python | sql
+0.030139935414424113,aws | google cloud
+0.02529601722282024,google cloud | python
+0.02099031216361679,azure | google cloud
+0.023143164693218515,aws | google cloud | python
+0.02099031216361679,aws | azure | google cloud
+0.024757804090419805,continuous delivery | python
+0.021528525296017224,python | rds
+0.02099031216361679,aws | rds
+0.02099031216361679,python | windows
+0.02099031216361679,python | ruby
+0.02045209903121636,cloud services | python

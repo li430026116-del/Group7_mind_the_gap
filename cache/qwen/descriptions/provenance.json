@@ -1,0 +1,10 @@
+{
+  "source": "original GPU run descriptions/artifacts/document_embeddings.npy",
+  "source_sha256": "e35fe943d75bcfc6ce59a0970e236030b8696c3cfdeefd2a6088a98dba54a5aa",
+  "shape": [
+    12069,
+    1024
+  ],
+  "dtype": "float64",
+  "storage": "lossless npz shards; original row order"
+}

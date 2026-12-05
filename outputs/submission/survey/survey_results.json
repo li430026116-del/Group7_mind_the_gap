@@ -1,0 +1,170 @@
+{
+  "n": 36,
+  "main_n": 18,
+  "nonzero_n": 34,
+  "population_n": 19,
+  "median_seconds": 73.0,
+  "quality_flag_counts": {
+    "nnr": 6,
+    "fast": 0,
+    "uniform": 3
+  },
+  "excluded_two_flags": 1,
+  "q3_counts": {
+    "工具:Python": 15,
+    "方法:统计": 14,
+    "通用能力:沟通": 12,
+    "方法:机器学习": 15,
+    "方法:深度学习": 17,
+    "通用能力:项目管理": 8,
+    "工具:SQL": 7,
+    "工具:R": 3,
+    "工具:Excel": 3,
+    "工具:Tableau": 5,
+    "工具:AWS云服务": 6,
+    "工具:Spark/Pyspark": 3
+  },
+  "q3_percent": {
+    "工具:Python": 41.666666666666664,
+    "方法:统计": 38.888888888888886,
+    "通用能力:沟通": 33.333333333333336,
+    "方法:机器学习": 41.666666666666664,
+    "方法:深度学习": 47.22222222222222,
+    "通用能力:项目管理": 22.22222222222222,
+    "工具:SQL": 19.444444444444443,
+    "工具:R": 8.333333333333334,
+    "工具:Excel": 8.333333333333334,
+    "工具:Tableau": 13.88888888888889,
+    "工具:AWS云服务": 16.666666666666668,
+    "工具:Spark/Pyspark": 8.333333333333334
+  },
+  "deviations": [
+    "Issued questionnaire omits the preregistered instructed-response attention item; three observable flags used.",
+    "All-valid robustness includes all 34 nonzero respondents regardless of major/year/quality flags."
+  ],
+  "tests": {
+    "main": {
+      "n": 18,
+      "T": 0.12940628122751385,
+      "T_bootstrap95": [
+        0.09521237318186984,
+        0.16240524815439386
+      ],
+      "extreme": 15,
+      "p": 0.0015998400159984002,
+      "permutations": 10000,
+      "null_mean": 0.07563942596609369,
+      "null95": [
+        0.03936485985420219,
+        0.11170040655289491
+      ],
+      "observed_fraction_DE_farther": 0.8888888888888888,
+      "null_fraction_DE_farther": 0.8429333333333335,
+      "mean_distances": {
+        "Data Analyst": 0.23686895491239535,
+        "Data Scientist": 0.22832039175495547,
+        "Data Engineer": 0.3577266729824693,
+        "ML Engineer": 0.38041769265384734
+      },
+      "observed_course_distance": 0.3026165167410441,
+      "null_course95": [
+        0.2831286039474577,
+        0.3628236348971813
+      ]
+    },
+    "all_nonzero": {
+      "n": 34,
+      "T": 0.10975150781590083,
+      "T_bootstrap95": [
+        0.0859324258706293,
+        0.13294979383469496
+      ],
+      "extreme": 7,
+      "p": 0.0007999200079992001,
+      "permutations": 10000,
+      "null_mean": 0.06282853077244122,
+      "null95": [
+        0.03190636616390822,
+        0.09273259654586587
+      ],
+      "observed_fraction_DE_farther": 0.9117647058823529,
+      "null_fraction_DE_farther": 0.7799058823529412,
+      "mean_distances": {
+        "Data Analyst": 0.2978898063171908,
+        "Data Scientist": 0.3356375135622646,
+        "Data Engineer": 0.4453890213781653,
+        "ML Engineer": 0.47594151001991564
+      },
+      "observed_course_distance": 0.39590650848869674,
+      "null_course95": [
+        0.3271284370612611,
+        0.4006467114991662
+      ]
+    },
+    "binary": {
+      "n": 18,
+      "T": 0.14258522035751223,
+      "T_bootstrap95": [
+        0.10743447907530314,
+        0.1732147183494032
+      ],
+      "extreme": 1,
+      "p": 0.00019998000199980003,
+      "permutations": 10000,
+      "null_mean": 0.07824193592508225,
+      "null95": [
+        0.04340114336645231,
+        0.11277927841274166
+      ],
+      "observed_fraction_DE_farther": 0.9444444444444444,
+      "null_fraction_DE_farther": 0.8647,
+      "mean_distances": {
+        "Data Analyst": 0.24144026800747875,
+        "Data Scientist": 0.20063077795819267,
+        "Data Engineer": 0.3432159983157049,
+        "ML Engineer": 0.34893945112880037
+      },
+      "observed_course_distance": 0.27466255813435464,
+      "null_course95": [
+        0.28025879907791307,
+        0.35408278597556986
+      ]
+    },
+    "full_demand": {
+      "n": 18,
+      "T": 0.14296342502576304,
+      "T_bootstrap95": [
+        0.10750823589313105,
+        0.17709317317916376
+      ],
+      "extreme": 10,
+      "p": 0.0010998900109989002,
+      "permutations": 10000,
+      "null_mean": 0.08203639572137444,
+      "null95": [
+        0.042497083322584873,
+        0.12110041626182083
+      ],
+      "observed_fraction_DE_farther": 0.8888888888888888,
+      "null_fraction_DE_farther": 0.8386,
+      "mean_distances": {
+        "Data Analyst": 0.2348062907658234,
+        "Data Scientist": 0.2293119495231057,
+        "Data Engineer": 0.3722753745488688,
+        "ML Engineer": 0.4026376866901064
+      },
+      "observed_course_distance": 0.3026165167410441,
+      "null_course95": [
+        0.2831286039474577,
+        0.3628236348971813
+      ]
+    }
+  },
+  "random_profiles": {
+    "draws": 3000,
+    "nonzero": 3000,
+    "seed": 42,
+    "DS_closer_percent": 83.7
+  },
+  "market_mapping_limitation": "No original Q3-to-market mapping found. Literal statistical analysis has 594 jobs, below deep learning 604; DL is 11/12, not last. Do not tune mapping to PPT."
+}

@@ -1,0 +1,18 @@
+{
+  "n_scored": 12069,
+  "excluded_zero_vectors": 148,
+  "n_neighbors": 20,
+  "metric": "cosine",
+  "score_quantiles": {
+    "0": 0.9133016886517789,
+    "0.5": 1.0409386564851173,
+    "0.9": 1.1747763025065565,
+    "0.95": 1.3398817929651923,
+    "0.99": 1.8430141000951246,
+    "1": 4.236670008018686
+  },
+  "distinct_selected_vectors": 11828,
+  "rows_in_repeated_vectors": 387,
+  "warnings": [],
+  "interpretation": "LOF is a density anomaly score; not probability, job relevance, or an automatic deletion rule. Exact duplicates and fixed-k tie handling can strongly affect scores. No accuracy reported."
+}

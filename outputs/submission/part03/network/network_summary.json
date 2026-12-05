@@ -1,0 +1,21 @@
+{
+  "nodes": 719,
+  "edges": 133890,
+  "connected_components": 1,
+  "pagerank_frequency_spearman": 0.9347527391794315,
+  "hits_frequency_spearman": 0.8544785905267586,
+  "pagerank_strength_spearman": 0.9874756985602096,
+  "top12_overlap_frequency_pagerank": 11,
+  "hits_max_hub_authority_difference": 3.0878077872387166e-16,
+  "group_sizes": {
+    "1": 211,
+    "0": 334,
+    "2": 98,
+    "5": 20,
+    "3": 34,
+    "4": 22
+  },
+  "hits_iterations": 12,
+  "louvain_modularity": 0.20069106113783813,
+  "bridge_definition": "1 - sum_g(strength to group g / total strength)^2. Skill groups from weighted Louvain, resolution=1.0, seed=4073, as the outline supplementary method. Interpret only with group profiles and absolute strength."
+}

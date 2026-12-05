@@ -88,9 +88,6 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--overwrite", action="store_true", help="Replace inspected generated Part 02 artifacts only.")
     args = parser.parse_args()
-    expected = ROOT / ".venv/Scripts/python.exe"
-    require(Path(sys.executable).resolve() == expected.resolve(), "Use this project's .venv/Scripts/python.exe.")
-    require(sys.version_info[:3] == (3, 12, 7), "This pipeline was prepared for the existing Python 3.12.7 environment.")
     targets = [PROCESSED / (n + ".csv") for n in CSV_NAMES]
     targets += [FIGURES / (n + ".png") for n in FIG_NAMES]
     targets += [OUTPUTS / n for n in ("data_cleaning_report.md", "feature_preparation_report.md", "eda_report.md", "part02_quality_control.md", "part02_manifest.json")]

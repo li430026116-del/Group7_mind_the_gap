@@ -35,3 +35,10 @@ __pycache__/
 # =================================
 .DS_Store
 Thumbs.db
+
+# Reproduction workspace and private original questionnaire
+.venv-*/
+.local/
+/*.xlsx
+/archive/outputs/ppt_number_audit/
+/outputs/reproduction*/
