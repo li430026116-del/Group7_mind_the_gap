@@ -1,7 +1,7 @@
 # k-NLPmeans 岗位技能聚类
 
 新增的技能清单/职位描述配对实验见 [INPUT_FORM_EXPERIMENT.md](INPUT_FORM_EXPERIMENT.md)。
-使用 `python -m part04_bonus.knlpmeans.run --experiment input-form --device cuda --output outputs/bonus/knlpmeans/qwen_input_form_k8` 一次运行两输入。
+使用 `python -m part03_fit.knlpmeans.run --experiment input-form --device cuda --output outputs/bonus/knlpmeans/qwen_input_form_k8` 一次运行两输入。
 正式模型 revision、k=8 和五个种子已预先固定；真实嵌入由组员在本机 GPU 运行。以下说明原有技能实验入口。
 
 实现 [Summaries as Centroids for Interpretable and Scalable Text Clustering](https://arxiv.org/abs/2502.09667v5)
@@ -40,7 +40,7 @@
 | 距离 | 文档与摘要嵌入均 L2 归一化；分配用平方欧氏距离；数值均值不重新归一化。因此这是普通 Lloyd K-means，与 spherical k-means 不同。 |
 | 空簇及终止 | 从非单例簇中取最远点修复空簇，并记录修复次数。达到预算后返回最后一次分配和实际分配用质心。最终标签不保证收敛；trace 中记录 changed_rows。摘要步骤可能提高 SSE，不做单调下降假设或只保留改进。 |
 | 最终解释 | 所有方法均对最终成员重新抽取摘要；这份最终解释不再更新质心。摘要更新历史单独保存，不把历史摘要误称为最终簇解释。 |
-| 本地模型与离线测试 | 编码接口可替换；哈希后端只验证流程。真实嵌入由组员在 GPU 上运行，遵守 AGENTS.md。 |
+| 本地模型与离线测试 | 编码接口可替换；哈希后端只验证流程。真实嵌入由组员在 GPU 上运行，遵守根 README 的数据保护约定。 |
 
 这是独立实现，没有复制论文代码；方法依据为 arXiv v5（2026-02-06），并非声称复现论文中的所有表格。
 
@@ -76,24 +76,21 @@
 ## 安装及本机 GPU 命令（PowerShell）
 
 在仓库根目录执行。最终 CPU 缓存复核与固定版本 GPU 环境的命令见根目录 README；本节保留单模块运行示例。
-创建/激活项目 `.venv` 后安装基础和本模块依赖；PyTorch 按本机显卡驱动选择官方 CUDA wheel。
-下面是 CUDA 12.8 wheel 的例子，CPU 版 torch 不会提供 CUDA：
+使用独立环境安装根目录固定 GPU 依赖，不与 CPU 环境混装：
 
 ```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt -r part04_bonus/knlpmeans/requirements.txt
-python -m pip install --upgrade torch --index-url https://download.pytorch.org/whl/cu128
-python -c "import torch; print(torch.__version__, torch.cuda.is_available()); assert torch.cuda.is_available()"
-python -m pytest -q
+python -m venv .venv-embedding
+.venv-embedding/Scripts/python.exe -m pip install -r requirements-embedding.txt
 ```
+
+以下可选命令使用已激活的 GPU 环境；真实模型需要 GPU 或较长 CPU 计算。
 
 首次使用真实模型需要下载权重；缓存放在仓库外。以下在两个完整口径上执行三种方法、5 个种子和组抽样，
 每个输出 CSV 都自动附带分母说明；不加 `--limit`：
 
 ```powershell
 $env:HF_HOME = Join-Path $env:LOCALAPPDATA 'huggingface'
-python -m part04_bonus.knlpmeans.run --backend sentence-transformers --model Qwen/Qwen3-Embedding-0.6B --device cuda --batch-size 16 --k 8 --seeds 0 1 2 3 4 --iterations 120 --summary-every 20 --summary-sentences 5 --output outputs/bonus/knlpmeans/qwen_k8
+python -m part03_fit.knlpmeans.run --backend sentence-transformers --model Qwen/Qwen3-Embedding-0.6B --device cuda --batch-size 16 --k 8 --seeds 0 1 2 3 4 --iterations 120 --summary-every 20 --summary-sentences 5 --output outputs/bonus/knlpmeans/qwen_k8
 ```
 
 也可替换 `--model` 为其他 SentenceTransformers 模型名或本地模型路径。文档、抽取单元、摘要必须始终用同一编码器；
@@ -106,14 +103,14 @@ python -m part04_bonus.knlpmeans.run --backend sentence-transformers --model Qwe
 ```powershell
 $env:HF_HUB_OFFLINE = '1'
 $env:TRANSFORMERS_OFFLINE = '1'
-python -m part04_bonus.knlpmeans.run --model Qwen/Qwen3-Embedding-0.6B --device cuda --local-files-only --k 8 --seeds 0 1 2 3 4 --output outputs/bonus/knlpmeans/qwen_k8_offline
+python -m part03_fit.knlpmeans.run --model Qwen/Qwen3-Embedding-0.6B --device cuda --local-files-only --k 8 --seeds 0 1 2 3 4 --output outputs/bonus/knlpmeans/qwen_k8_offline
 ```
 
 k 敏感性分析（使用缓存模型）：
 
 ```powershell
 foreach ($clusterCount in @(6, 10)) {
-    python -m part04_bonus.knlpmeans.run --model Qwen/Qwen3-Embedding-0.6B --device cuda --local-files-only --k $clusterCount --seeds 0 1 2 3 4 --output "outputs/bonus/knlpmeans/qwen_k$clusterCount"
+    python -m part03_fit.knlpmeans.run --model Qwen/Qwen3-Embedding-0.6B --device cuda --local-files-only --k $clusterCount --seeds 0 1 2 3 4 --output "outputs/bonus/knlpmeans/qwen_k$clusterCount"
 }
 ```
 
@@ -127,7 +124,7 @@ foreach ($clusterCount in @(6, 10)) {
 
 ```powershell
 python -m pytest -q
-python -m part04_bonus.knlpmeans.run --backend hash --limit 300 --k 6 --seeds 0 1 2 3 4 --iterations 120 --summary-every 20 --output outputs/bonus/knlpmeans/my_offline_smoke
+python -m part03_fit.knlpmeans.run --backend hash --limit 300 --k 6 --seeds 0 1 2 3 4 --iterations 120 --summary-every 20 --output outputs/bonus/knlpmeans/my_offline_smoke
 ```
 
 `hash` 是固定 384 维词哈希，**不是 Qwen 模型，也不能作为语义质量证据**。

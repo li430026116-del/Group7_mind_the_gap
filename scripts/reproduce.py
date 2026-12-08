@@ -111,9 +111,9 @@ def main():
         'part03': ['part02_market/run_all.py', '--project-root', out / 'workspace', '--output-root', out / 'part03'],
         'core': ['scripts/audit_core.py', '--output', out / 'core'],
         'deduplicated': ['part02_market/clustering_deduplicated.py', '--output', out / 'deduplicated'],
-        'ot': ['-m', 'part04_bonus.ot_alignment.slide_analysis', '--output', out / 'ot'],
-        'survey': ['-m', 'part04_bonus.survey.run', '--ot', out / 'ot', '--output', out / 'survey'],
-        'knlpmeans': ['-m', 'part04_bonus.knlpmeans.cached', '--output', out / 'knlpmeans'],
+        'ot': ['-m', 'part03_fit.ot_alignment.slide_analysis', '--output', out / 'ot'],
+        'survey': ['-m', 'part03_fit.survey.run', '--ot', out / 'ot', '--output', out / 'survey'],
+        'knlpmeans': ['-m', 'part03_fit.knlpmeans.cached', '--output', out / 'knlpmeans'],
         'report': ['scripts/build_cleanup_report.py', '--run', out],
     }
     for stage in args.stages:

@@ -147,7 +147,7 @@ def write_report(data, sensitivity: dict, course: dict, out: Path) -> None:
               "- `single_course_best.csv`、`single_course_impacts.csv`：每个 k 最优及逐类影响；`single_course_eligible.csv`：候选资格。",
               "- `experiments_metadata.json`：输入哈希、搜索范围、目标与并列规则；每份 CSV 配同名中文说明。",
               "- `../figures/ot_mapping_sensitivity.png`：映射敏感性；`../figures/ot_single_course_comparison.png`：新增前后。白底、灰色和 #E8710A，3200×1800，200 dpi。",
-              "", "```powershell", ".venv/Scripts/python.exe -m part04_bonus.ot_alignment.run --extensions",
+              "", "```powershell", ".venv/Scripts/python.exe -m part03_fit.ot_alignment.run --extensions",
               ".venv/Scripts/python.exe -m pytest -q", "```", ""]
     (out / "robustness_and_course_zh.md").write_text("\n".join(lines), encoding="utf-8")
     overview = ["", "## 补充：映射敏感性与新增一门课", "", rank_sentence, "", de_sentence, ""]

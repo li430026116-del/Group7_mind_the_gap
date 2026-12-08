@@ -1,16 +1,16 @@
 # 课程—岗位需求最优传输（CPU / 离线分析）
 
-沿用原型的岗位共现 PPMI + SVD 技能向量，使用 POT 精确平衡 OT。没有 GPU、模型下载或标题预测特征。修复了原型在 uint8 上计算共现次数的溢出；旧原型命令已指向相同实现。
+沿用原型的岗位共现 PPMI + SVD 技能向量，使用 POT 精确平衡 OT。没有 GPU、模型下载或标题预测特征。共现次数使用 float64，避免 uint8 溢出。PPT 的全集实验由 slide_analysis.py 实现，以下 run.py 为可选基础/旧扩展入口。
 
 ## 运行
 
 依赖未安装时先准备环境；分析和测试本身完全离线：
 
 ```powershell
-.venv/Scripts/python.exe -m pip install -r part04_bonus/ot_alignment/requirements.txt
-.venv/Scripts/python.exe -m part04_bonus.ot_alignment.run
-.venv/Scripts/python.exe -m part04_bonus.ot_alignment.run --extensions
-.venv/Scripts/python.exe -m pytest -q
+.venv-reproduce/Scripts/python.exe -m pip install -r requirements.txt -c requirements-lock.txt
+.venv-reproduce/Scripts/python.exe -m part03_fit.ot_alignment.run
+.venv-reproduce/Scripts/python.exe -m part03_fit.ot_alignment.run --extensions
+.venv-reproduce/Scripts/python.exe -m pytest -q
 ```
 
 根目录默认由代码位置确定，支持 `--root`、`--output-dir`、`--figures-dir`、`--dim`（默认 64）、`--skip-figures`。相对输出路径相对于仓库根目录。默认结果位于 `outputs/bonus/ot_alignment/`，图位于 `outputs/bonus/figures/ot_*.png`。绘图需本机可用的中文字体（优先 Microsoft YaHei，其次 Noto Sans SC）。重跑会覆盖本模块同名结果。
@@ -35,8 +35,7 @@
 | `analysis.py` | 只读输入验证、PPMI、供需口径、OT 和指标 |
 | `run.py` | CLI、CSV/同名说明、中文结论、输入哈希和版本 |
 | `plots.py` | 四张白底 16:9、200 dpi 图：覆盖灰色、缺口 #E8710A |
-| `prototype.py` | 原型命令和 `skill_embeddings` 导入的兼容入口 |
-| `requirements.txt` | 本模块所需 CPU 依赖 |
+| 根 `requirements.txt` / `requirements-lock.txt` | 固定 CPU 依赖 |
 | `alignment_summary.csv` | 40 个情景的距离、覆盖率和求解误差 |
 | `cohort_audit.csv` | 各岗位样本量、命中技能组的岗位数、需求分母 |
 | `demand_by_group.csv` | 岗位需求率和归一化需求份额 |

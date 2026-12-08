@@ -12,13 +12,13 @@ from scipy import sparse
 from sklearn.cluster import KMeans, kmeans_plusplus
 from sklearn.metrics import adjusted_rand_score
 
-from part04_bonus.knlpmeans import data as data_module
-from part04_bonus.knlpmeans.algorithm import assign, extract_summary, fit, means
-from part04_bonus.knlpmeans.data import duplicate_components, group_subsample, load_jobs, sha256
-from part04_bonus.knlpmeans.embedding import HashEncoder, MemoizedEncoder, SentenceTransformerEncoder
-from part04_bonus.knlpmeans.evaluation import describe, pairwise_stability, quality
-from part04_bonus.knlpmeans.reporting import aggregate
-from part04_bonus.knlpmeans.run import ROOT, parser, run
+from part03_fit.knlpmeans import data as data_module
+from part03_fit.knlpmeans.algorithm import assign, extract_summary, fit, means
+from part03_fit.knlpmeans.data import duplicate_components, group_subsample, load_jobs, sha256
+from part03_fit.knlpmeans.embedding import HashEncoder, MemoizedEncoder, SentenceTransformerEncoder
+from part03_fit.knlpmeans.evaluation import describe, pairwise_stability, quality
+from part03_fit.knlpmeans.reporting import aggregate
+from part03_fit.knlpmeans.run import ROOT, parser, run
 
 
 @pytest.fixture(autouse=True)
@@ -227,7 +227,7 @@ def test_real_backend_options_without_install_or_network(monkeypatch):
 def test_cli_offline_end_to_end_and_no_input_writes(jobs, tmp_path, monkeypatch):
     # 真数据保留在原位置，只把结果根目录映射到 pytest 临时目录。
     before = {path: sha256(ROOT / path) for path in jobs.audit["inputs"]}
-    import part04_bonus.knlpmeans.run as runner
+    import part03_fit.knlpmeans.run as runner
     monkeypatch.setattr(runner, "load_jobs", lambda root: jobs)
     args = parser().parse_args(["--root", str(tmp_path), "--backend", "hash", "--limit", "60", "--k", "3",
                                "--seeds", "0", "1", "--iterations", "6", "--summary-every", "2"])
@@ -254,7 +254,7 @@ def test_cli_offline_end_to_end_and_no_input_writes(jobs, tmp_path, monkeypatch)
 
 
 def test_paired_deltas_use_seed_alignment():
-    from part04_bonus.knlpmeans.reporting import METRICS
+    from part03_fit.knlpmeans.reporting import METRICS
     records = []
     for method, seeds, offset in [("knlpmeans", [0, 1, 2], 0.2), ("embedding_kmeans", [2, 0, 1], 0), ("tfidf_kmeans", [1, 2, 0], -0.1)]:
         for seed in seeds:

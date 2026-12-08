@@ -10,16 +10,16 @@ import pytest
 from scipy.optimize import linprog
 import scipy.sparse as sp
 
-from part04_bonus.ot_alignment.analysis import (
+from part03_fit.ot_alignment.analysis import (
     CATEGORIES, FOUNDATIONS, analyze, cohort_masks, group_distances,
     load_inputs, skill_embeddings, solve_transport, supply_counts,
 )
-from part04_bonus.ot_alignment.run import export_results
-from part04_bonus.ot_alignment.experiments import (
+from part03_fit.ot_alignment.run import export_results
+from part03_fit.ot_alignment.experiments import (
     COURSE_SCENARIOS, MAPPING_CASES, enumerate_additions, mapping_sensitivity,
     mapping_variant, single_course_search, validate_evidence,
 )
-from part04_bonus.ot_alignment.experiment_reports import export_experiments
+from part03_fit.ot_alignment.experiment_reports import export_experiments
 
 ROOT = Path(__file__).resolve().parents[1]
 

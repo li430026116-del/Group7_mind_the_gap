@@ -78,16 +78,16 @@ matched_clusters.csv 用最大岗位交集匹配簇号，再报告划分ARI、�
 
 ```powershell
 # 使用已有 CUDA 环境；依赖安装见本模块 README
-.\.venv\Scripts\python.exe -m pip install -r part04_bonus/knlpmeans/requirements.txt
+.\.venv\Scripts\python.exe -m pip install -r part03_fit/knlpmeans/requirements.txt
 
 # 可选：只读 tokenizer 预检，不加载模型权重；已有本地缓存时使用 --local-files-only
-.\.venv\Scripts\python.exe -m part04_bonus.knlpmeans.preflight --local-files-only --output outputs/bonus/knlpmeans/input_form_preflight_local
+.\.venv\Scripts\python.exe -m part03_fit.knlpmeans.preflight --local-files-only --output outputs/bonus/knlpmeans/input_form_preflight_local
 
 # 正式：一次重跑两输入、两个口径、三方法；revision 也由冻结协议校验
-.\.venv\Scripts\python.exe -m part04_bonus.knlpmeans.run --experiment input-form --backend sentence-transformers --device cuda --batch-size 16 --revision 97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3 --k 8 --seeds 0 1 2 3 4 --iterations 120 --summary-every 20 --summary-sentences 5 --max-length 4096 --sample-fraction 0.8 --silhouette-sample 1000 --output outputs/bonus/knlpmeans/qwen_input_form_k8
+.\.venv\Scripts\python.exe -m part03_fit.knlpmeans.run --experiment input-form --backend sentence-transformers --device cuda --batch-size 16 --revision 97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3 --k 8 --seeds 0 1 2 3 4 --iterations 120 --summary-every 20 --summary-sentences 5 --max-length 4096 --sample-fraction 0.8 --silhouette-sample 1000 --output outputs/bonus/knlpmeans/qwen_input_form_k8
 
 # 无网络离线流程验证；这些结果不用于模型结论
-.\.venv\Scripts\python.exe -m part04_bonus.knlpmeans.run --experiment input-form --backend hash --limit 80 --output outputs/bonus/knlpmeans/input_form_smoke_local
+.\.venv\Scripts\python.exe -m part03_fit.knlpmeans.run --experiment input-form --backend hash --limit 80 --output outputs/bonus/knlpmeans/input_form_smoke_local
 .\.venv\Scripts\python.exe -m pytest -q
 ```
 

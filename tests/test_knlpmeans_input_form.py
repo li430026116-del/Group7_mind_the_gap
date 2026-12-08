@@ -11,15 +11,15 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from part04_bonus.knlpmeans.algorithm import fit
-from part04_bonus.knlpmeans.data import sha256
-from part04_bonus.knlpmeans.embedding import HashEncoder, MemoizedEncoder
-from part04_bonus.knlpmeans.evaluation import describe, pairwise_stability
-from part04_bonus.knlpmeans.paired import validate_protocol
-from part04_bonus.knlpmeans.paired_reporting import paired_contrasts
-from part04_bonus.knlpmeans.reporting import METRICS
-from part04_bonus.knlpmeans.run import ROOT, parser, run
-from part04_bonus.knlpmeans.text_inputs import load_paired_jobs, SentencePool, TextPolicy, skill_matcher
+from part03_fit.knlpmeans.algorithm import fit
+from part03_fit.knlpmeans.data import sha256
+from part03_fit.knlpmeans.embedding import HashEncoder, MemoizedEncoder
+from part03_fit.knlpmeans.evaluation import describe, pairwise_stability
+from part03_fit.knlpmeans.paired import validate_protocol
+from part03_fit.knlpmeans.paired_reporting import paired_contrasts
+from part03_fit.knlpmeans.reporting import METRICS
+from part03_fit.knlpmeans.run import ROOT, parser, run
+from part03_fit.knlpmeans.text_inputs import load_paired_jobs, SentencePool, TextPolicy, skill_matcher
 
 
 @pytest.fixture(autouse=True)
@@ -64,7 +64,7 @@ def test_real_pairing_and_common_dedup(paired_jobs):
 
 
 def test_missing_description_excluded_from_both_inputs(monkeypatch, paired_jobs):
-    import part04_bonus.knlpmeans.text_inputs as module
+    import part03_fit.knlpmeans.text_inputs as module
     skills, _ = paired_jobs
     monkeypatch.setattr(module, "load_jobs", lambda root: skills)
     real_read = module.pd.read_csv
@@ -129,7 +129,7 @@ def test_sentence_sources_subset_and_actual_centroid_update():
 def test_description_coverage_uses_extracted_words(paired_jobs):
     jobs = paired_jobs[1].take(np.arange(10))
     x = MemoizedEncoder(HashEncoder()).encode(jobs.texts)
-    from part04_bonus.knlpmeans.algorithm import Summary
+    from part03_fit.knlpmeans.algorithm import Summary
     details = describe(jobs, x, np.arange(10) % 2, 1,
                        summarizer=lambda indices, q: Summary("zzzzqwerty", (int(indices[0]),)),
                        skill_selector=skill_matcher(jobs.vocabulary))
@@ -170,7 +170,7 @@ def test_interaction_pairs_seeds_not_positions():
 
 
 def test_paired_cli_reconstructable_offline(paired_jobs, tmp_path, monkeypatch):
-    import part04_bonus.knlpmeans.paired as runner
+    import part03_fit.knlpmeans.paired as runner
     monkeypatch.setattr(runner, "load_paired_jobs", lambda root: paired_jobs)
     before = {p: sha256(ROOT / p) for p in paired_jobs[0].audit["inputs"]}
     args = parser().parse_args(["--root", str(tmp_path), "--experiment", "input-form", "--backend", "hash",
