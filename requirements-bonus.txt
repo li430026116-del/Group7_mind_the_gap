@@ -1,9 +1,0 @@
-# Bonus 部分的额外依赖，在已装好 requirements.txt 的 .venv 里执行：
-#   pip install -r requirements-bonus.txt
-#
-# torch 单独安装：想用 NVIDIA 显卡，到 pytorch.org 按自己的 CUDA 版本选安装命令；
-# 直接 pip install 得到的可能是 CPU 版本，也能跑，只是慢。
-scipy
-sentence-transformers>=3.0
-transformers>=4.51
-pytest
