@@ -1,10 +1,10 @@
 # Mind the GAP! STAT 4073 Data Mining Project 2
 
-| Team member | Student ID | PPT section and code folder |
+| Team member | PPT section and code folder |
 |---|---|---|
-| Wang Guangchao | 2430036128 | 01 The data, slides 3–6: [part01_data/](part01_data/README.md) |
-| Ma Xiwen | 2430036100 | 02 The market, slides 8–11: [part02_market/](part02_market/README.md) |
-| Li Ziyi | 2430026116 | 03 The fit, slides 12–17 and 20: [part03_fit/](part03_fit/README.md) |
+| Wang Guangchao | 01 The data, slides 3–6: [part01_data/](part01_data/README.md) |
+| Ma Xiwen | 02 The market, slides 8–11: [part02_market/](part02_market/README.md) |
+| Li Ziyi | 03 The fit, slides 12–17 and 20: [part03_fit/](part03_fit/README.md) |
 
 We analyze skills in 12,217 LinkedIn job postings and compare market demand with the BNBU Data Science curriculum and 36 anonymous student responses.
 
