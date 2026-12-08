@@ -65,7 +65,7 @@ def verify(run, baseline, pytest_log=None, external_links=None):
     installed = {normalize(line.split('==', 1)[0]): line.split('==', 1)[1]
                  for line in environment.splitlines() if '==' in line}
     locked = {normalize(line.split('==', 1)[0]): line.split('==', 1)[1]
-              for line in (ROOT / 'requirements-lock.txt').read_text().splitlines() if '==' in line}
+              for line in (ROOT / 'requirements-lock.txt').read_text(encoding='utf-8-sig').splitlines() if '==' in line}
     assert all(installed.get(name) == version for name, version in locked.items())
     assert sys.prefix != sys.base_prefix
     ledger = load(run / 'slide_ledger.json')
@@ -90,11 +90,17 @@ def verify(run, baseline, pytest_log=None, external_links=None):
     for name in tables:
         before = pd.read_csv(io.BytesIO(git('show', baseline + ':outputs/submission/part03/' + name + '.csv')))
         after = pd.read_csv(run / 'part03' / (name + '.csv'))
+        # 支持度相同的规则展示顺序可受集合迭代影响；按语义键对齐后逐值精确比较。
+        if name.startswith('association/'):
+            keys = [column for column in ['group_type', 'group', 'itemsets', 'antecedents', 'consequents'] if column in before]
+            before = before.sort_values(keys).reset_index(drop=True)
+            after = after.sort_values(keys).reset_index(drop=True)
         for column in ['fit_predict_seconds']:
             if column in before:
                 before, after = before.drop(columns=column), after.drop(columns=column)
         pd.testing.assert_frame_equal(before, after, check_exact=True)
-        table_checks.append({'table': name, 'rows': len(after), 'exact_match_except_timing': True})
+        table_checks.append({'table': name, 'rows': len(after), 'exact_values_match': True,
+                             'comparison': 'semantic-key order for association tables; measured timing excluded'})
 
     survey = load(run / 'survey/survey_results.json')
     old_survey = old_json('outputs/submission/survey/survey_results.json')
@@ -127,6 +133,16 @@ def verify(run, baseline, pytest_log=None, external_links=None):
     for new, old in [('part01_data/prepare.py', 'scripts/prepare_part02.py'),
                      ('part01_data/standardize.py', 'scripts/complete_part02.py')]:
         assert (ROOT / new).read_bytes().replace(b'\r\n', b'\n') == git('show', baseline + ':' + old).replace(b'\r\n', b'\n')
+    code_root = run.parents[1]
+    analysis_files = [path for folder in ['part01_data', 'part02_market', 'part03_fit']
+                      for path in (ROOT / folder).rglob('*.py')]
+    analysis_files += [ROOT / 'scripts' / name for name in
+                       ['reproduce.py', 'audit_core.py', 'publish_results.py', 'evidence_paths.py']]
+    for path in analysis_files:
+        assert path.read_text(encoding='utf-8') == (code_root / path.relative_to(ROOT)).read_text(encoding='utf-8'), path
+    # 主流程结束后允许更新说明文字；数字计算部分必须仍与干净运行代码一致。
+    report_source = 'scripts/build_cleanup_report.py'
+    assert (ROOT / report_source).read_text(encoding='utf-8').split('    intro = ')[0] == (code_root / report_source).read_text(encoding='utf-8').split('    intro = ')[0]
     prereg = 'docs/survey_prediction_preregistration.md'
     assert (ROOT / prereg).read_bytes().replace(b'\r\n', b'\n') == git('show', PREREG + ':' + prereg).replace(b'\r\n', b'\n')
     for ancestor, branch in [(baseline, 'HEAD'), (PREREG, 'HEAD'), (PREREG, 'main')]:
@@ -162,6 +178,7 @@ def verify(run, baseline, pytest_log=None, external_links=None):
                          'p_values': {name: row['p'] for name, row in survey['tests'].items()}},
               'qwen': {'original_summary_exactly_equal': True, 'n': 9548, 'seeds': [0, 1, 2, 3, 4], 'offline_environment': True},
               'frozen_git_files_checked': frozen_count, 'cleaning_sources_equal_except_checkout_eol': True,
+              'analysis_source_files_matching_clean_checkout': len(analysis_files), 'ledger_calculation_source_matches_clean_checkout': True,
               'run_source_data_unchanged': True, 'preregistration_unchanged_and_ancestor_of_main_and_HEAD': True,
               'published_manifest': {'entries': 149, 'all_sha256_valid': True, 'all_111_sources_exist': True},
               'documentation': local_links()}

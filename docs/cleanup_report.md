@@ -13,7 +13,7 @@
 
 ## 验证范围与限制
 
-本次迁移验收尚未完成；以下快照的数字来自已完成的运行，不表示新的干净环境验收已经通过。
+本次迁移验收通过：干净检出与全新 Python 3.11 环境完成8阶段；111条ledger的原有7个字段与调整前逐字一致；1,780项市场检查和40项离线测试通过。本地文档链接及发布manifest均已逐项验证。外部链接的联网核查状态见验收JSON。分析阶段合计 969.01 秒；pytest 用时 42.29 秒；73 份Markdown中的 206 个本地链接目标有效。关联规则按语义键对齐后逐值相同；并列规则的展示次序、实测耗时及执行时间记录随本次运行更新。
 
 按根 README 的锁定 CPU 环境运行全部8阶段、离线pytest及仓库历史审计。当前迁移验收详见 [restructure_verification.json](restructure_verification.json)；调整前的干净运行记录保留在 [clean_run_verification.json](clean_run_verification.json)。该验收文件记录111条数字逐字段比较、1,780项检查、40项测试、冻结字节、发布manifest与文档链接检查，未完成时不得据此宣称通过。
 
@@ -23,13 +23,14 @@
 
 已知误述（53 组、网络阈值）及缺少原始 Q3 招聘映射的 Deep learning 排名如实保留为不一致。问卷偏离见 `docs/survey_deviations.md`。
 
+文档导航已检查全部本地Markdown目标。联网核查中，原GitHub地址和Kaggle网页匿名访问返回404，不能声称所有外部网页均可公开访问；Kaggle公开API已确认同名、同作者数据集存在，根README给出备用检索入口。本仓库随附数据和完整Git历史支持离线验收；冻结报告中三个带省略号的岗位URL是历史展示示例，未当作完整导航链接。
+
 ## 幻灯片逐项证据
 
 证据链接指向三部分发布目录；ledger 的 run_source 保留运行沙盒路径，published_source 使用共享映射。各页生成脚本见根目录 README 对照表。
 
 | 页 | 数字/项目 | PPT | 本次复现 | 状态 | 输出及说明 |
 |---|---|---|---|---|---|
-
 | 3 | 岗位数 | 12217 | 12217 | 一致（按显示精度） | [证据](../outputs/submission/01_data/core/core_evidence.json)； |
 | 3 | 日期 first_seen | 2024-01-12 至 01-17 | 2024-01-12 至 2024-01-17 | 一致（按显示精度） | [证据](../outputs/submission/01_data/core/core_evidence.json)； |
 | 3 | 美国比例 | 84% | 84.23508226% | 数值一致，表述有差异 | [证据](../outputs/submission/01_data/core/core_evidence.json)；search_country 是搜索条件元数据，不等于核实过的岗位地理位置。 |

@@ -1,5 +1,374 @@
 {
-  "status": "pending",
+  "status": "passed",
   "baseline_commit": "ef43a9e",
-  "note": "目录与发布映射已迁移；干净检出、全新锁定环境的完整运行及逐项验收仍待执行，不复用历史通过状态。"
+  "verified_code_commit": "8e1a7941a4af336353f12343079e0c9d366ec8af",
+  "python": "3.11.9",
+  "fresh_venv": true,
+  "locked_package_versions": {
+    "cloudpickle": "3.1.3",
+    "colorama": "0.4.6",
+    "contourpy": "1.3.3",
+    "cycler": "0.12.1",
+    "et_xmlfile": "2.0.0",
+    "fonttools": "4.69.1",
+    "iniconfig": "2.3.1",
+    "joblib": "1.6.0",
+    "kiwisolver": "1.5.1",
+    "matplotlib": "3.10.6",
+    "mlxtend": "0.23.4",
+    "networkx": "3.6.1",
+    "numpy": "2.2.6",
+    "openpyxl": "3.1.5",
+    "packaging": "26.4",
+    "pandas": "2.2.3",
+    "pillow": "11.3.0",
+    "pluggy": "1.7.0",
+    "pot": "0.9.6.post1",
+    "pygments": "2.21.0",
+    "pyparsing": "3.3.3",
+    "pytest": "8.4.2",
+    "python_dateutil": "4.0.0",
+    "pytz": "2026.6",
+    "scikit_learn": "1.8.0",
+    "scipy": "1.16.1",
+    "seaborn": "0.13.2",
+    "threadpoolctl": "3.6.0",
+    "tzdata": "2026.6"
+  },
+  "all_locked_versions_match": true,
+  "sentence_transformers_available": false,
+  "all_eight_stages_passed": true,
+  "execution": {
+    "core": {
+      "command": [
+        "python",
+        "scripts/audit_core.py",
+        "--output",
+        "outputs\\reproduction\\core"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 2.018995400008862
+    },
+    "deduplicated": {
+      "command": [
+        "python",
+        "part02_market/clustering_deduplicated.py",
+        "--output",
+        "outputs\\reproduction\\deduplicated"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 30.219429899996612
+    },
+    "environment": {
+      "command": [
+        "python",
+        "-m",
+        "pip",
+        "freeze"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.6657514999969862
+    },
+    "knlpmeans": {
+      "command": [
+        "python",
+        "-m",
+        "part03_fit.knlpmeans.cached",
+        "--output",
+        "outputs\\reproduction\\knlpmeans"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 2.7191004999913275
+    },
+    "ot": {
+      "command": [
+        "python",
+        "-m",
+        "part03_fit.ot_alignment.slide_analysis",
+        "--output",
+        "outputs\\reproduction\\ot"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 30.10253340000054
+    },
+    "part02_complete": {
+      "command": [
+        "python",
+        "outputs\\reproduction\\workspace\\scripts\\complete_part02.py",
+        "--overwrite-new"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 131.84706949999963
+    },
+    "part02_prepare": {
+      "command": [
+        "python",
+        "outputs\\reproduction\\workspace\\scripts\\prepare_part02.py",
+        "--overwrite"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 37.37687679998635
+    },
+    "part03": {
+      "command": [
+        "python",
+        "part02_market/run_all.py",
+        "--project-root",
+        "outputs\\reproduction\\workspace",
+        "--output-root",
+        "outputs\\reproduction\\part03"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 646.286348900001
+    },
+    "report": {
+      "command": [
+        "python",
+        "scripts/build_cleanup_report.py",
+        "--run",
+        "outputs\\reproduction"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.527679500009981
+    },
+    "survey": {
+      "command": [
+        "python",
+        "-m",
+        "part03_fit.survey.run",
+        "--ot",
+        "outputs\\reproduction\\ot",
+        "--output",
+        "outputs\\reproduction\\survey"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 87.91197230000398
+    }
+  },
+  "stage_seconds_total": 969.0100061999983,
+  "ledger": {
+    "rows": 111,
+    "original_fields_checked": [
+      "page",
+      "item",
+      "ppt",
+      "reproduced",
+      "source",
+      "status",
+      "note"
+    ],
+    "all_original_fields_exactly_equal": true
+  },
+  "market_checks": {
+    "technical_checks": 1780,
+    "passed": 1780,
+    "failed": 0,
+    "protected_input_files": 12,
+    "status": "Technical PASS; interpretive caveats remain",
+    "human_peer_review": "Not performed by another group member; AI-assisted verification is not independent human review",
+    "limitations": [
+      "Original TF-IDF binary bytes unavailable; reconstructed equivalent mathematical representation used.",
+      "Inherited vocabulary contains flagged non-skill terms; no semantic freeze or relabeling claimed.",
+      "Single grouped holdout has a large ML Engineer template component; model differences are not significance claims.",
+      "Cluster C2 is one repeated summary, not evidence of a distinct occupation."
+    ]
+  },
+  "deterministic_tables": [
+    {
+      "table": "association/overall_itemsets",
+      "rows": 1382,
+      "exact_values_match": true,
+      "comparison": "semantic-key order for association tables; measured timing excluded"
+    },
+    {
+      "table": "association/overall_rules",
+      "rows": 1257,
+      "exact_values_match": true,
+      "comparison": "semantic-key order for association tables; measured timing excluded"
+    },
+    {
+      "table": "association/subgroup_rules",
+      "rows": 70723,
+      "exact_values_match": true,
+      "comparison": "semantic-key order for association tables; measured timing excluded"
+    },
+    {
+      "table": "classification/test_predictions",
+      "rows": 1116,
+      "exact_values_match": true,
+      "comparison": "semantic-key order for association tables; measured timing excluded"
+    },
+    {
+      "table": "classification/split_manifest",
+      "rows": 12217,
+      "exact_values_match": true,
+      "comparison": "semantic-key order for association tables; measured timing excluded"
+    },
+    {
+      "table": "classification/test_metrics",
+      "rows": 3,
+      "exact_values_match": true,
+      "comparison": "semantic-key order for association tables; measured timing excluded"
+    },
+    {
+      "table": "clustering/k_summary",
+      "rows": 5,
+      "exact_values_match": true,
+      "comparison": "semantic-key order for association tables; measured timing excluded"
+    },
+    {
+      "table": "clustering/cluster_assignments",
+      "rows": 12217,
+      "exact_values_match": true,
+      "comparison": "semantic-key order for association tables; measured timing excluded"
+    }
+  ],
+  "pytest": {
+    "passed": 40,
+    "seconds": 42.29,
+    "log_sha256": "3fc296c2e0465a29eceda53de4c68bbede6ad463dd86b83ccf5835c2d46ceb4c"
+  },
+  "survey": {
+    "n": 36,
+    "main_n": 18,
+    "all_four_tests_exactly_equal": true,
+    "p_values": {
+      "main": 0.0015998400159984002,
+      "all_nonzero": 0.0007999200079992001,
+      "binary": 0.00019998000199980003,
+      "full_demand": 0.0010998900109989002
+    }
+  },
+  "qwen": {
+    "original_summary_exactly_equal": true,
+    "n": 9548,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "offline_environment": true
+  },
+  "frozen_git_files_checked": 126,
+  "cleaning_sources_equal_except_checkout_eol": true,
+  "analysis_source_files_matching_clean_checkout": 33,
+  "ledger_calculation_source_matches_clean_checkout": true,
+  "run_source_data_unchanged": true,
+  "preregistration_unchanged_and_ancestor_of_main_and_HEAD": true,
+  "published_manifest": {
+    "entries": 149,
+    "all_sha256_valid": true,
+    "all_111_sources_exist": true
+  },
+  "documentation": {
+    "markdown_files": 73,
+    "local_links_checked": 206,
+    "broken_local_links": [],
+    "external_http_checks": [
+      {
+        "url": "https://arxiv.org/abs/2502.09667",
+        "status": 200,
+        "final_url": "https://arxiv.org/abs/2502.09667",
+        "method": "HEAD"
+      },
+      {
+        "url": "https://arxiv.org/abs/2502.09667v5",
+        "status": 200,
+        "final_url": "https://arxiv.org/abs/2502.09667v5",
+        "method": "HEAD"
+      },
+      {
+        "url": "https://github.com/Mushroom1017/dm-project",
+        "status": 404,
+        "error": "HTTP Error 404: Not Found",
+        "method": "GET"
+      },
+      {
+        "url": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B",
+        "status": 200,
+        "final_url": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B",
+        "method": "HEAD"
+      },
+      {
+        "url": "https://jmlr.org/papers/v12/pedregosa11a.html",
+        "status": 200,
+        "final_url": "https://jmlr.org/papers/v12/pedregosa11a.html",
+        "method": "HEAD"
+      },
+      {
+        "url": "https://jmlr.org/papers/v22/20-451.html",
+        "status": 200,
+        "final_url": "https://jmlr.org/papers/v22/20-451.html",
+        "method": "HEAD"
+      },
+      {
+        "url": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.community.louvain.louvain_communities.html",
+        "status": 200,
+        "final_url": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.community.louvain.louvain_communities.html",
+        "method": "HEAD"
+      },
+      {
+        "url": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.link_analysis.pagerank_alg.pagerank.html",
+        "status": 200,
+        "final_url": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.link_analysis.pagerank_alg.pagerank.html",
+        "method": "HEAD"
+      },
+      {
+        "url": "https://rasbt.github.io/mlxtend/user_guide/frequent_patterns/apriori/",
+        "status": 200,
+        "final_url": "https://rasbt.github.io/mlxtend/user_guide/frequent_patterns/apriori/",
+        "method": "HEAD"
+      },
+      {
+        "url": "https://rasbt.github.io/mlxtend/user_guide/frequent_patterns/association_rules/",
+        "status": 200,
+        "final_url": "https://rasbt.github.io/mlxtend/user_guide/frequent_patterns/association_rules/",
+        "method": "HEAD"
+      },
+      {
+        "url": "https://rasbt.github.io/mlxtend/user_guide/frequent_patterns/fpgrowth/",
+        "status": 200,
+        "final_url": "https://rasbt.github.io/mlxtend/user_guide/frequent_patterns/fpgrowth/",
+        "method": "HEAD"
+      },
+      {
+        "url": "https://scikit-learn.org/1.8/modules/clustering.html",
+        "status": 200,
+        "final_url": "https://scikit-learn.org/1.8/modules/clustering.html",
+        "method": "HEAD"
+      },
+      {
+        "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.model_selection.StratifiedGroupKFold.html",
+        "status": 200,
+        "final_url": "https://scikit-learn.org/1.8/modules/generated/sklearn.model_selection.StratifiedGroupKFold.html",
+        "method": "HEAD"
+      },
+      {
+        "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.neighbors.LocalOutlierFactor.html",
+        "status": 200,
+        "final_url": "https://scikit-learn.org/1.8/modules/generated/sklearn.neighbors.LocalOutlierFactor.html",
+        "method": "HEAD"
+      },
+      {
+        "url": "https://www.kaggle.com/datasets/asaniczka/data-science-job-postings-and-skills",
+        "status": 404,
+        "error": "HTTP Error 404: Not Found",
+        "method": "GET"
+      },
+      {
+        "url": "https://www.kaggle.com/api/v1/datasets/list?search=data%20science%20job%20postings%20skills",
+        "status": 200,
+        "method": "GET",
+        "matching_dataset": {
+          "ref": "asaniczka/data-science-job-postings-and-skills",
+          "title": "Data Science Job Postings & Skills (2024)"
+        },
+        "evidence": "Public API response inspected in this session"
+      }
+    ],
+    "scope": "Local Markdown navigation and image targets; historical paths in code spans are provenance, not links.",
+    "external_limitations": "Anonymous HTTP 404 does not distinguish a private repository or access filtering from a removed resource. Kaggle public API confirms the original dataset exists. Truncated historical job URLs in frozen tables are examples, excluded from navigation checks."
+  }
 }

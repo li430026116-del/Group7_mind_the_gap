@@ -184,9 +184,14 @@ def build(run, report):
         validation = ('本次迁移验收通过：干净检出与全新 Python 3.11 环境完成8阶段；'
                       '111条ledger的原有7个字段与调整前逐字一致；1,780项市场检查和40项离线测试通过。'
                       '本地文档链接及发布manifest均已逐项验证。外部链接的联网核查状态见验收JSON。')
+        validation += (f"分析阶段合计 {verification['stage_seconds_total']:.2f} 秒；"
+                       f"pytest 用时 {verification['pytest']['seconds']:.2f} 秒；"
+                       f"{verification['documentation']['markdown_files']} 份Markdown中的 "
+                       f"{verification['documentation']['local_links_checked']} 个本地链接目标有效。"
+                       '关联规则按语义键对齐后逐值相同；并列规则的展示次序、实测耗时及执行时间记录随本次运行更新。')
     else:
         validation = '本次迁移验收尚未完成；以下快照的数字来自已完成的运行，不表示新的干净环境验收已经通过。'
-    lines=[intro.replace('<!-- STRUCTURE_VALIDATION -->', validation)]
+    lines=[intro.replace('<!-- STRUCTURE_VALIDATION -->', validation).rstrip('\n')]
     for r in rows:
         values=[r['page'],r['item'],r['ppt'],r['reproduced'],r['status'],f"[证据](../outputs/submission/{r['published_source']})"+'；'+r['note']]
         lines.append('| '+' | '.join(str(v).replace('|',' / ').replace('\n',' ') for v in values)+' |')

@@ -1,7 +1,7 @@
 {
   "stage": "classification",
   "status": "PASS",
-  "seconds": 14.362287199997809,
+  "seconds": 8.805123099999037,
   "checks": 11,
   "script_sha256": "2b6f1691c5928afb3ad35aa7fe7cfa44c6e21ca515c359c1b5ecfa7eeac03312"
 }
