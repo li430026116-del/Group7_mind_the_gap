@@ -1,5 +1,7 @@
 # 课程提交目录结构提案（只读盘点）
 
+> 实施说明：本文主体保留调整前的只读盘点与提案语态；已由 restructure 按用户决定实施，archive、AGENTS等从当前树删除，不另做导出包。实际验收以 [cleanup_report.md](cleanup_report.md) 为准，导航链接已指向当前实现。
+
 盘点基线：`main`，提交 `ef43a9e`；2026-12-05 至 2026-12-06（Asia/Shanghai）。本次只新增本文件，没有实施移动、删除、改名、依赖更新、重跑分析、Git 暂存或提交。本文的“移动/合并/删除”均为后续建议，不表示已经执行。
 
 推荐采用 **`part01_data/`、`part02_market/`、`part03_fit/` 三个代码入口，并在 `outputs/submission/` 下按 `01_data/`、`02_market/`、`03_fit/` 排列发布结果**。保留当前数据接口、完整 Qwen 缓存及冻结校验材料，先解决教师找代码的问题；大幅裁剪输入应作为独立的、需要重新验证的变更。
@@ -9,8 +11,8 @@
 本次读取了根 README、所有正式脚本的路径/导入引用、三份测试、依赖文件、Notebook 单元和已有运行元数据；没有通过执行分析或测试来推断用途，因为这些命令会写结果或缓存。
 
 - 当前计算入口：[scripts/reproduce.py](../scripts/reproduce.py)，依次调度 part02、part03、core、deduplicated、ot、survey、knlpmeans、report。
-- 市场模块：[part03/run_all.py](../part03/run_all.py) 调度六个阶段，并运行 [audit_part03.py](../part03/audit_part03.py)。
-- 第12页 CPU 路径：[cached.py](../part04_bonus/knlpmeans/cached.py)。它不导入模型编码器，但会验证整个缓存 manifest。
+- 市场模块：[part03/run_all.py](../part02_market/run_all.py) 调度六个阶段，并运行 [audit_part03.py](../part02_market/audit.py)。
+- 第12页 CPU 路径：[cached.py](../part03_fit/knlpmeans/cached.py)。它不导入模型编码器，但会验证整个缓存 manifest。
 - 测试用途以 [tests/](../tests/) 和 [pytest.ini](../pytest.ini) 为准。没有被主入口调用、但被测试或 README 的可选 GPU 命令依赖的代码，不能判为废弃。
 - 实测耗时来自 [execution.json](../outputs/submission/execution.json)；历史通过状态来自 [clean_run_verification.json](clean_run_verification.json)。本次没有再次执行这些验证。
 - 数字要求仍以 [slide_numbers.md](slide_numbers.md) 为准；已有不一致见 [cleanup_report.md](cleanup_report.md)。结构调整不能通过改变统计口径消除这些差异。

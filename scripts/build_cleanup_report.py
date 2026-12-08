@@ -5,6 +5,8 @@ from pathlib import Path
 
 import pandas as pd
 
+from evidence_paths import published_source
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -15,7 +17,7 @@ def build(run, report):
     rows = []
     def add(page, item, expected, actual, source, note='', status='一致（按显示精度）'):
         rows.append({'page': page, 'item': item, 'ppt': str(expected), 'reproduced': str(actual),
-                     'source': source, 'status': status, 'note': note})
+                     'source': source, 'run_source': source, 'published_source': published_source(source), 'status': status, 'note': note})
     c = read('core/core_evidence.json')
     src = 'core/core_evidence.json'
     add(3, '岗位数', 12217, c['n'], src)
@@ -139,27 +141,29 @@ def build(run, report):
         add(20,row.scenario+' '+row.job_category,expected,f'{row.better_than_random_percent:.4f}% (n={row.trials}, units={row.supply_units})','ot/random_curricula.csv',
             '固定 seed=42；每种情景重置 RNG；14页复用 no_foundation 结果。','固定种子补实现，见实际值')
     rows.sort(key=lambda r: r['page'])
-    (run/'slide_ledger.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2),encoding='utf-8')
-    pd.DataFrame(rows).to_csv(run/'slide_ledger.csv',index=False)
+    (run/'slide_ledger.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2),encoding='utf-8',newline='\n')
+    pd.DataFrame(rows).to_csv(run/'slide_ledger.csv',index=False,lineterminator='\n')
     report.parent.mkdir(parents=True,exist_ok=True)
     intro = '''# 仓库整理与 PPT 数字复现报告
 
 数字口径以 `docs/slide_numbers.md` 为准。本文件由 `scripts/build_cleanup_report.py` 从本次主流程输出生成；不是手填复现结果。
 
-## 本次修改
+## 目录调整与来源调查
 
-- 在本地 main 以 merge 整合 OT 与 Qwen 配对实验，保留原预注册提交与文件。
-- 提升独立审计代码为正式脚本；补齐 2,000 次随机课表、每类 300 次 bootstrap、全部 C(27,3)=2,925 组合、问卷预注册主/稳健性/次要分析。
-- 问卷只发布前 36 份的字段白名单 CSV，移除原 ID、IP、来源和提交时间；原始 xlsx 与旧审计临时文件不提交。
-- 提供约 142 MB 的 Qwen 结果/文档向量缓存；CPU 验证哈希、匹配和轮廓，无模型下载。
-- 新建独立虚拟环境与相对路径主流程。Part02 仅去掉机器专属解释器限制；复制原始数据到输出沙盒重建，逐字段/矩阵核对，再为 Part03 提供历史哈希一致的输入副本；原 data/ 不写入。
-- 旧结果、旧原型、PR 工作记录移至 archive 并注明不参与主流程；固定随机种子与依赖版本。
+- 在 restructure 分支按 [目录方案](structure_proposal.md) 第4、6节迁移代码与发布结果；main 为最终课程交付入口，不另做导出包。本分支待合并。
+- The data / 王光超 / P3–6 → [part01_data](../part01_data/README.md)；The market / 马夕雯 / P8–11 → [part02_market](../part02_market/README.md)；The fit / 李子怿 / P12–17、20 → [part03_fit](../part03_fit/README.md)。
+- 两份清洗源文件按原字节移动，主入口在沙盒恢复历史文件名；保护清单和数据、输入、Qwen缓存不变。只调整路径、导入、导航和发布映射，不改统计参数或种子。
+- 第9页网络图来源调查：基线 ef43a9e 的 part03/run_part03.py:802–854 已包含完整的前30 PageRank节点、Louvain配色图例、≥200展示边及 skill_network.png 输出。refresh_network_figure.py 从保存CSV重绘同图，并非唯一出处，因此删除。现实现见 [run.py](../part02_market/run.py)，由 run_all.py 的 network 阶段运行；完整正共现图仍用于 PageRank。
+- 按决定 git rm archive、根空壳Notebook、市场5份结果Notebook、AGENTS.md、旧依赖和两份旧报告工具；普通提交保留全部Git历史。原型如需查阅可用 `git show ef43a9e:<旧路径>`。
+- data/processed、cache/qwen 完整保留，70,723条 subgroup_rules.csv 继续发布。预注册原文件、路径与提交不动。
 
 ## 验证范围与限制
 
-干净环境使用 Python 3.11.9 和固定依赖，从不含本地忽略文件的 Git 索引导出副本执行 README 主流程。全部 8 个阶段成功；Part03 的 1,780 项技术检查通过。详细历史结果比对与原始数据字节检查见 `docs/clean_run_verification.json`。可审阅输出发布到 `outputs/submission/`，其中 `execution.json` 记录每步退出码和耗时，`manifest.json` 记录结果哈希；该快照不参与计算输入。
+<!-- STRUCTURE_VALIDATION -->
 
-运行记录见输出目录 `logs/*.json` 和 `logs/*.log`；数据重建比对见 `part02_verification.json`。Qwen 部分使用真实 GPU 运行的缓存，未把缓存验证声称为重新训练；+14%/+113% 是原硬件测量，不能保证新硬件相同耗时。
+按根 README 的锁定 CPU 环境运行全部8阶段、离线pytest及仓库历史审计。当前迁移验收详见 [restructure_verification.json](restructure_verification.json)；调整前的干净运行记录保留在 [clean_run_verification.json](clean_run_verification.json)。该验收文件记录111条数字逐字段比较、1,780项检查、40项测试、冻结字节、发布manifest与文档链接检查，未完成时不得据此宣称通过。
+
+发布结果见 [outputs/submission](../outputs/submission/)，其中 execution.json 保留实际运行命令、退出码和耗时，manifest.json 记录新路径及 SHA256。单次复现仍使用内部历史布局，不复制两份最终结果。Qwen只做离线缓存复核，保留原GPU测时依据；不会重新下载或拟合模型。
 
 确定性统计保留完整精度，PPT 的舍入值在表中逐项列出。蒙特卡洛结果固定种子，未为迎合 PPT 调参。随机课表的去基础版本本次为 DS 99.15%、MLE 95.15%、DA 26.45%、DE 39.60%、Arch 24.80%；PPT 的 MLE 96% 相差 −0.85 个百分点，DE 39.60% 严格小于40%但四舍五入到整数为40%，不能同时称为24%–39%的整数范围。含基础版本最高胜率为 DS 47.75%，所以“无岗位胜过随机”只能解释为均未过50%，不能解释为胜率为0。受限版本分别为 DS 99.45%、MLE 94.45%、DA 34.75%、DE 25.55%、Arch 13.20%。这些差异均保留。
 
@@ -167,14 +171,22 @@ def build(run, report):
 
 ## 幻灯片逐项证据
 
-输出路径相对于本次运行目录。各页生成脚本见根目录 README 对照表。
+证据链接指向三部分发布目录；ledger 的 run_source 保留运行沙盒路径，published_source 使用共享映射。各页生成脚本见根目录 README 对照表。
 
 | 页 | 数字/项目 | PPT | 本次复现 | 状态 | 输出及说明 |
 |---|---|---|---|---|---|
 '''
-    lines=[intro]
+    verification_path = ROOT / 'docs/restructure_verification.json'
+    verification = json.loads(verification_path.read_text(encoding='utf-8')) if verification_path.exists() else {}
+    if verification.get('status') == 'passed':
+        validation = ('本次迁移验收通过：干净检出与全新 Python 3.11 环境完成8阶段；'
+                      '111条ledger的原有7个字段与调整前逐字一致；1,780项市场检查和40项离线测试通过。'
+                      '本地文档链接及发布manifest均已逐项验证。外部链接的联网核查状态见验收JSON。')
+    else:
+        validation = '本次迁移验收尚未完成；以下快照的数字来自已完成的运行，不表示新的干净环境验收已经通过。'
+    lines=[intro.replace('<!-- STRUCTURE_VALIDATION -->', validation)]
     for r in rows:
-        values=[r['page'],r['item'],r['ppt'],r['reproduced'],r['status'],r['source']+'；'+r['note']]
+        values=[r['page'],r['item'],r['ppt'],r['reproduced'],r['status'],f"[证据](../outputs/submission/{r['published_source']})"+'；'+r['note']]
         lines.append('| '+' | '.join(str(v).replace('|',' / ').replace('\n',' ') for v in values)+' |')
     report.write_text('\n'.join(lines)+'\n',encoding='utf-8')
     print(f'Wrote {len(rows)} evidence rows to {report}',flush=True)

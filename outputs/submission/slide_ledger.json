@@ -5,6 +5,8 @@
     "ppt": "12217",
     "reproduced": "12217",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -14,6 +16,8 @@
     "ppt": "2024-01-12 至 01-17",
     "reproduced": "2024-01-12 至 2024-01-17",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -23,6 +27,8 @@
     "ppt": "84%",
     "reproduced": "84.23508226%",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "数值一致，表述有差异",
     "note": "search_country 是搜索条件元数据，不等于核实过的岗位地理位置。"
   },
@@ -32,6 +38,8 @@
     "ppt": "89%",
     "reproduced": "89.37546042%",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -41,6 +49,8 @@
     "ppt": "539",
     "reproduced": "539",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -50,6 +60,8 @@
     "ppt": "9136",
     "reproduced": "9136",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -59,6 +71,8 @@
     "ppt": "136",
     "reproduced": "136",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -68,6 +82,8 @@
     "ppt": "27%",
     "reproduced": "26.82327904%",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": "包含重复组首条；去重实际删除 2,556/12,217=20.92%。"
   },
@@ -77,6 +93,8 @@
     "ppt": "64957",
     "reproduced": "64957",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -86,6 +104,8 @@
     "ppt": "46174",
     "reproduced": "46174",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -95,6 +115,8 @@
     "ppt": "50",
     "reproduced": "50",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -104,6 +126,8 @@
     "ppt": "719",
     "reproduced": "719",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -113,6 +137,8 @@
     "ppt": "71%",
     "reproduced": "71.08394784%",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -122,6 +148,8 @@
     "ppt": "1.9%",
     "reproduced": "1.88291857%",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -131,6 +159,8 @@
     "ppt": "39%",
     "reproduced": "4755/12217 = 38.92117541%",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -140,6 +170,8 @@
     "ppt": "37%",
     "reproduced": "4520/12217 = 36.99762626%",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -149,6 +181,8 @@
     "ppt": "34%",
     "reproduced": "4175/12217 = 34.17369240%",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -158,6 +192,8 @@
     "ppt": "26%",
     "reproduced": "3227/12217 = 26.41401326%",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -167,6 +203,8 @@
     "ppt": "22%",
     "reproduced": "2632/12217 = 21.54375051%",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -176,6 +214,8 @@
     "ppt": "19%",
     "reproduced": "2267/12217 = 18.55611034%",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -185,6 +225,8 @@
     "ppt": "14%",
     "reproduced": "1715/12217 = 14.03781616%",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -194,6 +236,8 @@
     "ppt": "14%",
     "reproduced": "1714/12217 = 14.02963084%",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -203,6 +247,8 @@
     "ppt": "14%",
     "reproduced": "1698/12217 = 13.89866579%",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -212,6 +258,8 @@
     "ppt": "14%",
     "reproduced": "1671/12217 = 13.67766227%",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -221,6 +269,8 @@
     "ppt": "5 → 3",
     "reproduced": "5 → 3",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -230,6 +280,8 @@
     "ppt": "46%",
     "reproduced": "46.00965867%",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -239,6 +291,8 @@
     "ppt": "1883",
     "reproduced": "1883",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -248,6 +302,8 @@
     "ppt": "1715",
     "reproduced": "1715",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -257,6 +313,8 @@
     "ppt": "818",
     "reproduced": "818",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -266,6 +324,8 @@
     "ppt": "798",
     "reproduced": "798",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -275,6 +335,8 @@
     "ppt": "368",
     "reproduced": "368",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -284,6 +346,8 @@
     "ppt": "6635",
     "reproduced": "6635",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "数值一致，表述有差异",
     "note": "unclassified=6,596，ambiguous=39；PPT 的 6,635 是两者合计。"
   },
@@ -293,6 +357,8 @@
     "ppt": "4–8",
     "reproduced": "4–8",
     "source": "part03/clustering/k_summary.csv",
+    "run_source": "part03/clustering/k_summary.csv",
+    "published_source": "02_market/clustering/k_summary.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -302,6 +368,8 @@
     "ppt": "0.0319",
     "reproduced": "0.0318780752640786",
     "source": "part03/clustering/k_summary.csv",
+    "run_source": "part03/clustering/k_summary.csv",
+    "published_source": "02_market/clustering/k_summary.csv",
     "status": "一致（按显示精度）",
     "note": "12,069 个非零岗位；每次轮廓抽样 2,000。"
   },
@@ -311,6 +379,8 @@
     "ppt": "2000",
     "reproduced": "2000",
     "source": "part03/clustering/evaluation_sample.csv",
+    "run_source": "part03/clustering/evaluation_sample.csv",
+    "published_source": "02_market/clustering/evaluation_sample.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -320,6 +390,8 @@
     "ppt": "0.0264",
     "reproduced": "0.026384144678485082",
     "source": "deduplicated/deduplicated_clustering_evidence.json",
+    "run_source": "deduplicated/deduplicated_clustering_evidence.json",
+    "published_source": "02_market/deduplicated/deduplicated_clustering_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -329,6 +401,8 @@
     "ppt": "132 / 1",
     "reproduced": "[{'jobs': 132, 'unique_summaries': 1}]",
     "source": "part03/clustering/cluster_duplicate_diagnostics.csv",
+    "run_source": "part03/clustering/cluster_duplicate_diagnostics.csv",
+    "published_source": "02_market/clustering/cluster_duplicate_diagnostics.csv",
     "status": "一致（按显示精度）",
     "note": "表中逐簇核对 jobs 与 unique_summaries。"
   },
@@ -338,6 +412,8 @@
     "ppt": "73.9%",
     "reproduced": "539/729 = 73.93689986%",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -347,6 +423,8 @@
     "ppt": "49.4%",
     "reproduced": "465/942 = 49.36305732%",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -356,6 +434,8 @@
     "ppt": "0.935",
     "reproduced": "0.9347527391794315",
     "source": "part03/network/network_summary.json",
+    "run_source": "part03/network/network_summary.json",
+    "published_source": "02_market/network/network_summary.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -365,6 +445,8 @@
     "ppt": "≥200 共现",
     "reproduced": "绘图 ≥200；PageRank 使用全部正共现边 133890",
     "source": "part03/network/skill_network_edges.csv",
+    "run_source": "part03/network/skill_network_edges.csv",
+    "published_source": "02_market/network/skill_network_edges.csv",
     "status": "表述差异",
     "note": "不能说 PageRank 建图时应用了 ≥200 阈值。"
   },
@@ -374,6 +456,8 @@
     "ppt": "0.638",
     "reproduced": "0.6380498873289226",
     "source": "part03/classification/test_metrics.csv",
+    "run_source": "part03/classification/test_metrics.csv",
+    "published_source": "02_market/classification/test_metrics.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -383,6 +467,8 @@
     "ppt": "0.646",
     "reproduced": "0.6456625130902373",
     "source": "part03/classification/test_metrics.csv",
+    "run_source": "part03/classification/test_metrics.csv",
+    "published_source": "02_market/classification/test_metrics.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -392,6 +478,8 @@
     "ppt": "0.503",
     "reproduced": "0.5025728931119566",
     "source": "part03/classification/test_metrics.csv",
+    "run_source": "part03/classification/test_metrics.csv",
+    "published_source": "02_market/classification/test_metrics.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -401,6 +489,8 @@
     "ppt": "KNN",
     "reproduced": "KNN",
     "source": "part03/classification/classification_summary.json",
+    "run_source": "part03/classification/classification_summary.json",
+    "published_source": "02_market/classification/classification_summary.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -410,6 +500,8 @@
     "ppt": "1116",
     "reproduced": "1116",
     "source": "part03/classification/split_manifest.csv",
+    "run_source": "part03/classification/split_manifest.csv",
+    "published_source": "02_market/classification/split_manifest.csv",
     "status": "一致（按显示精度）",
     "note": "按重复组划分；词表/IDF 在训练折重拟合。"
   },
@@ -419,6 +511,8 @@
     "ppt": "4.24",
     "reproduced": "4.236670008018686",
     "source": "part03/outliers/lof_summary.json",
+    "run_source": "part03/outliers/lof_summary.json",
+    "published_source": "02_market/outliers/lof_summary.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -428,6 +522,8 @@
     "ppt": "53 组",
     "reproduced": "示例模板 53 岗位；全库 721 组",
     "source": "core/core_evidence.json",
+    "run_source": "core/core_evidence.json",
+    "published_source": "01_data/core/core_evidence.json",
     "status": "无法按 PPT 表述复现",
     "note": "53 是一个模板的岗位数，其中原始技能列表 53 种、所选技能集合 47 种；按所选技能集合，全库 710 组。"
   },
@@ -437,6 +533,8 @@
     "ppt": "97.7%–99.6%",
     "reproduced": "97.706326%–99.612484%",
     "source": "knlpmeans/seed_verification.csv",
+    "run_source": "knlpmeans/seed_verification.csv",
+    "published_source": "03_fit/knlpmeans/seed_verification.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -446,6 +544,8 @@
     "ppt": "+113%",
     "reproduced": "+112.646049%",
     "source": "knlpmeans/cached_results.json",
+    "run_source": "knlpmeans/cached_results.json",
+    "published_source": "03_fit/knlpmeans/cached_results.json",
     "status": "历史测量可复算",
     "note": "历史硬件实测，排除编码；本次 CPU 验证比值，不重测同一耗时。"
   },
@@ -455,6 +555,8 @@
     "ppt": "74%–99%",
     "reproduced": "74.371596%–99.444910%",
     "source": "knlpmeans/seed_verification.csv",
+    "run_source": "knlpmeans/seed_verification.csv",
+    "published_source": "03_fit/knlpmeans/seed_verification.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -464,6 +566,8 @@
     "ppt": "+14%",
     "reproduced": "+13.935084%",
     "source": "knlpmeans/cached_results.json",
+    "run_source": "knlpmeans/cached_results.json",
+    "published_source": "03_fit/knlpmeans/cached_results.json",
     "status": "历史测量可复算",
     "note": "历史硬件实测，排除编码；本次 CPU 验证比值，不重测同一耗时。"
   },
@@ -473,6 +577,8 @@
     "ppt": "Qwen0.6B / k8 / 5 seeds / n9548",
     "reproduced": "Qwen3-Embedding-0.6B / k=8 / seeds=[0, 1, 2, 3, 4] / n=9548",
     "source": "knlpmeans/cached_results.json",
+    "run_source": "knlpmeans/cached_results.json",
+    "published_source": "03_fit/knlpmeans/cached_results.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -482,6 +588,8 @@
     "ppt": "43 × 27",
     "reproduced": "43 × 27",
     "source": "ot/metadata.json",
+    "run_source": "ot/metadata.json",
+    "published_source": "03_fit/ot/metadata.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -491,6 +599,8 @@
     "ppt": "9656",
     "reproduced": "9656",
     "source": "ot/metadata.json",
+    "run_source": "ot/metadata.json",
+    "published_source": "03_fit/ot/metadata.json",
     "status": "数值一致，表述有差异",
     "note": "第13页“12k”实际为9,656；几何也在该去重样本上拟合。"
   },
@@ -500,6 +610,8 @@
     "ppt": "0.495",
     "reproduced": "0.4947450203892664",
     "source": "ot/alignment_summary.csv",
+    "run_source": "ot/alignment_summary.csv",
+    "published_source": "03_fit/ot/alignment_summary.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -509,6 +621,8 @@
     "ppt": "22 / 6",
     "reproduced": "22 / 6",
     "source": "ot/supply_by_group.csv",
+    "run_source": "ot/supply_by_group.csv",
+    "published_source": "03_fit/ot/supply_by_group.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -518,6 +632,8 @@
     "ppt": "0.26",
     "reproduced": "0.2555006623555432",
     "source": "ot/alignment_summary.csv",
+    "run_source": "ot/alignment_summary.csv",
+    "published_source": "03_fit/ot/alignment_summary.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -527,6 +643,8 @@
     "ppt": "0.39",
     "reproduced": "0.3912532353153277",
     "source": "ot/alignment_summary.csv",
+    "run_source": "ot/alignment_summary.csv",
+    "published_source": "03_fit/ot/alignment_summary.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -536,6 +654,8 @@
     "ppt": "0.39",
     "reproduced": "0.3938443833261298",
     "source": "ot/alignment_summary.csv",
+    "run_source": "ot/alignment_summary.csv",
+    "published_source": "03_fit/ot/alignment_summary.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -545,6 +665,8 @@
     "ppt": "0.49",
     "reproduced": "0.4947450203892664",
     "source": "ot/alignment_summary.csv",
+    "run_source": "ot/alignment_summary.csv",
+    "published_source": "03_fit/ot/alignment_summary.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -554,6 +676,8 @@
     "ppt": "0.52",
     "reproduced": "0.5197150688928768",
     "source": "ot/alignment_summary.csv",
+    "run_source": "ot/alignment_summary.csv",
+    "published_source": "03_fit/ot/alignment_summary.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -563,6 +687,8 @@
     "ppt": "重叠",
     "reproduced": "draws=[300], overlap=True; DA=[0.3851598385877171, 0.3983218337119655], MLE=[0.3823765158560847, 0.4066633858601738]",
     "source": "ot/bootstrap_intervals.csv",
+    "run_source": "ot/bootstrap_intervals.csv",
+    "published_source": "03_fit/ot/bootstrap_intervals.csv",
     "status": "固定种子补实现",
     "note": ""
   },
@@ -572,6 +698,8 @@
     "ppt": "99%",
     "reproduced": "99.1500%",
     "source": "ot/random_curricula.csv",
+    "run_source": "ot/random_curricula.csv",
+    "published_source": "03_fit/ot/random_curricula.csv",
     "status": "固定种子补实现",
     "note": ""
   },
@@ -581,6 +709,8 @@
     "ppt": "各 <40%",
     "reproduced": "Data Analyst: 26.4500%; Data Engineer: 39.6000%; Data Architect: 24.8000%",
     "source": "ot/random_curricula.csv",
+    "run_source": "ot/random_curricula.csv",
+    "published_source": "03_fit/ot/random_curricula.csv",
     "status": "固定种子补实现",
     "note": "这里不包含 ML Engineer。"
   },
@@ -590,6 +720,8 @@
     "ppt": "36",
     "reproduced": "36",
     "source": "survey/survey_results.json",
+    "run_source": "survey/survey_results.json",
+    "published_source": "03_fit/survey/survey_results.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -599,6 +731,8 @@
     "ppt": "47%",
     "reproduced": "17/36 = 47.22222222%",
     "source": "survey/survey_results.json",
+    "run_source": "survey/survey_results.json",
+    "published_source": "03_fit/survey/survey_results.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -608,6 +742,8 @@
     "ppt": "42%",
     "reproduced": "15/36 = 41.66666667%",
     "source": "survey/survey_results.json",
+    "run_source": "survey/survey_results.json",
+    "published_source": "03_fit/survey/survey_results.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -617,6 +753,8 @@
     "ppt": "42%",
     "reproduced": "15/36 = 41.66666667%",
     "source": "survey/survey_results.json",
+    "run_source": "survey/survey_results.json",
+    "published_source": "03_fit/survey/survey_results.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -626,6 +764,8 @@
     "ppt": "19%",
     "reproduced": "7/36 = 19.44444444%",
     "source": "survey/survey_results.json",
+    "run_source": "survey/survey_results.json",
+    "published_source": "03_fit/survey/survey_results.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -635,6 +775,8 @@
     "ppt": "5%",
     "reproduced": "4.94393100%",
     "source": "survey/market_12_literal_mapping.csv",
+    "run_source": "survey/market_12_literal_mapping.csv",
+    "published_source": "03_fit/survey/market_12_literal_mapping.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -644,6 +786,8 @@
     "ppt": "37%",
     "reproduced": "36.99762600%",
     "source": "survey/market_12_literal_mapping.csv",
+    "run_source": "survey/market_12_literal_mapping.csv",
+    "published_source": "03_fit/survey/market_12_literal_mapping.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -653,6 +797,8 @@
     "ppt": "12/12",
     "reproduced": "11/12",
     "source": "survey/market_12_literal_mapping.csv",
+    "run_source": "survey/market_12_literal_mapping.csv",
+    "published_source": "03_fit/survey/market_12_literal_mapping.csv",
     "status": "原映射缺失；字面映射不一致",
     "note": "No original Q3-to-market mapping found. Literal statistical analysis has 594 jobs, below deep learning 604; DL is 11/12, not last. Do not tune mapping to PPT."
   },
@@ -662,6 +808,8 @@
     "ppt": "2",
     "reproduced": "2",
     "source": "survey/market_12_literal_mapping.csv",
+    "run_source": "survey/market_12_literal_mapping.csv",
+    "published_source": "03_fit/survey/market_12_literal_mapping.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -671,6 +819,8 @@
     "ppt": "18",
     "reproduced": "18",
     "source": "survey/quality_flags.csv",
+    "run_source": "survey/quality_flags.csv",
+    "published_source": "03_fit/survey/quality_flags.csv",
     "status": "一致（按显示精度）",
     "note": "缺少注意力题，偏离单独记录。"
   },
@@ -680,6 +830,8 @@
     "ppt": "0.0016",
     "reproduced": "0.0015998400; extreme=15; n=18",
     "source": "survey/survey_results.json",
+    "run_source": "survey/survey_results.json",
+    "published_source": "03_fit/survey/survey_results.json",
     "status": "一致（按显示精度）",
     "note": "每项 10,000 次，seed=42，加一修正；全部样本为34人。"
   },
@@ -689,6 +841,8 @@
     "ppt": "0.001",
     "reproduced": "0.0010998900; extreme=10; n=18",
     "source": "survey/survey_results.json",
+    "run_source": "survey/survey_results.json",
+    "published_source": "03_fit/survey/survey_results.json",
     "status": "一致（按显示精度）",
     "note": "每项 10,000 次，seed=42，加一修正；全部样本为34人。"
   },
@@ -698,6 +852,8 @@
     "ppt": "0.0002",
     "reproduced": "0.0001999800; extreme=1; n=18",
     "source": "survey/survey_results.json",
+    "run_source": "survey/survey_results.json",
+    "published_source": "03_fit/survey/survey_results.json",
     "status": "一致（按显示精度）",
     "note": "每项 10,000 次，seed=42，加一修正；全部样本为34人。"
   },
@@ -707,6 +863,8 @@
     "ppt": "0.0008",
     "reproduced": "0.0007999200; extreme=7; n=34",
     "source": "survey/survey_results.json",
+    "run_source": "survey/survey_results.json",
+    "published_source": "03_fit/survey/survey_results.json",
     "status": "一致（按显示精度）",
     "note": "每项 10,000 次，seed=42，加一修正；全部样本为34人。"
   },
@@ -716,6 +874,8 @@
     "ppt": "85%",
     "reproduced": "83.700000%",
     "source": "survey/random_profiles.csv",
+    "run_source": "survey/random_profiles.csv",
+    "published_source": "03_fit/survey/random_profiles.csv",
     "status": "固定种子重算，见实际值",
     "note": "3,000 个均匀0/1/2档案；不因差异调种子。"
   },
@@ -725,6 +885,8 @@
     "ppt": "47.8% → 67.6%",
     "reproduced": "47.76813781% → 67.62228090%",
     "source": "ot/alignment_summary.csv",
+    "run_source": "ot/alignment_summary.csv",
+    "published_source": "03_fit/ot/alignment_summary.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -734,6 +896,8 @@
     "ppt": "0.495 → 0.514",
     "reproduced": "0.4947450204 → 0.5139938286",
     "source": "ot/alignment_summary.csv",
+    "run_source": "ot/alignment_summary.csv",
+    "published_source": "03_fit/ot/alignment_summary.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -743,6 +907,8 @@
     "ppt": "7",
     "reproduced": "7",
     "source": "ot/metadata.json",
+    "run_source": "ot/metadata.json",
+    "published_source": "03_fit/ot/metadata.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -752,6 +918,8 @@
     "ppt": "2925",
     "reproduced": "2925",
     "source": "ot/course_candidates_baseline.csv",
+    "run_source": "ot/course_candidates_baseline.csv",
+    "published_source": "03_fit/ot/course_candidates_baseline.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -761,6 +929,8 @@
     "ppt": "spark + etl_pipelines + big_data",
     "reproduced": "spark|etl_pipelines|big_data",
     "source": "ot/course_best.csv",
+    "run_source": "ot/course_best.csv",
+    "published_source": "03_fit/ot/course_best.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -770,6 +940,8 @@
     "ppt": "0.411 → 0.350; −15%",
     "reproduced": "0.4110116741 → 0.3495352750; −14.957336%",
     "source": "ot/course_best.csv",
+    "run_source": "ot/course_best.csv",
+    "published_source": "03_fit/ot/course_best.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -779,6 +951,8 @@
     "ppt": "2925",
     "reproduced": "2925",
     "source": "ot/course_candidates_spark_required.csv",
+    "run_source": "ot/course_candidates_spark_required.csv",
+    "published_source": "03_fit/ot/course_candidates_spark_required.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -788,6 +962,8 @@
     "ppt": "sql + etl_pipelines + big_data",
     "reproduced": "sql|etl_pipelines|big_data",
     "source": "ot/course_best.csv",
+    "run_source": "ot/course_best.csv",
+    "published_source": "03_fit/ot/course_best.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -797,6 +973,8 @@
     "ppt": "−14%",
     "reproduced": "0.3885121380 → 0.3346988720; −13.851116%",
     "source": "ot/course_best.csv",
+    "run_source": "ot/course_best.csv",
+    "published_source": "03_fit/ot/course_best.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -806,6 +984,8 @@
     "ppt": "−22%",
     "reproduced": "−21.77469407%",
     "source": "ot/course_impacts.csv",
+    "run_source": "ot/course_impacts.csv",
+    "published_source": "03_fit/ot/course_impacts.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -815,6 +995,8 @@
     "ppt": "−10%",
     "reproduced": "−10.12295946%",
     "source": "ot/course_impacts.csv",
+    "run_source": "ot/course_impacts.csv",
+    "published_source": "03_fit/ot/course_impacts.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -824,6 +1006,8 @@
     "ppt": "−15%",
     "reproduced": "−14.68107692%",
     "source": "ot/course_impacts.csv",
+    "run_source": "ot/course_impacts.csv",
+    "published_source": "03_fit/ot/course_impacts.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -833,6 +1017,8 @@
     "ppt": "−16%",
     "reproduced": "−15.99935282%",
     "source": "ot/course_impacts.csv",
+    "run_source": "ot/course_impacts.csv",
+    "published_source": "03_fit/ot/course_impacts.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -842,6 +1028,8 @@
     "ppt": "−14%",
     "reproduced": "−14.46263684%",
     "source": "ot/course_impacts.csv",
+    "run_source": "ot/course_impacts.csv",
+    "published_source": "03_fit/ot/course_impacts.csv",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -851,6 +1039,8 @@
     "ppt": "0",
     "reproduced": "0",
     "source": "ot/metadata.json",
+    "run_source": "ot/metadata.json",
+    "published_source": "03_fit/ot/metadata.json",
     "status": "一致（按显示精度）",
     "note": ""
   },
@@ -860,6 +1050,8 @@
     "ppt": "不变",
     "reproduced": "岗位排名相同=False; DE两种情景均覆盖上升且OT上升=True",
     "source": "ot/spark_sensitivity.csv",
+    "run_source": "ot/spark_sensitivity.csv",
+    "published_source": "03_fit/ot/spark_sensitivity.csv",
     "status": "严格岗位排序不一致；其余结论保留",
     "note": "Spark 必修 +1 后 DA 与 MLE 次序交换；DS 仍最近，DE/Arch 仍最远；DE选修悖论保留。"
   },
@@ -869,6 +1061,8 @@
     "ppt": "24%–39%",
     "reproduced": "26.4500% (n=2000, units=14)",
     "source": "ot/random_curricula.csv",
+    "run_source": "ot/random_curricula.csv",
+    "published_source": "03_fit/ot/random_curricula.csv",
     "status": "固定种子补实现，见实际值",
     "note": "固定 seed=42；每种情景重置 RNG；14页复用 no_foundation 结果。"
   },
@@ -878,6 +1072,8 @@
     "ppt": "99%",
     "reproduced": "99.1500% (n=2000, units=14)",
     "source": "ot/random_curricula.csv",
+    "run_source": "ot/random_curricula.csv",
+    "published_source": "03_fit/ot/random_curricula.csv",
     "status": "固定种子补实现，见实际值",
     "note": "固定 seed=42；每种情景重置 RNG；14页复用 no_foundation 结果。"
   },
@@ -887,6 +1083,8 @@
     "ppt": "24%–39%",
     "reproduced": "39.6000% (n=2000, units=14)",
     "source": "ot/random_curricula.csv",
+    "run_source": "ot/random_curricula.csv",
+    "published_source": "03_fit/ot/random_curricula.csv",
     "status": "固定种子补实现，见实际值",
     "note": "固定 seed=42；每种情景重置 RNG；14页复用 no_foundation 结果。"
   },
@@ -896,6 +1094,8 @@
     "ppt": "96%",
     "reproduced": "95.1500% (n=2000, units=14)",
     "source": "ot/random_curricula.csv",
+    "run_source": "ot/random_curricula.csv",
+    "published_source": "03_fit/ot/random_curricula.csv",
     "status": "固定种子补实现，见实际值",
     "note": "固定 seed=42；每种情景重置 RNG；14页复用 no_foundation 结果。"
   },
@@ -905,6 +1105,8 @@
     "ppt": "24%–39%",
     "reproduced": "24.8000% (n=2000, units=14)",
     "source": "ot/random_curricula.csv",
+    "run_source": "ot/random_curricula.csv",
+    "published_source": "03_fit/ot/random_curricula.csv",
     "status": "固定种子补实现，见实际值",
     "note": "固定 seed=42；每种情景重置 RNG；14页复用 no_foundation 结果。"
   },
@@ -914,6 +1116,8 @@
     "ppt": "无岗位胜过随机",
     "reproduced": "11.7500% (n=2000, units=22)",
     "source": "ot/random_curricula.csv",
+    "run_source": "ot/random_curricula.csv",
+    "published_source": "03_fit/ot/random_curricula.csv",
     "status": "固定种子补实现，见实际值",
     "note": "固定 seed=42；每种情景重置 RNG；14页复用 no_foundation 结果。"
   },
@@ -923,6 +1127,8 @@
     "ppt": "无岗位胜过随机",
     "reproduced": "47.7500% (n=2000, units=22)",
     "source": "ot/random_curricula.csv",
+    "run_source": "ot/random_curricula.csv",
+    "published_source": "03_fit/ot/random_curricula.csv",
     "status": "固定种子补实现，见实际值",
     "note": "固定 seed=42；每种情景重置 RNG；14页复用 no_foundation 结果。"
   },
@@ -932,6 +1138,8 @@
     "ppt": "无岗位胜过随机",
     "reproduced": "0.5000% (n=2000, units=22)",
     "source": "ot/random_curricula.csv",
+    "run_source": "ot/random_curricula.csv",
+    "published_source": "03_fit/ot/random_curricula.csv",
     "status": "固定种子补实现，见实际值",
     "note": "固定 seed=42；每种情景重置 RNG；14页复用 no_foundation 结果。"
   },
@@ -941,6 +1149,8 @@
     "ppt": "无岗位胜过随机",
     "reproduced": "31.4000% (n=2000, units=22)",
     "source": "ot/random_curricula.csv",
+    "run_source": "ot/random_curricula.csv",
+    "published_source": "03_fit/ot/random_curricula.csv",
     "status": "固定种子补实现，见实际值",
     "note": "固定 seed=42；每种情景重置 RNG；14页复用 no_foundation 结果。"
   },
@@ -950,6 +1160,8 @@
     "ppt": "无岗位胜过随机",
     "reproduced": "0.0500% (n=2000, units=22)",
     "source": "ot/random_curricula.csv",
+    "run_source": "ot/random_curricula.csv",
+    "published_source": "03_fit/ot/random_curricula.csv",
     "status": "固定种子补实现，见实际值",
     "note": "固定 seed=42；每种情景重置 RNG；14页复用 no_foundation 结果。"
   },
@@ -959,6 +1171,8 @@
     "ppt": "35%",
     "reproduced": "34.7500% (n=2000, units=14)",
     "source": "ot/random_curricula.csv",
+    "run_source": "ot/random_curricula.csv",
+    "published_source": "03_fit/ot/random_curricula.csv",
     "status": "固定种子补实现，见实际值",
     "note": "固定 seed=42；每种情景重置 RNG；14页复用 no_foundation 结果。"
   },
@@ -968,6 +1182,8 @@
     "ppt": "99.5%",
     "reproduced": "99.4500% (n=2000, units=14)",
     "source": "ot/random_curricula.csv",
+    "run_source": "ot/random_curricula.csv",
+    "published_source": "03_fit/ot/random_curricula.csv",
     "status": "固定种子补实现，见实际值",
     "note": "固定 seed=42；每种情景重置 RNG；14页复用 no_foundation 结果。"
   },
@@ -977,6 +1193,8 @@
     "ppt": "26%",
     "reproduced": "25.5500% (n=2000, units=14)",
     "source": "ot/random_curricula.csv",
+    "run_source": "ot/random_curricula.csv",
+    "published_source": "03_fit/ot/random_curricula.csv",
     "status": "固定种子补实现，见实际值",
     "note": "固定 seed=42；每种情景重置 RNG；14页复用 no_foundation 结果。"
   },
@@ -986,6 +1204,8 @@
     "ppt": "94%",
     "reproduced": "94.4500% (n=2000, units=14)",
     "source": "ot/random_curricula.csv",
+    "run_source": "ot/random_curricula.csv",
+    "published_source": "03_fit/ot/random_curricula.csv",
     "status": "固定种子补实现，见实际值",
     "note": "固定 seed=42；每种情景重置 RNG；14页复用 no_foundation 结果。"
   },
@@ -995,6 +1215,8 @@
     "ppt": "13%",
     "reproduced": "13.2000% (n=2000, units=14)",
     "source": "ot/random_curricula.csv",
+    "run_source": "ot/random_curricula.csv",
+    "published_source": "03_fit/ot/random_curricula.csv",
     "status": "固定种子补实现，见实际值",
     "note": "固定 seed=42；每种情景重置 RNG；14页复用 no_foundation 结果。"
   }
