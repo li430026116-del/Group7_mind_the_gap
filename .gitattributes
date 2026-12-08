@@ -3,6 +3,3 @@
 cache/qwen/** -text
 inputs/** -text
 outputs/submission/** -text
-.gitignore export-ignore
-.gitattributes export-ignore
-part02_market/.gitignore export-ignore
