@@ -1,7 +1,7 @@
 # Mind the GAP! STAT 4073 Data Mining Project 2
 
 | Team member | PPT section and code folder |
-|---|---|---|
+|---|---|
 | Wang Guangchao | 01 The data, slides 3–6: [part01_data/](part01_data/README.md) |
 | Ma Xiwen | 02 The market, slides 8–11: [part02_market/](part02_market/README.md) |
 | Li Ziyi | 03 The fit, slides 12–17 and 20: [part03_fit/](part03_fit/README.md) |
