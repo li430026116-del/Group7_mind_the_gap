@@ -12,7 +12,7 @@ from sklearn.metrics import (
     adjusted_rand_score,
     normalized_mutual_info_score,
 )
-import run_part03 as run
+import run
 
 ap = argparse.ArgumentParser()
 ap.add_argument(

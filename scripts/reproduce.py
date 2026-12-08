@@ -10,6 +10,12 @@ import sys
 import time
 
 ROOT = Path(__file__).resolve().parents[1]
+# 教师目录中的源文件映射为沙盒历史名；冻结清洗脚本与保护清单保持原字节。
+SOURCE_FILES = {
+    'scripts/prepare_part02.py': 'part01_data/prepare.py',
+    'scripts/complete_part02.py': 'part01_data/standardize.py',
+}
+
 STAGES = ['part02', 'part03', 'core', 'deduplicated', 'ot', 'survey', 'knlpmeans', 'report']
 
 
@@ -54,7 +60,7 @@ def prepare(root, out):
             assert hashlib.sha256(raw).hexdigest() == expected, p.name
         (work / 'data/raw' / p.name).write_bytes(raw)
     for name in ['prepare_part02.py', 'complete_part02.py']:
-        shutil.copyfile(root / 'scripts' / name, work / 'scripts' / name)
+        shutil.copyfile(root / SOURCE_FILES['scripts/' + name], work / 'scripts' / name)
     shutil.copyfile(root / 'outputs/column_inspection_report.md', work / 'outputs/column_inspection_report.md')
     command([work / 'scripts/prepare_part02.py', '--overwrite'], out, 'part02_prepare')
     command([work / 'scripts/complete_part02.py', '--overwrite-new'], out, 'part02_complete')
@@ -74,11 +80,11 @@ def prepare(root, out):
     (out / 'part02_verification.json').write_text(json.dumps(checked, indent=2), encoding='utf-8')
     # Part03 checks historical byte hashes, including original manifests. Only after
     # successful regeneration comparison, supply canonical copies of frozen inputs.
-    protected = json.loads((root / 'part03/protected_inputs.json').read_text())
+    protected = json.loads((root / 'part02_market/protected_inputs.json').read_text())
     files = set(protected) | {p.relative_to(root).as_posix() for p in (root / 'data/processed').glob('*')}
     files |= {'outputs/part02_manifest.json', 'outputs/part02_completion_manifest.json'}
     for rel in files:
-        raw = (root / rel).read_bytes()
+        raw = (root / SOURCE_FILES.get(rel, rel)).read_bytes()
         if rel in protected and hashlib.sha256(raw).hexdigest() != protected[rel]:
             raw = raw.replace(b'\r\n', b'\n')
             assert hashlib.sha256(raw).hexdigest() == protected[rel], rel
@@ -102,9 +108,9 @@ def main():
     (out / 'logs').mkdir(parents=True, exist_ok=True)
     before = {p: digest(p) for p in (ROOT / 'data').rglob('*') if p.is_file()}
     commands = {
-        'part03': ['part03/run_all.py', '--project-root', out / 'workspace', '--output-root', out / 'part03'],
+        'part03': ['part02_market/run_all.py', '--project-root', out / 'workspace', '--output-root', out / 'part03'],
         'core': ['scripts/audit_core.py', '--output', out / 'core'],
-        'deduplicated': ['scripts/clustering_deduplicated.py', '--output', out / 'deduplicated'],
+        'deduplicated': ['part02_market/clustering_deduplicated.py', '--output', out / 'deduplicated'],
         'ot': ['-m', 'part04_bonus.ot_alignment.slide_analysis', '--output', out / 'ot'],
         'survey': ['-m', 'part04_bonus.survey.run', '--ot', out / 'ot', '--output', out / 'survey'],
         'knlpmeans': ['-m', 'part04_bonus.knlpmeans.cached', '--output', out / 'knlpmeans'],

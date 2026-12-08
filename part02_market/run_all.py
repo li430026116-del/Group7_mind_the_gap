@@ -23,7 +23,7 @@ for stage in [
     subprocess.run(
         [
             sys.executable,
-            str(p / "run_part03.py"),
+            str(p / "run.py"),
             "--stage",
             stage,
             "--project-root",
@@ -36,7 +36,7 @@ for stage in [
 subprocess.run(
     [
         sys.executable,
-        str(p / "audit_part03.py"),
+        str(p / "audit.py"),
         "--project-root",
         str(args.project_root),
         "--output-root",
