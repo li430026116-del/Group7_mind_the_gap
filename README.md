@@ -18,6 +18,18 @@ python -m venv .venv-reproduce
 
 The CPU analysis takes approximately **16 minutes**, excluding dependency installation; [outputs/submission/](outputs/submission/) already contains the completed results, so every slide can be checked without running the analysis.
 
+## Folder overview
+
+| Folder | Contents |
+|---|---|
+| `part01_data/`, `part02_market/`, `part03_fit/` | Code for the three slide sections |
+| `scripts/` | Pipeline entry point and cross-section checks |
+| `data/`, `inputs/`, `cache/` | Supplied data, anonymous survey, Qwen embeddings |
+| `outputs/submission/` | Completed results, organized by section |
+| `outputs/` (other files) | Data-preparation reports and figures for The data |
+| `docs/` | Slide number checklist, evidence report, survey preregistration |
+| `tests/` | Automated tests |
+
 ## Running the analysis
 
 The extracted ZIP is self-contained and includes the source code, data, anonymous survey input, Qwen embedding cache, and completed results.
@@ -101,7 +113,7 @@ Each item below is documented in the [evidence report](docs/cleanup_report.md).
 
 ## References
 
-1. Kaggle, *Data Science Job Postings & Skills (2024)*, by asaniczka; the supplied CSV files are the data used in this project.
+1. Kaggle, *Data Science Job Postings & Skills (2024)*, by asaniczka; the supplied CSV files are the data used in this project. https://www.kaggle.com/datasets/asaniczka/data-science-job-postings-and-skills
 2. Diaz-Rodriguez, J. (2026), *Summaries as centroids for interpretable and scalable text clustering*, ICLR 2026, arXiv:2502.09667; our implementation uses extractive summaries.
 3. Flamary, R., et al. (2021), *POT: Python Optimal Transport*, JMLR 22(78), 1–8.
 4. Qwen Team, *Qwen3-Embedding-0.6B*, model revision `97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3`.
