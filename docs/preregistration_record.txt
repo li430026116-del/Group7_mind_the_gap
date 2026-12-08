@@ -1,0 +1,8 @@
+Preregistration record
+File: docs/survey_prediction_preregistration.md
+
+Commit: e8f5618b2e47e6a3db0e03d98636e569a1f63aba
+Author: Sophie Li
+Author time: 2026-11-24T19:59:41+08:00
+Commit time: 2026-11-24T19:59:41+08:00
+Subject: Pre-register survey prediction before data export

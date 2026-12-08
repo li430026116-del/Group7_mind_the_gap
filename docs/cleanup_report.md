@@ -4,7 +4,7 @@
 
 ## 目录调整与来源调查
 
-- 在 restructure 分支按 [目录方案](structure_proposal.md) 第4、6节迁移代码与发布结果；main 为最终课程交付入口，不另做导出包。本分支待合并。
+- 交付为包含代码、输入与现成结果的ZIP压缩包；阅读与运行入口见[项目说明](../README.md)。
 - The data / 王光超 / P3–6 → [part01_data](../part01_data/README.md)；The market / 马夕雯 / P8–11 → [part02_market](../part02_market/README.md)；The fit / 李子怿 / P12–17、20 → [part03_fit](../part03_fit/README.md)。
 - 两份清洗源文件按原字节移动，主入口在沙盒恢复历史文件名；保护清单和数据、输入、Qwen缓存不变。只调整路径、导入、导航和发布映射，不改统计参数或种子。
 - 第9页网络图来源调查：基线 ef43a9e 的 part03/run_part03.py:802–854 已包含完整的前30 PageRank节点、Louvain配色图例、≥200展示边及 skill_network.png 输出。refresh_network_figure.py 从保存CSV重绘同图，并非唯一出处，因此删除。现实现见 [run.py](../part02_market/run.py)，由 run_all.py 的 network 阶段运行；完整正共现图仍用于 PageRank。
