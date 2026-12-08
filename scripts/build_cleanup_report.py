@@ -169,6 +169,8 @@ def build(run, report):
 
 已知误述（53 组、网络阈值）及缺少原始 Q3 招聘映射的 Deep learning 排名如实保留为不一致。问卷偏离见 `docs/survey_deviations.md`。
 
+文档导航已检查全部本地Markdown目标。联网核查中，原GitHub地址和Kaggle网页匿名访问返回404，不能声称所有外部网页均可公开访问；Kaggle公开API已确认同名、同作者数据集存在，根README给出备用检索入口。本仓库随附数据和完整Git历史支持离线验收；冻结报告中三个带省略号的岗位URL是历史展示示例，未当作完整导航链接。
+
 ## 幻灯片逐项证据
 
 证据链接指向三部分发布目录；ledger 的 run_source 保留运行沙盒路径，published_source 使用共享映射。各页生成脚本见根目录 README 对照表。

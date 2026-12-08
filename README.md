@@ -22,11 +22,16 @@ Windows PowerShell：
 python -m venv .venv-reproduce
 .venv-reproduce/Scripts/python.exe -m pip install -r requirements.txt -c requirements-lock.txt
 .venv-reproduce/Scripts/python.exe scripts/reproduce.py
-.venv-reproduce/Scripts/python.exe -m pytest -q
+.venv-reproduce/Scripts/python.exe -m pytest -q | Tee-Object -FilePath outputs/reproduction/pytest.txt
 .venv-reproduce/Scripts/python.exe scripts/verify_repository.py
+.venv-reproduce/Scripts/python.exe scripts/publish_results.py --run outputs/reproduction
+.venv-reproduce/Scripts/python.exe scripts/verify_structure.py --run outputs/reproduction --pytest-log outputs/reproduction/pytest.txt
+.venv-reproduce/Scripts/python.exe scripts/build_cleanup_report.py --run outputs/reproduction
 ```
 
 macOS/Linux 使用相同 Python 版本建立环境，将上述解释器改为 `.venv-reproduce/bin/python`。Windows 是本次实际验证平台；跨平台耗时和浮点末位可能不同。
+
+PowerShell 的 `Tee-Object` 保存测试证据；macOS/Linux 使用 `tee outputs/reproduction/pytest.txt`。结构验收脚本逐项比较调整前111条ledger、8份关键结果表、冻结输入和149项发布哈希，并检查全部本地Markdown链接；报告保存在 [restructure_verification.json](docs/restructure_verification.json)。最后一步只刷新报告与原有ledger，不重跑统计。外部参考链接的联网访问结果另列在验收记录中，不作为离线分析的运行依赖。
 
 `requirements.txt` 固定直接依赖，`requirements-lock.txt` 记录本次干净环境的全部依赖。主流程输出默认到 `outputs/reproduction/`，拒绝覆盖已有运行。再次完整验证时使用 `--output outputs/reproduction_fresh`；仅从失败处继续使用 `--resume`。主流程没有隐式模型下载。
 
@@ -140,7 +145,7 @@ python -m venv .venv-embedding
 
 ## 参考文献
 
-1. Kaggle. *LinkedIn Data Science Job Postings & Skills (2024)*. [数据集](https://www.kaggle.com/datasets/asaniczka/data-science-job-postings-and-skills)。本项目随附CSV为实际使用版本，以哈希为准，不能拿后续更新覆盖。
+1. Kaggle. *LinkedIn Data Science Job Postings & Skills (2024)*. [数据集](https://www.kaggle.com/datasets/asaniczka/data-science-job-postings-and-skills)；[官方API检索](https://www.kaggle.com/api/v1/datasets/list?search=data%20science%20job%20postings%20skills)可核对同名同作者数据集。核查时网页匿名访问返回404，API能确认数据集存在。本项目随附CSV为实际使用版本，以哈希为准，不能拿后续更新覆盖。
 2. Diaz-Rodriguez, J. (2026). *Summaries as centroids for interpretable and scalable text clustering*. ICLR 2026. [arXiv:2502.09667](https://arxiv.org/abs/2502.09667)。本实现为抽取式简化，详见上述口径。
 3. Flamary, R., et al. (2021). POT: Python Optimal Transport. *JMLR*, 22(78), 1–8. [论文](https://jmlr.org/papers/v22/20-451.html)。
 4. Qwen Team. [Qwen3-Embedding-0.6B 模型卡](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B)，本实验 revision `97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3`。

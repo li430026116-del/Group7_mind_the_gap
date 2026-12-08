@@ -2,6 +2,7 @@
 
 ## Project materials
 - Repository: https://github.com/Mushroom1017/dm-project
+- Current code and execution entry: [repository README](../../README.md). The historical GitHub URL returned HTTP 404 during anonymous verification; this does not establish whether it is private or removed. The delivered local Git history is the audit source.
 - Read-only source commit: dceed40c2340366a561b3671fd844110c71972b2
 - Supplied outline: STAT 4073 Project 2 工作流程与大纲：数据岗位技能挖掘(1)(2).pdf, Part03 pp4-5 and evaluation p7. Pilot numbers were not reused as results.
 - Part 02 quality audit (project materials). See the Part 03 README for the limitations carried into these experiments.
