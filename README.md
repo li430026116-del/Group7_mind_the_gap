@@ -1,4 +1,4 @@
-# Mind the GAP! STAT 4073 Data Mining Project 2
+# Mind the GAP! STAT 4073 Data Mining Group Project
 
 | Team member | PPT section and code folder |
 |---|---|
