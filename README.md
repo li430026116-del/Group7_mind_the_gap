@@ -16,18 +16,23 @@ python -m venv .venv-reproduce
 .venv-reproduce/Scripts/python.exe scripts/reproduce.py
 ```
 
-The CPU analysis takes approximately **16 minutes**, excluding dependency installation; [outputs/submission/](outputs/submission/) already contains the completed results, so every slide can be checked without running the analysis.
+The CPU analysis takes approximately **16 minutes**, excluding dependency installation; [outputs/submission/](outputs/submission/) already contains the completed results, so every slide and report number can be checked without running the analysis.
 
 ## Folder overview
 
 | Folder | Contents |
 |---|---|
-| `part01_data/`, `part02_market/`, `part03_fit/` | Code for the three slide sections |
-| `scripts/` | Pipeline entry point and cross-section checks |
-| `data/`, `inputs/`, `cache/` | Supplied data, anonymous survey, Qwen embeddings |
-| `outputs/submission/` | Completed results, organized by section |
+| `part01_data/` | The data. Integration, cleaning and skill-name standardization |
+| `part02_market/` | The market. Clustering, association rules, skill networks, classification and outlier detection |
+| `part03_fit/` | The fit. Optimal transport in `ot_alignment/`, k-NLPmeans in `knlpmeans/` and the student survey in `survey/` |
+| `scripts/` | Pipeline entry point (`reproduce.py`) and cross-section checks |
+| `data/` | Raw postings, prepared tables and the curriculum mapping |
+| `inputs/` | Anonymous survey responses (first 36) |
+| `cache/qwen/` | Qwen embeddings for offline CPU verification |
+| `outputs/submission/` | Completed results, organized by section. All report and slide numbers come from here |
 | `outputs/` (other files) | Data-preparation reports and figures for The data |
-| `docs/` | Slide number checklist, evidence report, survey preregistration |
+| `report_figures/` | Scripts that draw Figures 1 to 11 of the written report |
+| `docs/` | Slide number checklist, evidence report, survey preregistration and verification records |
 | `tests/` | Automated tests |
 
 ## Running the analysis
