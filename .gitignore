@@ -42,3 +42,6 @@ Thumbs.db
 /*.xlsx
 /archive/outputs/ppt_number_audit/
 /outputs/reproduction*/
+report_figures/out/
+report_figures/*.png
+report_figures/*.pdf
